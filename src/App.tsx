@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { CHAPTERS } from './data/index.ts';
 import type { Chapter, Exercise, ExerciseItem } from './types/exercise.ts';
 import {
@@ -14,8 +14,14 @@ import {
   downloadAnkiTsv,
   generateAnkiTsv,
 } from './engine/ankiExport.ts';
+import {
+  buildGlobalAnkiTsv,
+  collectGlobalMistakes,
+  type GlobalMistakeItem,
+} from './engine/mistakes.ts';
 import type { CheckStatus } from './engine/checker.ts';
 import { ExerciseRunner } from './components/ExerciseRunner.tsx';
+import { GlobalMistakesRunner } from './components/GlobalMistakesRunner.tsx';
 
 type ViewState =
   | { level: 'books' }
@@ -27,7 +33,8 @@ type ViewState =
       exercise: Exercise;
       items: ExerciseItem[];
       isMistakeReview: boolean;
-    };
+    }
+  | { level: 'global_mistakes'; mistakes: GlobalMistakeItem[] };
 
 const TYPE_LABELS: Record<Exercise['type'], string> = {
   fill_blank: 'Texte à trous',
@@ -36,9 +43,24 @@ const TYPE_LABELS: Record<Exercise['type'], string> = {
   transform: 'Transformation',
 };
 
+const EDGE_MARGIN_PX = 32;
+const SWIPE_THRESHOLD_PX = 75;
+const EXIT_TIMEOUT_MS = 2500;
+
 export function App() {
   const [progress, setProgress] = useState<ProgressMap>(() => loadProgress());
   const [view, setView] = useState<ViewState>({ level: 'books' });
+  const [exitToastVisible, setExitToastVisible] = useState(false);
+
+  const stackRef = useRef<ViewState[]>([{ level: 'books' }]);
+  const exitArmedRef = useRef(false);
+  const exitTimerRef = useRef<number | null>(null);
+  const touchStartRef = useRef<{ x: number; y: number; ignored: boolean } | null>(null);
+  const lastVisitedRef = useRef<{
+    bookId: string | null;
+    chapterId: string | null;
+    exerciseId: string | null;
+  }>({ bookId: null, chapterId: null, exerciseId: null });
 
   const books = useMemo(() => {
     const map = new Map<string, { bookId: string; bookTitle: string; chapters: Chapter[] }>();
@@ -56,6 +78,97 @@ export function App() {
     }
     return Array.from(map.values());
   }, []);
+
+  const globalMistakes = useMemo(
+    () => collectGlobalMistakes(CHAPTERS, progress),
+    [progress]
+  );
+
+  const clearExitTimer = useCallback(() => {
+    if (exitTimerRef.current !== null) {
+      window.clearTimeout(exitTimerRef.current);
+      exitTimerRef.current = null;
+    }
+  }, []);
+
+  const disarmExit = useCallback(() => {
+    clearExitTimer();
+    exitArmedRef.current = false;
+    setExitToastVisible(false);
+  }, [clearExitTimer]);
+
+  const pushView = useCallback(
+    (next: ViewState) => {
+      disarmExit();
+      if (next.level === 'chapters') {
+        lastVisitedRef.current.bookId = next.bookId;
+      } else if (next.level === 'exercises') {
+        lastVisitedRef.current.bookId = next.chapter.bookId;
+        lastVisitedRef.current.chapterId = next.chapter.chapterId;
+      } else if (next.level === 'run') {
+        lastVisitedRef.current.bookId = next.chapter.bookId;
+        lastVisitedRef.current.chapterId = next.chapter.chapterId;
+        lastVisitedRef.current.exerciseId = next.exercise.id;
+      }
+      stackRef.current = [...stackRef.current, next];
+      window.history.pushState({ depth: stackRef.current.length }, '');
+      setView(next);
+    },
+    [disarmExit]
+  );
+
+  const navigateBack = useCallback(() => {
+    if (stackRef.current.length > 1) {
+      window.history.back();
+    }
+  }, []);
+
+  const navigateToHome = useCallback(() => {
+    disarmExit();
+    const stepsBack = stackRef.current.length - 1;
+    if (stepsBack > 0) {
+      stackRef.current = [{ level: 'books' }];
+      setView({ level: 'books' });
+      window.history.go(-stepsBack);
+    }
+  }, [disarmExit]);
+
+  useEffect(() => {
+    // Set up root + guard entry so the first back gesture on Home shows the exit toast.
+    window.history.replaceState({ root: true }, '');
+    window.history.pushState({ guard: true }, '');
+
+    function handlePopState() {
+      if (stackRef.current.length > 1) {
+        disarmExit();
+        const nextStack = stackRef.current.slice(0, -1);
+        stackRef.current = nextStack;
+        setView(nextStack[nextStack.length - 1]);
+        return;
+      }
+
+      if (exitArmedRef.current) {
+        disarmExit();
+        window.history.back();
+        return;
+      }
+
+      exitArmedRef.current = true;
+      setExitToastVisible(true);
+      clearExitTimer();
+      exitTimerRef.current = window.setTimeout(() => {
+        exitArmedRef.current = false;
+        setExitToastVisible(false);
+        window.history.pushState({ guard: true }, '');
+      }, EXIT_TIMEOUT_MS);
+    }
+
+    window.addEventListener('popstate', handlePopState);
+    return () => {
+      window.removeEventListener('popstate', handlePopState);
+      clearExitTimer();
+    };
+  }, [clearExitTimer, disarmExit]);
 
   function getChapterItemKeys(chapter: Chapter): string[] {
     return chapter.exercises.flatMap((ex) =>
@@ -79,6 +192,10 @@ export function App() {
     setProgress((prev) => recordAttempt(prev, key, status));
   }
 
+  function handleRecordGlobalResult(entry: GlobalMistakeItem, status: CheckStatus) {
+    setProgress((prev) => recordAttempt(prev, entry.key, status));
+  }
+
   function handleExportChapterMistakes(chapter: Chapter) {
     const mistakes: Array<{ exercise: Exercise; item: ExerciseItem }> = [];
     for (const ex of chapter.exercises) {
@@ -98,33 +215,132 @@ export function App() {
     );
   }
 
-  function startExercise(chapter: Chapter, exercise: Exercise, onlyMistakes = false) {
-    const items = onlyMistakes
-      ? exercise.items.filter((item) => {
-          const key = makeItemKey(chapter.bookId, chapter.chapterId, exercise.id, item.id);
-          const entry = progress[key];
-          return entry !== undefined && entry.status !== 'correct';
-        })
-      : exercise.items;
-    setView({
-      level: 'run',
-      chapter,
-      exercise,
-      items: items.length > 0 ? items : exercise.items,
-      isMistakeReview: onlyMistakes && items.length > 0,
-    });
+  function handleExportAllMistakes() {
+    if (globalMistakes.length === 0) return;
+    downloadAnkiTsv(
+      'deutsch_trainer_toutes_erreurs.tsv',
+      buildGlobalAnkiTsv(globalMistakes)
+    );
+  }
+
+  const startExercise = useCallback(
+    (chapter: Chapter, exercise: Exercise, onlyMistakes = false) => {
+      const items = onlyMistakes
+        ? exercise.items.filter((item) => {
+            const key = makeItemKey(chapter.bookId, chapter.chapterId, exercise.id, item.id);
+            const entry = progress[key];
+            return entry !== undefined && entry.status !== 'correct';
+          })
+        : exercise.items;
+      pushView({
+        level: 'run',
+        chapter,
+        exercise,
+        items: items.length > 0 ? items : exercise.items,
+        isMistakeReview: onlyMistakes && items.length > 0,
+      });
+    },
+    [progress, pushView]
+  );
+
+  function handleSwipeForward() {
+    if (view.level === 'books') {
+      const targetBook =
+        books.find((b) => b.bookId === lastVisitedRef.current.bookId) ?? books[0];
+      if (targetBook) {
+        pushView({ level: 'chapters', bookId: targetBook.bookId });
+      }
+      return;
+    }
+
+    if (view.level === 'chapters') {
+      const book = books.find((b) => b.bookId === view.bookId);
+      if (!book) return;
+      const targetChapter =
+        book.chapters.find((c) => c.chapterId === lastVisitedRef.current.chapterId) ??
+        book.chapters[0];
+      if (targetChapter) {
+        pushView({ level: 'exercises', chapter: targetChapter });
+      }
+      return;
+    }
+
+    if (view.level === 'exercises') {
+      const ch = view.chapter;
+      const lastEx = ch.exercises.find((e) => e.id === lastVisitedRef.current.exerciseId);
+      const firstUnfinished = ch.exercises.find((ex) => {
+        const keys = ex.items.map((item) =>
+          makeItemKey(ch.bookId, ch.chapterId, ex.id, item.id)
+        );
+        return computeMasteryPercent(progress, keys) < 100;
+      });
+      const targetEx = lastEx ?? firstUnfinished ?? ch.exercises[0];
+      if (targetEx) {
+        startExercise(ch, targetEx, false);
+      }
+    }
+  }
+
+  function handleTouchStart(e: React.TouchEvent<HTMLDivElement>) {
+    if (e.touches.length !== 1) {
+      touchStartRef.current = null;
+      return;
+    }
+    const touch = e.touches[0];
+    const target = e.target as HTMLElement | null;
+    const isInput =
+      target !== null &&
+      (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA');
+    const isEdge =
+      touch.clientX < EDGE_MARGIN_PX ||
+      touch.clientX > window.innerWidth - EDGE_MARGIN_PX;
+
+    touchStartRef.current = {
+      x: touch.clientX,
+      y: touch.clientY,
+      ignored: isInput || isEdge,
+    };
+  }
+
+  function handleTouchEnd(e: React.TouchEvent<HTMLDivElement>) {
+    const start = touchStartRef.current;
+    touchStartRef.current = null;
+    if (!start || start.ignored || e.changedTouches.length !== 1) return;
+
+    const end = e.changedTouches[0];
+    const dx = end.clientX - start.x;
+    const dy = end.clientY - start.y;
+
+    if (Math.abs(dx) < SWIPE_THRESHOLD_PX) return;
+    if (Math.abs(dx) <= Math.abs(dy) * 1.6) return;
+
+    if (dx > 0) {
+      if (view.level !== 'books') {
+        navigateBack();
+      }
+    } else {
+      handleSwipeForward();
+    }
   }
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100">
+    <div
+      className="min-h-screen bg-slate-950 text-slate-100"
+      onTouchStart={handleTouchStart}
+      onTouchEnd={handleTouchEnd}
+    >
       <header className="sticky top-0 z-10 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur">
         <div className="mx-auto flex max-w-4xl items-center justify-between px-4 py-3 sm:px-6">
           <button
             type="button"
-            onClick={() => setView({ level: 'books' })}
+            onClick={navigateToHome}
             className="flex items-center gap-2.5 text-left"
           >
-            <img src={`${import.meta.env.BASE_URL}icon.svg`} alt="" className="h-8 w-8 rounded-lg" />
+            <img
+              src={`${import.meta.env.BASE_URL}icon.svg`}
+              alt=""
+              className="h-8 w-8 rounded-lg"
+            />
             <div>
               <div className="text-base font-bold leading-tight text-slate-100">
                 Deutsch Trainer
@@ -133,7 +349,7 @@ export function App() {
             </div>
           </button>
           <span className="rounded-full border border-slate-800 bg-slate-900 px-2.5 py-1 text-xs text-slate-400">
-            Phase 0
+            PWA
           </span>
         </div>
       </header>
@@ -141,12 +357,57 @@ export function App() {
       <main className="mx-auto max-w-4xl px-4 py-6 sm:px-6 sm:py-8">
         {view.level === 'books' && (
           <div className="space-y-6">
+            <div className="rounded-2xl border border-amber-500/30 bg-amber-950/20 p-5">
+              <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                <div className="space-y-1">
+                  <div className="text-xs font-semibold uppercase tracking-wider text-amber-400">
+                    Révision globale des erreurs
+                  </div>
+                  {globalMistakes.length > 0 ? (
+                    <p className="text-sm text-slate-200">
+                      <span className="font-bold text-amber-300">{globalMistakes.length}</span>{' '}
+                      erreur{globalMistakes.length > 1 ? 's' : ''} regroupée
+                      {globalMistakes.length > 1 ? 's' : ''} sur tous tes livres et chapitres.
+                    </p>
+                  ) : (
+                    <p className="text-sm text-emerald-300">
+                      Aucune erreur en attente — tout est maîtrisé !
+                    </p>
+                  )}
+                </div>
+
+                {globalMistakes.length > 0 && (
+                  <div className="flex flex-wrap gap-2">
+                    <button
+                      type="button"
+                      onClick={() =>
+                        pushView({
+                          level: 'global_mistakes',
+                          mistakes: globalMistakes,
+                        })
+                      }
+                      className="rounded-xl bg-amber-600 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-amber-500"
+                    >
+                      Tout réviser d&apos;un coup ({globalMistakes.length})
+                    </button>
+                    <button
+                      type="button"
+                      onClick={handleExportAllMistakes}
+                      className="rounded-xl border border-sky-500/60 bg-sky-950/40 px-4 py-2.5 text-sm font-semibold text-sky-200 transition hover:bg-sky-900/60"
+                    >
+                      Exporter tout (.tsv)
+                    </button>
+                  </div>
+                )}
+              </div>
+            </div>
+
             <div>
               <h1 className="text-2xl font-bold text-slate-100 sm:text-3xl">
                 Mes manuels
               </h1>
               <p className="mt-1 text-sm text-slate-400">
-                Sélectionne un livre pour continuer dans l&apos;ordre progressif des chapitres.
+                Sélectionne un livre ou glisse vers la gauche pour reprendre ta dernière session.
               </p>
             </div>
 
@@ -158,7 +419,7 @@ export function App() {
                   <button
                     key={book.bookId}
                     type="button"
-                    onClick={() => setView({ level: 'chapters', bookId: book.bookId })}
+                    onClick={() => pushView({ level: 'chapters', bookId: book.bookId })}
                     className="group rounded-2xl border border-slate-800 bg-slate-900/70 p-5 text-left transition hover:border-sky-500/60 hover:bg-slate-900"
                   >
                     <div className="flex items-center justify-between gap-4">
@@ -195,7 +456,7 @@ export function App() {
             <div className="space-y-6">
               <button
                 type="button"
-                onClick={() => setView({ level: 'books' })}
+                onClick={navigateBack}
                 className="inline-flex items-center gap-2 rounded-lg border border-slate-700 bg-slate-900 px-3.5 py-2 text-sm font-medium text-slate-200 transition hover:bg-slate-800"
               >
                 <span aria-hidden="true">←</span> Retour
@@ -215,7 +476,7 @@ export function App() {
                     <button
                       key={ch.chapterId}
                       type="button"
-                      onClick={() => setView({ level: 'exercises', chapter: ch })}
+                      onClick={() => pushView({ level: 'exercises', chapter: ch })}
                       className="rounded-2xl border border-slate-800 bg-slate-900/70 p-5 text-left transition hover:border-sky-500/60 hover:bg-slate-900"
                     >
                       <div className="flex flex-wrap items-start justify-between gap-4">
@@ -264,7 +525,7 @@ export function App() {
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <button
                   type="button"
-                  onClick={() => setView({ level: 'chapters', bookId: ch.bookId })}
+                  onClick={navigateBack}
                   className="inline-flex items-center gap-2 rounded-lg border border-slate-700 bg-slate-900 px-3.5 py-2 text-sm font-medium text-slate-200 transition hover:bg-slate-800"
                 >
                   <span aria-hidden="true">←</span> Retour
@@ -375,7 +636,7 @@ export function App() {
               onRecordResult={(itemId, status) =>
                 handleRecordResult(view.chapter, view.exercise, itemId, status)
               }
-              onBack={() => setView({ level: 'exercises', chapter: view.chapter })}
+              onBack={navigateBack}
               hasNextExercise={Boolean(nextExercise)}
               onNextExercise={
                 nextExercise ? () => startExercise(view.chapter, nextExercise, false) : undefined
@@ -383,7 +644,25 @@ export function App() {
             />
           );
         })()}
+
+        {view.level === 'global_mistakes' && (
+          <GlobalMistakesRunner
+            mistakes={view.mistakes}
+            onRecordResult={handleRecordGlobalResult}
+            onBack={navigateBack}
+          />
+        )}
       </main>
+
+      {exitToastVisible && (
+        <div
+          role="status"
+          aria-live="polite"
+          className="fixed bottom-6 left-1/2 z-50 w-[90%] max-w-sm -translate-x-1/2 rounded-xl border border-slate-700 bg-slate-900/95 px-4 py-3 text-center text-sm font-medium text-slate-100 shadow-2xl backdrop-blur"
+        >
+          Appuie encore une fois sur Retour pour quitter l&apos;application
+        </div>
+      )}
     </div>
   );
 }
