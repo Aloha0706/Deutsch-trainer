@@ -1,0 +1,275 @@
+{
+  "bookId": "begegnungen_a1",
+  "bookTitle": "Begegnungen A1+",
+  "chapterId": "kap04",
+  "title": "Kapitel 4 — Essen und Trinken (Teil A, B, C, D)",
+  "verifiedByHuman": false,
+  "exercises": [
+    {
+      "id": "A6a",
+      "title": "Teil A — Das Frühstücksbüfett (a)",
+      "instruction": "Complète les phrases sur le texte « Das Frühstücksbüfett » avec les expressions de la banque de mots.",
+      "type": "fill_blank",
+      "wordBank": ["kalte Eier und altes Brot", "Brötchen, Butter und Marmelade", "ein englisches oder amerikanisches Frühstück"],
+      "grammarTip": "Résumé du texte (p. 87) : 70 % des clients aiment le buffet ; en Allemagne un petit-déjeuner normal = Kaffee/Tee, Brötchen, Butter, Marmelade ; parfois dans les hôtels chers : kalte Eier oder altes Brot.",
+      "items": [
+        { "id": "1", "prompt": "1. Im Hotel essen deutsche Gäste gern ___.", "acceptedAnswers": [["ein englisches oder amerikanisches Frühstück"]], "explanation": "Neutre accusatif : ein englisches oder amerikanisches Frühstück." },
+        { "id": "2", "prompt": "2. Auch in teuren Hotels gibt es manchmal ___.", "acceptedAnswers": [["kalte Eier und altes Brot"]], "explanation": "es gibt + accusatif : kalte Eier (pl.), altes Brot (neutre)." },
+        { "id": "3", "prompt": "3. In Deutschland isst man zum Frühstück nur ___.", "acceptedAnswers": [["Brötchen, Butter und Marmelade"]], "explanation": "Petit-déjeuner allemand classique." }
+      ]
+    },
+    {
+      "id": "A6b",
+      "title": "Teil A — Das Frühstücksbüfett (b) : Verben ergänzen",
+      "instruction": "Complète avec le verbe conjugué qui convient (kommt, essen, kostet, gibt).",
+      "type": "fill_blank",
+      "wordBank": ["kommt", "essen", "kostet", "gibt"],
+      "grammarTip": "es gibt = il y a (toujours suivi de l'accusatif).",
+      "items": [
+        { "id": "1", "prompt": "1. Das Frühstücksbüfett ___ ursprünglich aus Amerika.", "acceptedAnswers": [["kommt"]], "explanation": "kommen aus = venir de (das Büfett → kommt)." },
+        { "id": "2", "prompt": "2. Im Hotel ___ deutsche Gäste gern ein „englisches“ Frühstück.", "acceptedAnswers": [["essen"]], "explanation": "deutsche Gäste (pluriel) → essen." },
+        { "id": "3", "prompt": "3. In vielen Hotels ___ das Frühstück etwa 20 Euro.", "acceptedAnswers": [["kostet"]], "explanation": "das Frühstück (singulier) → kostet." },
+        { "id": "4", "prompt": "4. Manchmal ___ es in teuren Hotels unfreundliches Personal.", "acceptedAnswers": [["gibt"]], "explanation": "es gibt (il y a) + accusatif." }
+      ]
+    },
+    {
+      "id": "A11",
+      "title": "Teil A — Singular → Plural (Geschirr & Küche)",
+      "instruction": "Écris le pluriel de chaque nom (avec l'article « die »).",
+      "type": "fill_blank",
+      "grammarTip": "Les 5 groupes de pluriel : Ø / Umlaut (Messer, Äpfel), -e (Telefone), -s (Büros), -er + Umlaut (Gläser, Häuser), -(e)n (Tassen, Gabeln, Bananen).",
+      "items": [
+        { "id": "1", "prompt": "1. das Messer → ___", "acceptedAnswers": [["die Messer", "Messer"]], "explanation": "Groupe 1 (Ø) : das Messer → die Messer." },
+        { "id": "2", "prompt": "2. der Apfel → ___", "acceptedAnswers": [["die Äpfel", "Äpfel"]], "explanation": "Groupe 1 (Umlaut seul) : die Äpfel." },
+        { "id": "3", "prompt": "3. das Telefon → ___", "acceptedAnswers": [["die Telefone", "Telefone"]], "explanation": "Groupe 2 (-e) : die Telefone." },
+        { "id": "4", "prompt": "4. das Faxgerät → ___", "acceptedAnswers": [["die Faxgeräte", "Faxgeräte"]], "explanation": "Groupe 2 (-e) : die Faxgeräte." },
+        { "id": "5", "prompt": "5. das Büro → ___", "acceptedAnswers": [["die Büros", "Büros"]], "explanation": "Groupe 3 (-s) : die Büros." },
+        { "id": "6", "prompt": "6. das Glas → ___", "acceptedAnswers": [["die Gläser", "Gläser"]], "explanation": "Groupe 4 (-er + Umlaut) : die Gläser." },
+        { "id": "7", "prompt": "7. das Haus → ___", "acceptedAnswers": [["die Häuser", "Häuser"]], "explanation": "Groupe 4 (-er + Umlaut) : die Häuser." },
+        { "id": "8", "prompt": "8. die Tasse → ___", "acceptedAnswers": [["die Tassen", "Tassen"]], "explanation": "Groupe 5 (-n) : die Tassen." },
+        { "id": "9", "prompt": "9. die Gabel → ___", "acceptedAnswers": [["die Gabeln", "Gabeln"]], "explanation": "Groupe 5 (-n) : die Gabeln." },
+        { "id": "10", "prompt": "10. die Banane → ___", "acceptedAnswers": [["die Bananen", "Bananen"]], "explanation": "Groupe 5 (-n) : die Bananen." }
+      ]
+    },
+    {
+      "id": "A12",
+      "title": "Teil A — Einkaufen im Supermarkt (Kategorien)",
+      "instruction": "Classe chaque produit du prospectus dans la bonne catégorie.",
+      "type": "choice",
+      "grammarTip": "Vocabulaire utile : Milchprodukte (produits laitiers), Backwaren (boulangerie), Süßigkeiten (confiseries).",
+      "items": [
+        { "id": "1", "prompt": "Joghurt, Gouda, Landbutter, Quark", "choices": ["Milchprodukte", "Backwaren", "Süßigkeiten", "Getränke"], "acceptedAnswers": ["Milchprodukte"], "explanation": "Produits laitiers = Milchprodukte." },
+        { "id": "2", "prompt": "Junge Erbsen, Kartoffeln, Zwiebeln, Ananas", "choices": ["Obst und Gemüse", "Fleisch- und Wurstwaren", "Milchprodukte", "Backwaren"], "acceptedAnswers": ["Obst und Gemüse"], "explanation": "Fruits et légumes = Obst und Gemüse." },
+        { "id": "3", "prompt": "Weißbrot, Schwarzbrot, Vollkornbrötchen", "choices": ["Backwaren", "Süßigkeiten", "Getränke", "Milchprodukte"], "acceptedAnswers": ["Backwaren"], "explanation": "Pains et viennoiseries = Backwaren." },
+        { "id": "4", "prompt": "Schinken, Salami, Rindfleisch, Hühnerfilet", "choices": ["Fleisch- und Wurstwaren", "Milchprodukte", "Obst und Gemüse", "Backwaren"], "acceptedAnswers": ["Fleisch- und Wurstwaren"], "explanation": "Viandes et charcuteries = Fleisch- und Wurstwaren." },
+        { "id": "5", "prompt": "Schokolade, Pralinen, Gummibärchen", "choices": ["Süßigkeiten", "Backwaren", "Getränke", "Milchprodukte"], "acceptedAnswers": ["Süßigkeiten"], "explanation": "Confiseries = Süßigkeiten." },
+        { "id": "6", "prompt": "Apfelsaft, Weißbier, Champagner", "choices": ["Getränke", "Milchprodukte", "Süßigkeiten", "Obst und Gemüse"], "acceptedAnswers": ["Getränke"], "explanation": "Boissons = Getränke." },
+        { "id": "7", "prompt": "Erdbeersahnetorte, Pflaumenkuchen", "choices": ["Backwaren", "Fleisch- und Wurstwaren", "Getränke", "Obst und Gemüse"], "acceptedAnswers": ["Backwaren"], "explanation": "Gâteaux et tartes → rayon Backwaren." },
+        { "id": "8", "prompt": "Schlagahne / Schlagsahne (crème fraîche liquide)", "choices": ["Milchprodukte", "Getränke", "Süßigkeiten", "Backwaren"], "acceptedAnswers": ["Milchprodukte"], "explanation": "die Schlagsahne est un produit laitier." }
+      ]
+    },
+    {
+      "id": "A13a",
+      "title": "Teil A — Verpackungen (Was passt zusammen?)",
+      "instruction": "Complète chaque produit avec le bon emballage (ex. « eine Tafel Schokolade »).",
+      "type": "fill_blank",
+      "wordBank": ["eine Flasche", "eine Dose", "ein Becher", "eine Tafel", "eine Packung", "eine Tüte", "ein Stück"],
+      "grammarTip": "Apprends le genre de l'emballage : die Flasche, die Dose, der Becher, die Tafel, die Packung, die Tüte, das Stück.",
+      "items": [
+        { "id": "1", "prompt": "1. ___ Quark", "acceptedAnswers": [["ein Becher"]], "explanation": "der Becher = le pot (yaourt, fromage blanc)." },
+        { "id": "2", "prompt": "2. ___ Landbutter", "acceptedAnswers": [["ein Stück", "eine Packung"]], "explanation": "une plaquette de beurre = ein Stück (ou eine Packung) Butter." },
+        { "id": "3", "prompt": "3. ___ Bier", "acceptedAnswers": [["eine Flasche", "eine Dose"]], "explanation": "die Flasche Bier (une bouteille de bière)." },
+        { "id": "4", "prompt": "4. ___ Ananasscheiben", "acceptedAnswers": [["eine Dose"]], "explanation": "die Dose = la boîte de conserve." },
+        { "id": "5", "prompt": "5. ___ Ungarische Salami", "acceptedAnswers": [["eine Packung", "ein Stück"]], "explanation": "die Packung = le paquet." },
+        { "id": "6", "prompt": "6. ___ Gummibärchen", "acceptedAnswers": [["eine Tüte", "eine Packung"]], "explanation": "die Tüte = le sachet." }
+      ]
+    },
+    {
+      "id": "A20",
+      "title": "Teil A — Imperativ im Rezept (Sie)",
+      "instruction": "Complète chaque consigne de la recette avec le verbe à l'impératif poli (Schälen, Schneiden, Geben).",
+      "type": "fill_blank",
+      "wordBank": ["Schälen", "Schneiden", "Geben"],
+      "grammarTip": "À l'impératif poli (Sie), le verbe est toujours en 1re position suivi de Sie.",
+      "items": [
+        { "id": "1", "prompt": "1. ___ Sie das Obst.", "acceptedAnswers": [["Schälen"]], "explanation": "schälen = éplucher → Schälen Sie." },
+        { "id": "2", "prompt": "2. ___ Sie die Äpfel in kleine Stücke.", "acceptedAnswers": [["Schneiden"]], "explanation": "schneiden = couper → Schneiden Sie." },
+        { "id": "3", "prompt": "3. ___ Sie die Obststücke in eine Schüssel.", "acceptedAnswers": [["Geben"]], "explanation": "geben = mettre / ajouter → Geben Sie (in eine Schüssel = accusatif direction)." }
+      ]
+    },
+    {
+      "id": "A28",
+      "title": "Teil A — Wie schmeckt ... ? (Personalpronomen Nom. & Akk.)",
+      "instruction": "Complète le pronom SUJET (Er / Sie / Es) puis le pronom COD (ihn / sie / es) après « Ich finde ... ».",
+      "type": "fill_blank",
+      "grammarTip": "Seul le masculin change entre Nominatif et Accusatif : er → ihn ! (sie → sie, es → es, pluriel sie → sie).",
+      "items": [
+        { "id": "1", "prompt": "1. die Tomatensuppe → ___ schmeckt gut. Ich finde ___ köstlich.", "acceptedAnswers": [["Sie"], ["sie"]], "explanation": "die Tomatensuppe (féminin) : Sie (nom.) / sie (acc.)." },
+        { "id": "2", "prompt": "2. der Schinken mit Melone → ___ schmeckt gut. Ich finde ___ lecker.", "acceptedAnswers": [["Er"], ["ihn"]], "explanation": "der Schinken (masculin) : Er (nom.) / ihn (acc. !)." },
+        { "id": "3", "prompt": "3. das Schnitzel → ___ schmeckt gut. Ich finde ___ ausgezeichnet.", "acceptedAnswers": [["Es"], ["es"]], "explanation": "das Schnitzel (neutre) : Es (nom.) / es (acc.)." },
+        { "id": "4", "prompt": "4. der Rindergulasch → ___ schmeckt gut. Ich finde ___ lecker.", "acceptedAnswers": [["Er"], ["ihn"]], "explanation": "der Rindergulasch (masculin) : Er (nom.) / ihn (acc. !)." },
+        { "id": "5", "prompt": "5. der Obstsalat → ___ schmeckt gut. Ich finde ___ köstlich.", "acceptedAnswers": [["Er"], ["ihn"]], "explanation": "der Obstsalat (masculin) : Er (nom.) / ihn (acc. !)." },
+        { "id": "6", "prompt": "6. die Erdbeeren (Pl.) → ___ schmecken gut. Ich finde ___ lecker.", "acceptedAnswers": [["Sie"], ["sie"]], "explanation": "die Erdbeeren (pluriel) : Sie (nom.) / sie (acc.)." },
+        { "id": "7", "prompt": "7. die Forelle → ___ schmeckt gut. Ich finde ___ köstlich.", "acceptedAnswers": [["Sie"], ["sie"]], "explanation": "die Forelle (féminin) : Sie (nom.) / sie (acc.)." },
+        { "id": "8", "prompt": "8. der Käse → ___ schmeckt gut. Ich finde ___ lecker.", "acceptedAnswers": [["Er"], ["ihn"]], "explanation": "der Käse (masculin) : Er (nom.) / ihn (acc. !)." }
+      ]
+    },
+    {
+      "id": "A29",
+      "title": "Teil A — Im Restaurant (richtig / falsch)",
+      "instruction": "Réponds selon le dialogue entre Andreas et Beate (page 97).",
+      "type": "choice",
+      "grammarTip": "Résumé : Andreas boit de l'eau minérale, Beate un verre de vin blanc. Tous deux prennent du saumon (Lachs). Beate mange volontiers du poisson (elle était en Italie, jamais au Japon). Le fils d'Andreas étudie au Japon. Le repas était très bon (27,50 €).",
+      "items": [
+        { "id": "1", "prompt": "1. Beate trinkt zwei Gläser Weißwein.", "choices": ["richtig", "falsch"], "acceptedAnswers": ["falsch"], "explanation": "Faux : elle ne prend qu'un verre (ein Glas Weißwein)." },
+        { "id": "2", "prompt": "2. Andreas nimmt den Lachs.", "choices": ["richtig", "falsch"], "acceptedAnswers": ["richtig"], "explanation": "Vrai : Andreas commande le saumon." },
+        { "id": "3", "prompt": "3. Beate isst nur in Italien Fisch.", "choices": ["richtig", "falsch"], "acceptedAnswers": ["falsch"], "explanation": "Faux : elle mange aussi du saumon ici au restaurant." },
+        { "id": "4", "prompt": "4. Andreas findet rohen Fisch ungenießbar.", "choices": ["richtig", "falsch"], "acceptedAnswers": ["falsch"], "explanation": "Faux : il dit que c'est bon et sain (schmeckt gut und ist gesund)." },
+        { "id": "5", "prompt": "5. Der Sohn von Andreas wohnt zur Zeit in Japan.", "choices": ["richtig", "falsch"], "acceptedAnswers": ["richtig"], "explanation": "Vrai : son fils étudie au Japon." },
+        { "id": "6", "prompt": "6. Beate war noch nie in Japan.", "choices": ["richtig", "falsch"], "acceptedAnswers": ["richtig"], "explanation": "Vrai : elle dit « Ich war noch nie in Japan »." },
+        { "id": "7", "prompt": "7. Andreas hat das Essen nicht geschmeckt.", "choices": ["richtig", "falsch"], "acceptedAnswers": ["falsch"], "explanation": "Faux : il répond « Danke, sehr gut. »" }
+      ]
+    },
+    {
+      "id": "B1",
+      "title": "Teil B — Das Essen-und-Trinken-Quiz",
+      "instruction": "Réponds aux 6 questions de culture générale culinaire.",
+      "type": "choice",
+      "grammarTip": "Apprends les pays et prépositions d'origine : aus Südamerika (d'Amérique du Sud), in Venedig (à Venise), in Frankreich (en France).",
+      "items": [
+        { "id": "1", "prompt": "1. Woher kommt die Kartoffel?", "choices": ["aus Asien", "aus Europa", "aus Südamerika", "aus Afrika"], "acceptedAnswers": ["aus Südamerika"], "explanation": "La pomme de terre vient d'Amérique du Sud." },
+        { "id": "2", "prompt": "2. Was isst man in Deutschland traditionell zu Weihnachten (am 25.12.)?", "choices": ["Lachs", "Gans", "Rind", "Schwein"], "acceptedAnswers": ["Gans"], "explanation": "Traditionnellement : l'oie rôtie (die Gans)." },
+        { "id": "3", "prompt": "3. Wo war das erste Kaffeehaus (Café) in Europa?", "choices": ["in Venedig", "in Hamburg", "in Wien", "in Prag"], "acceptedAnswers": ["in Venedig"], "explanation": "Le tout premier café d'Europe a ouvert à Venise." },
+        { "id": "4", "prompt": "4. Der erste „Hamburger“: Wann war das?", "choices": ["1954", "1974", "1904", "1944"], "acceptedAnswers": ["1904"], "explanation": "En 1904 (Exposition universelle de Saint-Louis)." },
+        { "id": "5", "prompt": "5. Wo produziert man den meisten Wein?", "choices": ["in Spanien", "in Südafrika", "in Argentinien", "in Frankreich"], "acceptedAnswers": ["in Frankreich"], "explanation": "Selon le manuel : en France (in Frankreich)." },
+        { "id": "6", "prompt": "6. Was ist das teuerste Gewürz auf der Welt?", "choices": ["Pfeffer", "Safran", "Curry", "Ingwer"], "acceptedAnswers": ["Safran"], "explanation": "L'épice la plus chère du monde est le safran (Safran)." }
+      ]
+    },
+    {
+      "id": "B3",
+      "title": "Teil B — Die Kartoffel (Satzteile verbinden)",
+      "instruction": "Complète chaque phrase sur l'histoire de la pomme de terre.",
+      "type": "choice",
+      "grammarTip": "Vocabulaire : das Hauptnahrungsmittel (l'aliment de base), der Nachteil (l'inconvénient).",
+      "items": [
+        { "id": "1", "prompt": "1. Die Kartoffel kam im 16. Jahrhundert ...", "choices": ["aus Südamerika.", "auf verschiedene Weise.", "ist weltbekannt.", "einen Nachteil: Sie enthalten zu viel Fett."], "acceptedAnswers": ["aus Südamerika."], "explanation": "kam = Präteritum de kommen (aus Südamerika)." },
+        { "id": "2", "prompt": "2. Ab dem 17. Jahrhundert war die Kartoffel ...", "choices": ["das Hauptnahrungsmittel von armen Leuten.", "sind Salzkartoffeln sehr beliebt.", "aus Südamerika.", "ist weltbekannt."], "acceptedAnswers": ["das Hauptnahrungsmittel von armen Leuten."], "explanation": "Aliment de base des populations pauvres." },
+        { "id": "3", "prompt": "3. Das Bild „Die Kartoffelesser“ von Vincent van Gogh ...", "choices": ["ist weltbekannt.", "auf verschiedene Weise.", "aus Südamerika.", "einen Nachteil: Sie enthalten zu viel Fett."], "acceptedAnswers": ["ist weltbekannt."], "explanation": "weltbekannt = célèbre dans le monde entier." },
+        { "id": "4", "prompt": "4. Heute isst man Kartoffeln ...", "choices": ["auf verschiedene Weise.", "ist weltbekannt.", "das Hauptnahrungsmittel von armen Leuten.", "aus Südamerika."], "acceptedAnswers": ["auf verschiedene Weise."], "explanation": "auf verschiedene Weise = de différentes façons." },
+        { "id": "5", "prompt": "5. Pommes frites haben ...", "choices": ["einen Nachteil: Sie enthalten zu viel Fett.", "ist weltbekannt.", "aus Südamerika.", "auf verschiedene Weise."], "acceptedAnswers": ["einen Nachteil: Sie enthalten zu viel Fett."], "explanation": "einen Nachteil = un inconvénient (masculin accusatif)." }
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Teil C — Adjektive ohne Artikel (Nominativ & Akkusativ)",
+      "instruction": "Complète la terminaison de l'adjectif sans article (mot entier).",
+      "type": "fill_blank",
+      "grammarTip": "Sans article, l'adjectif prend la marque de l'article défini : Nom. masc. -er / Acc. masc. -en, fém. -e, neutre -es, pluriel -e.",
+      "items": [
+        { "id": "1", "prompt": "1. Ich esse gern ___ Schinken. (roh, Akk. masc.)", "acceptedAnswers": [["rohen"]], "explanation": "der Schinken (masculin accusatif) sans article → rohen (-en)." },
+        { "id": "2", "prompt": "2. ___ Milch schmeckt gut. (kalt, Nom. fém.)", "acceptedAnswers": [["Kalte"]], "explanation": "die Milch (féminin nominatif) sans article → Kalte (-e)." },
+        { "id": "3", "prompt": "3. Ich mag kein ___ Brot. (alt, Akk. neutr.)", "acceptedAnswers": [["altes"]], "explanation": "das Brot (neutre accusatif) → altes (-es)." },
+        { "id": "4", "prompt": "4. Wir essen ___ Eier. (gekocht, Akk. Pl.)", "acceptedAnswers": [["gekochte"]], "explanation": "die Eier (pluriel accusatif) sans article → gekochte (-e)." },
+        { "id": "5", "prompt": "5. ___ Fisch ist sehr gesund. (frisch, Nom. masc.)", "acceptedAnswers": [["Frischer"]], "explanation": "der Fisch (masculin nominatif) sans article → Frischer (-er)." },
+        { "id": "6", "prompt": "6. Ich kaufe ___ Äpfel. (süß, Akk. Pl.)", "acceptedAnswers": [["süße"]], "explanation": "die Äpfel (pluriel accusatif) sans article → süße (-e)." },
+        { "id": "7", "prompt": "7. Er trinkt ___ Bier. (kalt, Akk. neutr.)", "acceptedAnswers": [["kaltes"]], "explanation": "das Bier (neutre accusatif) sans article → kaltes (-es)." },
+        { "id": "8", "prompt": "8. Ich trinke gern ___ Tee. (grün, Akk. masc.)", "acceptedAnswers": [["grünen"]], "explanation": "der Tee (masculin accusatif) sans article → grünen (-en)." }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Teil C — Verbkonjugation (essen, nehmen, mögen, trinken)",
+      "instruction": "Complète les formes manquantes au présent.",
+      "type": "fill_blank",
+      "grammarTip": "essen (e→i : isst), nehmen (e→i + mm : nimmst/nimmt), mögen (ö→a au sg. : mag/magst/mag).",
+      "items": [
+        { "id": "1", "prompt": "essen\nich: ___\ndu: ___\ner/sie/es: isst\nwir: ___\nihr: ___\nsie/Sie: ___", "acceptedAnswers": [["esse"], ["isst"], ["essen"], ["esst"], ["essen"]], "explanation": "essen : du isst, er isst, ihr esst." },
+        { "id": "2", "prompt": "nehmen\nich: ___\ndu: ___\ner/sie/es: ___\nwir: nehmen\nihr: ___\nsie/Sie: ___", "acceptedAnswers": [["nehme"], ["nimmst"], ["nimmt"], ["nehmt"], ["nehmen"]], "explanation": "nehmen change e → i et double le m à du/er." },
+        { "id": "3", "prompt": "mögen\nich: ___\ndu: ___\ner/sie/es: ___\nwir: ___\nihr: mögt\nsie/Sie: ___", "acceptedAnswers": [["mag"], ["magst"], ["mag"], ["mögen"], ["mögen"]], "explanation": "mögen : mag, magst, mag au singulier." },
+        { "id": "4", "prompt": "trinken\nich: trinke\ndu: ___\ner/sie/es: ___\nwir: ___\nihr: ___\nsie/Sie: ___", "acceptedAnswers": [["trinkst"], ["trinkt"], ["trinken"], ["trinkt"], ["trinken"]], "explanation": "trinken est régulier au présent." }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "Teil C — Personalpronomen im Akkusativ (ihn / sie / es)",
+      "instruction": "Remplace le nom par le pronom COD correct à l'accusatif (ihn, sie ou es).",
+      "type": "fill_blank",
+      "grammarTip": "Masculin accusatif → ihn ! Féminin → sie, neutre → es, pluriel → sie.",
+      "items": [
+        { "id": "1", "prompt": "1. Isst du den Apfel? – Ja, ich esse ___.", "acceptedAnswers": [["ihn"]], "explanation": "der Apfel (masculin accusatif) → ihn." },
+        { "id": "2", "prompt": "2. Trinkst du die Milch? – Ja, ich trinke ___.", "acceptedAnswers": [["sie"]], "explanation": "die Milch (féminin) → sie." },
+        { "id": "3", "prompt": "3. Nimmst du das Brot? – Ja, ich nehme ___.", "acceptedAnswers": [["es"]], "explanation": "das Brot (neutre) → es." },
+        { "id": "4", "prompt": "4. Magst du den Käse? – Nein, ich mag ___ nicht.", "acceptedAnswers": [["ihn"]], "explanation": "der Käse (masculin accusatif) → ihn." },
+        { "id": "5", "prompt": "5. Kaufst du die Tomaten? – Ja, ich kaufe ___.", "acceptedAnswers": [["sie"]], "explanation": "die Tomaten (pluriel) → sie." },
+        { "id": "6", "prompt": "6. Trinkst du den Kaffee? – Nein, ich trinke ___ nicht.", "acceptedAnswers": [["ihn"]], "explanation": "der Kaffee (masculin accusatif) → ihn." },
+        { "id": "7", "prompt": "7. Isst du das Ei? – Ja, ich esse ___.", "acceptedAnswers": [["es"]], "explanation": "das Ei (neutre) → es." },
+        { "id": "8", "prompt": "8. Nimmst du die Suppe? – Ja, ich nehme ___.", "acceptedAnswers": [["sie"]], "explanation": "die Suppe (féminin) → sie." }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "Teil C — Präteritum von sein und haben",
+      "instruction": "Complète chaque phrase au passé avec war / warst / waren ou hatte / hattest / hatten.",
+      "type": "fill_blank",
+      "grammarTip": "sein → war (ich/er), warst (du), waren (wir/sie/Sie). haben → hatte (ich/er), hattest (du), hatten (wir/sie/Sie).",
+      "items": [
+        { "id": "1", "prompt": "1. Letztes Jahr ___ wir in Italien. (sein)", "acceptedAnswers": [["waren"]], "explanation": "wir + sein au passé → waren." },
+        { "id": "2", "prompt": "2. Ich ___ noch nie in Japan. (sein)", "acceptedAnswers": [["war"]], "explanation": "ich + sein au passé → war." },
+        { "id": "3", "prompt": "3. Wir ___ Glück. (haben)", "acceptedAnswers": [["hatten"]], "explanation": "wir + haben au passé → hatten." },
+        { "id": "4", "prompt": "4. ___ du gestern Hunger? (haben)", "acceptedAnswers": [["Hattest"]], "explanation": "du + haben au passé → Hattest (majuscule)." },
+        { "id": "5", "prompt": "5. Das Essen ___ ausgezeichnet. (sein)", "acceptedAnswers": [["war"]], "explanation": "das Essen (sg.) + sein → war." },
+        { "id": "6", "prompt": "6. Er ___ keine Zeit. (haben)", "acceptedAnswers": [["hatte"]], "explanation": "er + haben au passé → hatte." }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "Teil C — Imperativ (Sie) beim Kochen",
+      "instruction": "Forme des consignes polies à l'impératif avec Sie.",
+      "type": "transform",
+      "grammarTip": "Verbe + Sie + complément (Schneiden Sie die Zwiebeln!).",
+      "items": [
+        { "id": "1", "prompt": "die Kartoffeln schälen", "acceptedAnswers": ["Schälen Sie die Kartoffeln"], "explanation": "Schälen Sie + die Kartoffeln (pluriel accusatif)." },
+        { "id": "2", "prompt": "das Fleisch braten", "acceptedAnswers": ["Braten Sie das Fleisch"], "explanation": "Braten Sie + das Fleisch (neutre accusatif)." },
+        { "id": "3", "prompt": "die Karotten kochen", "acceptedAnswers": ["Kochen Sie die Karotten"], "explanation": "Kochen Sie + die Karotten (pluriel accusatif)." },
+        { "id": "4", "prompt": "die Äpfel waschen", "acceptedAnswers": ["Waschen Sie die Äpfel"], "explanation": "Waschen Sie + die Äpfel (pluriel accusatif)." },
+        { "id": "5", "prompt": "Salz und Pfeffer dazugeben", "acceptedAnswers": ["Geben Sie Salz und Pfeffer dazu"], "explanation": "dazugeben est séparable : Geben Sie ... dazu." }
+      ]
+    },
+    {
+      "id": "C6",
+      "title": "Teil C — Negation (kein / keine / keinen / nicht)",
+      "instruction": "Complète avec kein, keine, keinen ou nicht.",
+      "type": "fill_blank",
+      "grammarTip": "kein(e/en) nie un nom sans article (masculin accusatif → keinen). nicht nie un verbe, un adjectif ou un adverbe (nicht gern).",
+      "items": [
+        { "id": "1", "prompt": "1. Ich trinke ___ Kaffee.", "acceptedAnswers": [["keinen"]], "explanation": "der Kaffee est masculin accusatif → keinen." },
+        { "id": "2", "prompt": "2. Ich esse ___ Fleisch.", "acceptedAnswers": [["kein"]], "explanation": "das Fleisch est neutre accusatif → kein." },
+        { "id": "3", "prompt": "3. Sie mag ___ Milch.", "acceptedAnswers": [["keine"]], "explanation": "die Milch est féminin accusatif → keine." },
+        { "id": "4", "prompt": "4. Ich esse ___ gern Fisch.", "acceptedAnswers": [["nicht"]], "explanation": "La négation de gern est toujours nicht gern." },
+        { "id": "5", "prompt": "5. Das Schnitzel schmeckt ___ gut.", "acceptedAnswers": [["nicht"]], "explanation": "On nie l'adjectif gut → nicht." },
+        { "id": "6", "prompt": "6. Er isst ___ Äpfel.", "acceptedAnswers": [["keine"]], "explanation": "die Äpfel est au pluriel accusatif → keine." }
+      ]
+    },
+    {
+      "id": "D1",
+      "title": "Teil D — Wichtige Redemittel im Restaurant (FR → DE)",
+      "instruction": "Traduis ces phrases utiles au restaurant et dans les magasins en allemand.",
+      "type": "transform",
+      "grammarTip": "Formules polies : Ich hätte gern ... / Ich möchte bitte ... (+ accusatif).",
+      "items": [
+        { "id": "1", "prompt": "1. Je voudrais une tasse de café, s'il vous plaît.", "acceptedAnswers": ["Ich möchte eine Tasse Kaffee bitte", "Ich möchte bitte eine Tasse Kaffee", "Ich hätte gern eine Tasse Kaffee", "Ich hätte gerne eine Tasse Kaffee"], "explanation": "eine Tasse Kaffee (féminin accusatif)." },
+        { "id": "2", "prompt": "2. Je prends le saumon.", "acceptedAnswers": ["Ich nehme den Lachs"], "explanation": "der Lachs est masculin accusatif → den Lachs." },
+        { "id": "3", "prompt": "3. Bon appétit !", "acceptedAnswers": ["Guten Appetit"], "explanation": "Expression figée à l'accusatif masculin : Guten Appetit!" },
+        { "id": "4", "prompt": "4. Santé ! (avec de la bière)", "acceptedAnswers": ["Prost"], "explanation": "Prost ! (ou Zum Wohl ! pour le vin)." },
+        { "id": "5", "prompt": "5. L'addition, s'il vous plaît !", "acceptedAnswers": ["Die Rechnung bitte", "Ich möchte zahlen bitte", "Ich möchte bitte zahlen"], "explanation": "Die Rechnung bitte! / Ich möchte zahlen!" },
+        { "id": "6", "prompt": "6. Je trouve la soupe trop salée.", "acceptedAnswers": ["Ich finde die Suppe zu salzig"], "explanation": "die Suppe (féminin accusatif)." },
+        { "id": "7", "prompt": "7. Je trouve le fromage délicieux.", "acceptedAnswers": ["Ich finde den Käse lecker", "Ich finde den Käse köstlich"], "explanation": "der Käse est masculin accusatif → den Käse." },
+        { "id": "8", "prompt": "8. C'était très bon.", "acceptedAnswers": ["Es war sehr gut", "Das Essen war sehr gut", "Es hat sehr gut geschmeckt"], "explanation": "Präteritum de sein : Es war sehr gut." },
+        { "id": "9", "prompt": "9. Je n'aime pas la viande.", "acceptedAnswers": ["Ich mag kein Fleisch", "Ich esse nicht gern Fleisch", "Ich esse nicht gerne Fleisch"], "explanation": "das Fleisch (neutre accusatif) → kein Fleisch." },
+        { "id": "10", "prompt": "10. J'aimerais un verre d'eau minérale.", "acceptedAnswers": ["Ich hätte gern ein Glas Mineralwasser", "Ich hätte gerne ein Glas Mineralwasser", "Ich möchte ein Glas Mineralwasser"], "explanation": "das Glas (neutre accusatif) → ein Glas." },
+        { "id": "11", "prompt": "11. Vous désirez ? (au magasin)", "acceptedAnswers": ["Sie wünschen", "Was möchten Sie"], "explanation": "Formule courante du vendeur : Sie wünschen?" },
+        { "id": "12", "prompt": "12. C'est tout ? (au magasin)", "acceptedAnswers": ["Ist das alles", "Sonst noch etwas"], "explanation": "Ist das alles? / Sonst noch etwas?" }
+      ]
+    }
+  ]
+}

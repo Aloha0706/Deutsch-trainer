@@ -1,0 +1,200 @@
+{
+  "bookId": "begegnungen_a1",
+  "bookTitle": "Begegnungen A1+",
+  "chapterId": "kap01",
+  "title": "Kapitel 1 — Erste Kontakte (Teil A, B, C, D)",
+  "verifiedByHuman": false,
+  "exercises": [
+    {
+      "id": "A5",
+      "title": "Teil A — Länder und Sprachen",
+      "instruction": "Écris la langue principale parlée dans chaque pays (attention à la majuscule en allemand !).",
+      "type": "fill_blank",
+      "grammarTip": "En allemand, les noms de langues prennent toujours une majuscule (Deutsch, Französisch, Englisch).",
+      "items": [
+        { "id": "1", "prompt": "1. Deutschland → ___", "acceptedAnswers": [["Deutsch"]], "explanation": "En Allemagne, on parle Deutsch." },
+        { "id": "2", "prompt": "2. Frankreich → ___", "acceptedAnswers": [["Französisch"]], "explanation": "En France, on parle Französisch (attention au ö)." },
+        { "id": "3", "prompt": "3. Spanien → ___", "acceptedAnswers": [["Spanisch"]], "explanation": "En Espagne, on parle Spanisch." },
+        { "id": "4", "prompt": "4. Italien → ___", "acceptedAnswers": [["Italienisch"]], "explanation": "En Italie, on parle Italienisch." },
+        { "id": "5", "prompt": "5. England → ___", "acceptedAnswers": [["Englisch"]], "explanation": "En Angleterre, on parle Englisch." },
+        { "id": "6", "prompt": "6. Russland → ___", "acceptedAnswers": [["Russisch"]], "explanation": "En Russie, on parle Russisch." },
+        { "id": "7", "prompt": "7. Japan → ___", "acceptedAnswers": [["Japanisch"]], "explanation": "Au Japon, on parle Japanisch." },
+        { "id": "8", "prompt": "8. Polen → ___", "acceptedAnswers": [["Polnisch"]], "explanation": "En Pologne, on parle Polnisch." }
+      ]
+    },
+    {
+      "id": "A12",
+      "title": "Teil A — Berufe (maskulin → feminin)",
+      "instruction": "Écris la forme féminine de chaque métier avec l'article défini (die ...-in).",
+      "type": "fill_blank",
+      "grammarTip": "La plupart des métiers féminins se forment en ajoutant -in au masculin (parfois avec un Umlaut : der Arzt → die Ärztin).",
+      "items": [
+        { "id": "1", "prompt": "1. der Lehrer → ___", "acceptedAnswers": [["die Lehrerin", "Lehrerin"]], "explanation": "der Lehrer → die Lehrerin." },
+        { "id": "2", "prompt": "2. der Arzt → ___", "acceptedAnswers": [["die Ärztin", "Ärztin"]], "explanation": "der Arzt prend un Umlaut au féminin → die Ärztin." },
+        { "id": "3", "prompt": "3. der Student → ___", "acceptedAnswers": [["die Studentin", "Studentin"]], "explanation": "der Student → die Studentin." },
+        { "id": "4", "prompt": "4. der Ingenieur → ___", "acceptedAnswers": [["die Ingenieurin", "Ingenieurin"]], "explanation": "der Ingenieur → die Ingenieurin." },
+        { "id": "5", "prompt": "5. der Informatiker → ___", "acceptedAnswers": [["die Informatikerin", "Informatikerin"]], "explanation": "der Informatiker → die Informatikerin." },
+        { "id": "6", "prompt": "6. der Sekretär → ___", "acceptedAnswers": [["die Sekretärin", "Sekretärin"]], "explanation": "der Sekretär → die Sekretärin." },
+        { "id": "7", "prompt": "7. der Architekt → ___", "acceptedAnswers": [["die Architektin", "Architektin"]], "explanation": "der Architekt → die Architektin." },
+        { "id": "8", "prompt": "8. der Journalist → ___", "acceptedAnswers": [["die Journalistin", "Journalistin"]], "explanation": "der Journalist → die Journalistin." }
+      ]
+    },
+    {
+      "id": "A15",
+      "title": "Teil A — Zahlen schreiben",
+      "instruction": "Écris chaque nombre en toutes lettres en allemand.",
+      "type": "fill_blank",
+      "grammarTip": "En allemand, à partir de 21, on dit d'abord les unités puis « und » puis les dizaines, le tout en un seul mot (einundzwanzig).",
+      "items": [
+        { "id": "1", "prompt": "12 → ___", "acceptedAnswers": [["zwölf"]], "explanation": "12 = zwölf (attention au ö)." },
+        { "id": "2", "prompt": "16 → ___", "acceptedAnswers": [["sechzehn"]], "explanation": "16 = sechzehn (le -s de sechs disparaît)." },
+        { "id": "3", "prompt": "17 → ___", "acceptedAnswers": [["siebzehn"]], "explanation": "17 = siebzehn (le -en de sieben disparaît)." },
+        { "id": "4", "prompt": "21 → ___", "acceptedAnswers": [["einundzwanzig"]], "explanation": "21 = ein-und-zwanzig (tout attaché, sans -s à ein)." },
+        { "id": "5", "prompt": "35 → ___", "acceptedAnswers": [["fünfunddreißig"]], "explanation": "35 = fünf-und-dreißig (attention au ß de dreißig)." },
+        { "id": "6", "prompt": "48 → ___", "acceptedAnswers": [["achtundvierzig"]], "explanation": "48 = acht-und-vierzig." },
+        { "id": "7", "prompt": "60 → ___", "acceptedAnswers": [["sechzig"]], "explanation": "60 = sechzig (sans -s)." },
+        { "id": "8", "prompt": "100 → ___", "acceptedAnswers": [["hundert", "einhundert"]], "explanation": "100 = hundert (ou einhundert)." }
+      ]
+    },
+    {
+      "id": "A22",
+      "title": "Teil A — Formell (Sie) oder informell (du)?",
+      "instruction": "Indique si chaque phrase appartient au registre formel (Sie) ou informel (du).",
+      "type": "choice",
+      "grammarTip": "Sie (majuscule, verbe en -en) s'utilise pour vouvoyer poliment ; du (verbe en -st) pour tutoyer.",
+      "items": [
+        { "id": "1", "prompt": "Guten Tag! Wie heißen Sie?", "choices": ["formell (Sie)", "informell (du)"], "acceptedAnswers": ["formell (Sie)"], "explanation": "Guten Tag + Sie → registre formel." },
+        { "id": "2", "prompt": "Hallo! Wie heißt du?", "choices": ["formell (Sie)", "informell (du)"], "acceptedAnswers": ["informell (du)"], "explanation": "Hallo + du → registre informel." },
+        { "id": "3", "prompt": "Woher kommen Sie?", "choices": ["formell (Sie)", "informell (du)"], "acceptedAnswers": ["formell (Sie)"], "explanation": "kommen Sie → registre formel." },
+        { "id": "4", "prompt": "Tschüs! Bis morgen!", "choices": ["formell (Sie)", "informell (du)"], "acceptedAnswers": ["informell (du)"], "explanation": "Tschüs est familier (salut / bye)." },
+        { "id": "5", "prompt": "Auf Wiedersehen, Herr Müller!", "choices": ["formell (Sie)", "informell (du)"], "acceptedAnswers": ["formell (Sie)"], "explanation": "Auf Wiedersehen + Herr + nom → registre formel." },
+        { "id": "6", "prompt": "Wo wohnst du?", "choices": ["formell (Sie)", "informell (du)"], "acceptedAnswers": ["informell (du)"], "explanation": "wohnst du → registre informel." }
+      ]
+    },
+    {
+      "id": "B1",
+      "title": "Teil B — Deutschsprachige Länder (D-A-CH)",
+      "instruction": "Choisis la bonne réponse sur l'Allemagne (D), l'Autriche (A) et la Suisse (CH).",
+      "type": "choice",
+      "grammarTip": "D-A-CH = Deutschland (Berlin), Österreich (Wien), Schweiz (Bern).",
+      "items": [
+        { "id": "1", "prompt": "Was ist die Hauptstadt von Deutschland?", "choices": ["Berlin", "München", "Hamburg", "Köln"], "acceptedAnswers": ["Berlin"], "explanation": "La capitale de l'Allemagne est Berlin." },
+        { "id": "2", "prompt": "Was ist die Hauptstadt von Österreich?", "choices": ["Wien", "Salzburg", "Zürich", "Bern"], "acceptedAnswers": ["Wien"], "explanation": "La capitale de l'Autriche (Österreich) est Vienne (Wien)." },
+        { "id": "3", "prompt": "Was ist die Hauptstadt der Schweiz?", "choices": ["Bern", "Genf", "Zürich", "Basel"], "acceptedAnswers": ["Bern"], "explanation": "La capitale fédérale de la Suisse est Berne (Bern)." },
+        { "id": "4", "prompt": "Welche Währung hat die Schweiz?", "choices": ["Schweizer Franken", "Euro", "Dollar", "Mark"], "acceptedAnswers": ["Schweizer Franken"], "explanation": "La Suisse utilise le franc suisse (Schweizer Franken)." },
+        { "id": "5", "prompt": "Welche Sprachen spricht man in der Schweiz?", "choices": ["Deutsch, Französisch, Italienisch, Rätoromanisch", "Nur Deutsch", "Deutsch und Englisch", "Deutsch und Spanisch"], "acceptedAnswers": ["Deutsch, Französisch, Italienisch, Rätoromanisch"], "explanation": "La Suisse a quatre langues nationales." }
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Teil C — Verbkonjugation (heißen, kommen, wohnen, sprechen, sein)",
+      "instruction": "Complète les cases vides pour chaque verbe au présent.",
+      "type": "fill_blank",
+      "grammarTip": "Terminaisons régulières : ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. Exceptions : du heißt, sprechen (e→i), sein (bin/bist/ist/sind/seid).",
+      "items": [
+        { "id": "1", "prompt": "heißen\nich: ___\ndu: ___\ner/sie/es: heißt\nwir: ___\nihr: ___\nsie/Sie: ___", "acceptedAnswers": [["heiße"], ["heißt"], ["heißen"], ["heißt"], ["heißen"]], "explanation": "Après -ß, pas de -s à du : du heißt (identique à er/ihr)." },
+        { "id": "2", "prompt": "kommen\nich: ___\ndu: ___\ner/sie/es: ___\nwir: kommen\nihr: ___\nsie/Sie: ___", "acceptedAnswers": [["komme"], ["kommst"], ["kommt"], ["kommt"], ["kommen"]], "explanation": "kommen est parfaitement régulier." },
+        { "id": "3", "prompt": "wohnen\nich: wohne\ndu: ___\ner/sie/es: ___\nwir: ___\nihr: ___\nsie/Sie: ___", "acceptedAnswers": [["wohnst"], ["wohnt"], ["wohnen"], ["wohnt"], ["wohnen"]], "explanation": "wohnen est parfaitement régulier." },
+        { "id": "4", "prompt": "sprechen\nich: ___\ndu: ___\ner/sie/es: ___\nwir: ___\nihr: sprecht\nsie/Sie: ___", "acceptedAnswers": [["spreche"], ["sprichst"], ["spricht"], ["sprechen"], ["sprechen"]], "explanation": "sprechen est fort : e → i à du (sprichst) et er/sie/es (spricht)." },
+        { "id": "5", "prompt": "sein\nich: ___\ndu: ___\ner/sie/es: ___\nwir: ___\nihr: ___\nsie/Sie: sind", "acceptedAnswers": [["bin"], ["bist"], ["ist"], ["sind"], ["seid"]], "explanation": "sein est irrégulier à toutes les personnes." }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Teil C — W-Fragen ergänzen",
+      "instruction": "Complète chaque question avec le bon mot interrogatif de la banque de mots.",
+      "type": "fill_blank",
+      "wordBank": ["Wie", "Woher", "Wo", "Was", "Welche"],
+      "grammarTip": "Wie = comment, Woher = d'où, Wo = où (fixe), Was = quoi/profession, Welche = quelle(s).",
+      "items": [
+        { "id": "1", "prompt": "1. ___ heißen Sie?", "acceptedAnswers": [["Wie"]], "explanation": "Pour demander le nom → Wie." },
+        { "id": "2", "prompt": "2. ___ kommen Sie?", "acceptedAnswers": [["Woher"]], "explanation": "Origine avec kommen → Woher." },
+        { "id": "3", "prompt": "3. ___ wohnen Sie?", "acceptedAnswers": [["Wo"]], "explanation": "Lieu fixe avec wohnen → Wo." },
+        { "id": "4", "prompt": "4. ___ sind Sie von Beruf?", "acceptedAnswers": [["Was"]], "explanation": "Expression figée : Was sind Sie von Beruf?" },
+        { "id": "5", "prompt": "5. ___ Sprachen sprechen Sie?", "acceptedAnswers": [["Welche"]], "explanation": "Devant un nom pluriel (Sprachen) → Welche." },
+        { "id": "6", "prompt": "6. ___ ist Ihre Telefonnummer?", "acceptedAnswers": [["Wie"]], "explanation": "En allemand, un numéro se demande avec Wie." }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "Teil C — Verben im Dialog ergänzen",
+      "instruction": "Conjugue le verbe entre parenthèses pour compléter chaque phrase.",
+      "type": "fill_blank",
+      "grammarTip": "Vérifie bien le sujet : ich (-e), du (-st), er/sie (-t), Sie (-en).",
+      "items": [
+        { "id": "1", "prompt": "1. Ich ___ Markus Weber. (heißen)", "acceptedAnswers": [["heiße"]], "explanation": "ich + heißen → heiße." },
+        { "id": "2", "prompt": "2. ___ du aus Österreich? (kommen)", "acceptedAnswers": [["Kommst"]], "explanation": "du + kommen → Kommst (majuscule)." },
+        { "id": "3", "prompt": "3. Frau Klein ___ in Frankfurt. (wohnen)", "acceptedAnswers": [["wohnt"]], "explanation": "Frau Klein (= sie sg.) → wohnt." },
+        { "id": "4", "prompt": "4. Wo ___ Sie? (arbeiten)", "acceptedAnswers": [["arbeiten"]], "explanation": "Sie + arbeiten → arbeiten." },
+        { "id": "5", "prompt": "5. Mein Kollege ___ sehr gut Englisch. (sprechen)", "acceptedAnswers": [["spricht"]], "explanation": "sprechen (e → i) : er spricht." },
+        { "id": "6", "prompt": "6. Was ___ du von Beruf? (sein)", "acceptedAnswers": [["bist"]], "explanation": "du + sein → bist." },
+        { "id": "7", "prompt": "7. Wir ___ Deutsch und Französisch. (lernen)", "acceptedAnswers": [["lernen"]], "explanation": "wir + lernen → lernen." },
+        { "id": "8", "prompt": "8. ___ ihr Studenten? (sein)", "acceptedAnswers": [["Seid"]], "explanation": "ihr + sein → Seid (majuscule)." }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "Teil C — Personalpronomen (er / sie / Sie)",
+      "instruction": "Choisis le bon pronom personnel.",
+      "type": "choice",
+      "grammarTip": "er = il, sie = elle / ils / elles, Sie (majuscule) = vous de politesse.",
+      "items": [
+        { "id": "1", "prompt": "1. Das ist Herr Braun. ___ kommt aus München.", "choices": ["Er", "Sie", "Es"], "acceptedAnswers": ["Er"], "explanation": "Herr Braun (masculin singulier) → Er." },
+        { "id": "2", "prompt": "2. Das ist Frau Meyer. ___ ist Ärztin.", "choices": ["Er", "Sie", "Es"], "acceptedAnswers": ["Sie"], "explanation": "Frau Meyer (féminin singulier) → Sie." },
+        { "id": "3", "prompt": "3. Guten Tag, Herr Graf! Woher kommen ___?", "choices": ["er", "sie", "Sie"], "acceptedAnswers": ["Sie"], "explanation": "Adresse polie à Herr Graf → Sie (majuscule)." },
+        { "id": "4", "prompt": "4. Anna und Tom wohnen in Bonn. ___ arbeiten dort.", "choices": ["Er", "Sie", "Es"], "acceptedAnswers": ["Sie"], "explanation": "Deux personnes (pluriel) → sie (majuscule en début de phrase)." },
+        { "id": "5", "prompt": "5. Das ist mein Kollege. ___ spricht Japanisch.", "choices": ["Er", "Sie", "Es"], "acceptedAnswers": ["Er"], "explanation": "mein Kollege (masculin) → Er." },
+        { "id": "6", "prompt": "6. Das ist meine Kollegin. ___ wohnt in Wien.", "choices": ["Er", "Sie", "Es"], "acceptedAnswers": ["Sie"], "explanation": "meine Kollegin (féminin) → Sie." }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "Teil C — Satzbau (Aussagesatz & Fragesatz)",
+      "instruction": "Remets les blocs dans le bon ordre (verbe conjugué en 2e position).",
+      "type": "reorder",
+      "grammarTip": "En allemand, le verbe conjugué est toujours en 2e position dans les phrases affirmatives et les questions en W.",
+      "items": [
+        { "id": "1", "prompt": "Construis la phrase :", "tokens": ["Anna Müller", "Ich", "heiße"], "acceptedAnswers": ["Ich heiße Anna Müller"], "explanation": "Ich (1) + heiße (2) + Anna Müller (3)." },
+        { "id": "2", "prompt": "Construis la question :", "tokens": ["Sie", "Woher", "kommen"], "acceptedAnswers": ["Woher kommen Sie"], "explanation": "Woher (1) + kommen (2) + Sie (3)." },
+        { "id": "3", "prompt": "Construis la phrase :", "tokens": ["in München", "wohnt", "Er"], "acceptedAnswers": ["Er wohnt in München"], "explanation": "Er (1) + wohnt (2) + in München (3)." },
+        { "id": "4", "prompt": "Construis la phrase :", "tokens": ["Deutsch und Englisch", "spreche", "Ich"], "acceptedAnswers": ["Ich spreche Deutsch und Englisch"], "explanation": "Ich (1) + spreche (2) + Deutsch und Englisch (3)." },
+        { "id": "5", "prompt": "Construis la question :", "tokens": ["von Beruf", "sind", "Was", "Sie"], "acceptedAnswers": ["Was sind Sie von Beruf"], "explanation": "Was (1) + sind (2) + Sie (3) + von Beruf (4)." }
+      ]
+    },
+    {
+      "id": "C6",
+      "title": "Teil C — Präpositionen (aus / in / bei / als)",
+      "instruction": "Complète chaque phrase avec la bonne préposition.",
+      "type": "fill_blank",
+      "wordBank": ["aus", "in", "bei", "als"],
+      "grammarTip": "aus + pays/ville d'origine, in + ville/pays où on habite, bei + entreprise, als + profession.",
+      "items": [
+        { "id": "1", "prompt": "1. Ich komme ___ Frankreich.", "acceptedAnswers": [["aus"]], "explanation": "Origine → aus." },
+        { "id": "2", "prompt": "2. Ich wohne ___ Berlin.", "acceptedAnswers": [["in"]], "explanation": "Lieu de résidence → in." },
+        { "id": "3", "prompt": "3. Er arbeitet ___ Siemens.", "acceptedAnswers": [["bei"]], "explanation": "Devant un nom d'entreprise → bei." },
+        { "id": "4", "prompt": "4. Sie arbeitet ___ Ingenieurin.", "acceptedAnswers": [["als"]], "explanation": "Devant un métier (sans article) → als." },
+        { "id": "5", "prompt": "5. Mein Bruder arbeitet ___ München.", "acceptedAnswers": [["in"]], "explanation": "Devant une ville (lieu fixe) → in." },
+        { "id": "6", "prompt": "6. Kommst du ___ Spanien?", "acceptedAnswers": [["aus"]], "explanation": "Origine → aus." }
+      ]
+    },
+    {
+      "id": "D1",
+      "title": "Teil D — Wichtige Redemittel (Rückblick FR → DE)",
+      "instruction": "Traduis ces phrases de base pour se présenter en allemand.",
+      "type": "transform",
+      "grammarTip": "Pense à la majuscule sur les noms, les langues et Sie (politesse).",
+      "items": [
+        { "id": "1", "prompt": "1. Je m'appelle Thomas.", "acceptedAnswers": ["Ich heiße Thomas", "Mein Name ist Thomas"], "explanation": "Ich heiße ... ou Mein Name ist ..." },
+        { "id": "2", "prompt": "2. Comment vous appelez-vous ?", "acceptedAnswers": ["Wie heißen Sie", "Wie ist Ihr Name"], "explanation": "Forme polie avec Sie." },
+        { "id": "3", "prompt": "3. D'où venez-vous ?", "acceptedAnswers": ["Woher kommen Sie"], "explanation": "Woher = d'où." },
+        { "id": "4", "prompt": "4. Je viens de France.", "acceptedAnswers": ["Ich komme aus Frankreich"], "explanation": "aus + pays d'origine." },
+        { "id": "5", "prompt": "5. Où habitez-vous ?", "acceptedAnswers": ["Wo wohnen Sie"], "explanation": "Wo = où (fixe)." },
+        { "id": "6", "prompt": "6. J'habite à Paris.", "acceptedAnswers": ["Ich wohne in Paris"], "explanation": "in + ville." },
+        { "id": "7", "prompt": "7. Quelle est votre profession ?", "acceptedAnswers": ["Was sind Sie von Beruf"], "explanation": "Expression figée : Was sind Sie von Beruf?" },
+        { "id": "8", "prompt": "8. Je suis étudiant.", "acceptedAnswers": ["Ich bin Student"], "explanation": "Pas d'article devant un métier/statut !" },
+        { "id": "9", "prompt": "9. Je parle français et un peu allemand.", "acceptedAnswers": ["Ich spreche Französisch und ein bisschen Deutsch"], "explanation": "Les langues prennent une majuscule." },
+        { "id": "10", "prompt": "10. Enchanté !", "acceptedAnswers": ["Freut mich", "Sehr erfreut"], "explanation": "Freut mich ! (ravi de vous rencontrer)." }
+      ]
+    }
+  ]
+}

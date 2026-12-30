@@ -2,9 +2,233 @@
   "bookId": "begegnungen_a1",
   "bookTitle": "Begegnungen A1+",
   "chapterId": "kap05",
-  "title": "Kapitel 5 — Teil C : Übungen zu Grammatik und Wortschatz",
+  "title": "Kapitel 5 — Alltag (Teil A, B, C, D)",
   "verifiedByHuman": false,
   "exercises": [
+    {
+      "id": "A7",
+      "title": "Teil A — Wie lange dauert ... ? (Zeitdauer)",
+      "instruction": "Indique la durée en minutes (chiffre seul).",
+      "type": "fill_blank",
+      "grammarTip": "eine Stunde = 60 Minuten • eine halbe Stunde = 30 Min. • anderthalb Stunden = 90 Min. • zweieinhalb Stunden = 150 Min.",
+      "items": [
+        { "id": "1", "prompt": "1. Wie lange dauert ½ (eine halbe) Stunde? → ___ Minuten.", "acceptedAnswers": [["30", "dreißig"]], "explanation": "½ heure = 30 minutes." },
+        { "id": "2", "prompt": "2. Wie lange dauern 2 (zwei) Stunden? → ___ Minuten.", "acceptedAnswers": [["120", "hundertzwanzig"]], "explanation": "2 × 60 = 120 minutes." },
+        { "id": "3", "prompt": "3. Wie lange dauern 1 ½ (anderthalb) Stunden? → ___ Minuten.", "acceptedAnswers": [["90", "neunzig"]], "explanation": "1 h 30 = 90 minutes." },
+        { "id": "4", "prompt": "4. Wie lange dauern 2 ½ (zweieinhalb) Stunden? → ___ Minuten.", "acceptedAnswers": [["150", "hundertfünfzig"]], "explanation": "2 h 30 = 150 minutes." }
+      ]
+    },
+    {
+      "id": "A9",
+      "title": "Teil A — Wer muss etwas tun? (müssen)",
+      "instruction": "Forme une phrase avec le verbe modal müssen (ex. « Martin muss heute 55 E-Mails beantworten. »).",
+      "type": "transform",
+      "grammarTip": "müssen en 2e position (ich muss, du musst, er muss, wir müssen, ihr müsst) et l'infinitif tout à la fin.",
+      "items": [
+        { "id": "1", "prompt": "1. ich : einen Termin mit Frau Kümmel vereinbaren", "acceptedAnswers": ["Ich muss einen Termin mit Frau Kümmel vereinbaren", "Ich muss heute einen Termin mit Frau Kümmel vereinbaren"], "explanation": "einen Termin = masculin accusatif ; mit Frau Kümmel = datif." },
+        { "id": "2", "prompt": "2. Irina : zwei Kollegen in München anrufen", "acceptedAnswers": ["Irina muss zwei Kollegen in München anrufen", "Irina muss heute zwei Kollegen in München anrufen"], "explanation": "anrufen reste soudé à l'infinitif à la fin après muss." },
+        { "id": "3", "prompt": "3. du : ein Gespräch mit dem Computerspezialisten führen", "acceptedAnswers": ["Du musst ein Gespräch mit dem Computerspezialisten führen", "Du musst heute ein Gespräch mit dem Computerspezialisten führen"], "explanation": "du → musst ; mit dem Computerspezialisten = datif masculin." },
+        { "id": "4", "prompt": "4. wir : ein Angebot für die Firma MEFA schreiben", "acceptedAnswers": ["Wir müssen ein Angebot für die Firma MEFA schreiben", "Wir müssen heute ein Angebot für die Firma MEFA schreiben"], "explanation": "für die Firma = accusatif féminin." },
+        { "id": "5", "prompt": "5. Otto : den Computer reparieren", "acceptedAnswers": ["Otto muss den Computer reparieren", "Otto muss heute den Computer reparieren"], "explanation": "den Computer = masculin accusatif." },
+        { "id": "6", "prompt": "6. ich : meine E-Mails lesen", "acceptedAnswers": ["Ich muss meine E-Mails lesen", "Ich muss heute meine E-Mails lesen"], "explanation": "meine E-Mails = pluriel accusatif." },
+        { "id": "7", "prompt": "7. ihr : Gäste begrüßen", "acceptedAnswers": ["Ihr müsst Gäste begrüßen", "Ihr müsst heute Gäste begrüßen"], "explanation": "ihr → müsst (garde l'Umlaut ü)." }
+      ]
+    },
+    {
+      "id": "A10",
+      "title": "Teil A — Wer soll etwas tun? (sollen)",
+      "instruction": "Forme une phrase avec le verbe modal sollen (ordres/consignes de Herr Krause).",
+      "type": "transform",
+      "grammarTip": "sollen : ich soll, du sollst, er/sie/es soll, wir sollen, ihr sollt, sie/Sie sollen.",
+      "items": [
+        { "id": "1", "prompt": "1. die Sekretärin : für Herrn Krause ein Hotelzimmer buchen", "acceptedAnswers": ["Die Sekretärin soll für Herrn Krause ein Hotelzimmer buchen"], "explanation": "die Sekretärin → soll ; für + accusatif (Herrn Krause, ein Hotelzimmer)." },
+        { "id": "2", "prompt": "2. du : einen Tisch im Restaurant für zwei Personen reservieren", "acceptedAnswers": ["Du sollst einen Tisch im Restaurant für zwei Personen reservieren"], "explanation": "du → sollst ; einen Tisch = masculin accusatif." },
+        { "id": "3", "prompt": "3. Maria : zwei Briefe aus Portugal übersetzen", "acceptedAnswers": ["Maria soll zwei Briefe aus Portugal übersetzen"], "explanation": "Maria → soll ; übersetzen reste à la fin." },
+        { "id": "4", "prompt": "4. ich : einen Blumenstrauß für Frau Krause bestellen", "acceptedAnswers": ["Ich soll einen Blumenstrauß für Frau Krause bestellen"], "explanation": "ich → soll ; einen Blumenstrauß = masculin accusatif." },
+        { "id": "5", "prompt": "5. Peter : Herrn McDonald in Amerika anrufen", "acceptedAnswers": ["Peter soll Herrn McDonald in Amerika anrufen"], "explanation": "anrufen reste en un mot à la fin après soll." },
+        { "id": "6", "prompt": "6. ihr : den Termin mit Frau Kümmel absagen", "acceptedAnswers": ["Ihr sollt den Termin mit Frau Kümmel absagen"], "explanation": "ihr → sollt ; absagen reste soudé à la fin." },
+        { "id": "7", "prompt": "7. Hans : ein Computerproblem lösen", "acceptedAnswers": ["Hans soll ein Computerproblem lösen"], "explanation": "Hans → soll ; ein Computerproblem = neutre accusatif." }
+      ]
+    },
+    {
+      "id": "A11b",
+      "title": "Teil A — Der Terminkalender von Paul Feuerstein",
+      "instruction": "Complète le récit de la journée de Paul avec le verbe conjugué adapté (ou l'infinitif après muss).",
+      "type": "fill_blank",
+      "wordBank": ["fahren", "vereinbaren", "essen", "haben", "ankommen", "lesen", "buchen", "anrufen", "führen", "begrüßen"],
+      "grammarTip": "Verbe conjugué en 2e position (inversion après Um 10.00 Uhr, Danach, Zum Schluss), ou infinitif tout à la fin après muss.",
+      "items": [
+        { "id": "1", "prompt": "1. Um halb zehn ___ er die Firma KOPO an.", "acceptedAnswers": [["ruft"]], "explanation": "anrufen est séparable : ruft ... an." },
+        { "id": "2", "prompt": "2. Er muss einen Termin ___.", "acceptedAnswers": [["vereinbaren"]], "explanation": "Après muss, infinitif vereinbaren à la fin." },
+        { "id": "3", "prompt": "3. Um 10.00 Uhr ___ er zum Flughafen.", "acceptedAnswers": [["fährt"]], "explanation": "fahren (a → ä) : fährt er." },
+        { "id": "4", "prompt": "4. Um 11.00 Uhr ___ die Gäste aus Italien ___.", "acceptedAnswers": [["kommen"], ["an"]], "explanation": "ankommen est séparable : die Gäste (pl.) kommen ... an." },
+        { "id": "5", "prompt": "5. Herr Feuerstein muss die Gäste ___.", "acceptedAnswers": [["begrüßen"]], "explanation": "Après muss, infinitif begrüßen à la fin." },
+        { "id": "6", "prompt": "6. Um 12.00 Uhr ___ Herr Feuerstein im „Ratskeller“ zu Mittag.", "acceptedAnswers": [["isst"]], "explanation": "essen (e → i) : isst Herr Feuerstein." },
+        { "id": "7", "prompt": "7. Danach ___ er eine Besprechung mit den Gästen.", "acceptedAnswers": [["hat"]], "explanation": "eine Besprechung haben → hat er." },
+        { "id": "8", "prompt": "8. Um 15.00 Uhr muss er ein Gespräch mit dem Informatiker ___.", "acceptedAnswers": [["führen"]], "explanation": "ein Gespräch führen (infinitif après muss)." },
+        { "id": "9", "prompt": "9. Zum Schluss ___ er einen Flug und ein Hotelzimmer im Internet.", "acceptedAnswers": [["bucht"]], "explanation": "buchen → bucht er." }
+      ]
+    },
+    {
+      "id": "A15",
+      "title": "Teil A — Der Tag von Paul Feuerstein (richtig / falsch)",
+      "instruction": "Réponds selon le dialogue A14 entre Paul et Barbara (page 117).",
+      "type": "choice",
+      "grammarTip": "Résumé : Tout est allé de travers (« schrecklich »). Paul n'avait plus d'essence (pas de panne mécanique), il a dû courir à une station-service et est arrivé à 13 h au lieu de 11 h. Il n'a rien mangé de la journée.",
+      "items": [
+        { "id": "1", "prompt": "1. Paul hatte einen schlechten Tag.", "choices": ["richtig", "falsch"], "acceptedAnswers": ["richtig"], "explanation": "Vrai : « Ach, er war schrecklich. Alles ist schief gegangen. »" },
+        { "id": "2", "prompt": "2. Sein Auto war kaputt.", "choices": ["richtig", "falsch"], "acceptedAnswers": ["falsch"], "explanation": "Faux : il n'avait simplement plus d'essence (kein Benzin mehr)." },
+        { "id": "3", "prompt": "3. Er war zur richtigen Zeit auf dem Flughafen.", "choices": ["richtig", "falsch"], "acceptedAnswers": ["falsch"], "explanation": "Faux : il est arrivé avec deux heures de retard (à 13 h)." },
+        { "id": "4", "prompt": "4. Paul hat Hunger.", "choices": ["richtig", "falsch"], "acceptedAnswers": ["richtig"], "explanation": "Vrai : il n'a rien mangé de toute la journée." }
+      ]
+    },
+    {
+      "id": "A16",
+      "title": "Teil A — Was ist passiert? (Infinitiv finden)",
+      "instruction": "Écris l'infinitif du verbe mis au passé dans chaque phrase.",
+      "type": "fill_blank",
+      "grammarTip": "Pense à vérifier si le verbe est séparable (angerufen → anrufen, angekommen → ankommen, angefangen → anfangen).",
+      "items": [
+        { "id": "1", "prompt": "1. Zuerst habe ich meine E-Mails gelesen. → ___", "acceptedAnswers": [["lesen"]], "explanation": "gelesen → lesen." },
+        { "id": "2", "prompt": "2. Danach habe ich die Firma KOPO angerufen. → ___", "acceptedAnswers": [["anrufen"]], "explanation": "angerufen → anrufen (séparable)." },
+        { "id": "3", "prompt": "3. Um 11.00 Uhr bin ich zum Flughafen gefahren. → ___", "acceptedAnswers": [["fahren"]], "explanation": "gefahren → fahren (déplacement → sein)." },
+        { "id": "4", "prompt": "4. Ich bin nicht pünktlich angekommen. → ___", "acceptedAnswers": [["ankommen"]], "explanation": "angekommen → ankommen (séparable, sein)." },
+        { "id": "5", "prompt": "5. Ich hatte kein Benzin mehr. → ___", "acceptedAnswers": [["haben"]], "explanation": "hatte = Präteritum de haben." },
+        { "id": "6", "prompt": "6. Und was hast du gemacht, ohne Benzin? → ___", "acceptedAnswers": [["machen"]], "explanation": "gemacht → machen." },
+        { "id": "7", "prompt": "7. Ich bin zu einer Tankstelle gelaufen. → ___", "acceptedAnswers": [["laufen"]], "explanation": "gelaufen → laufen (déplacement → sein)." },
+        { "id": "8", "prompt": "8. Ich habe Benzin gekauft. → ___", "acceptedAnswers": [["kaufen"]], "explanation": "gekauft → kaufen." },
+        { "id": "9", "prompt": "9. Die Besprechung hat um 14.00 Uhr angefangen. → ___", "acceptedAnswers": [["anfangen"]], "explanation": "angefangen → anfangen (séparable)." },
+        { "id": "10", "prompt": "10. Und du hast den ganzen Tag nichts gegessen? → ___", "acceptedAnswers": [["essen"]], "explanation": "gegessen → essen." }
+      ]
+    },
+    {
+      "id": "A17a",
+      "title": "Teil A — Was hat Martin gemacht? (haben oder sein)",
+      "instruction": "Complète uniquement l'auxiliaire conjugué au Perfekt (haben ou sein).",
+      "type": "fill_blank",
+      "grammarTip": "sein = déplacement (fahren, gehen) ou changement d'état (aufstehen). haben = presque tous les autres verbes.",
+      "items": [
+        { "id": "1", "prompt": "1. Um 8.30 Uhr ___ er gefrühstückt.", "acceptedAnswers": [["hat"]], "explanation": "frühstücken → auxiliaire haben (hat)." },
+        { "id": "2", "prompt": "2. Um 9.00 Uhr ___ Martin mit dem Auto zur Arbeit gefahren.", "acceptedAnswers": [["ist"]], "explanation": "fahren (déplacement) → auxiliaire sein (ist)." },
+        { "id": "3", "prompt": "3. Um 9.30 Uhr ___ er mit der Arbeit angefangen.", "acceptedAnswers": [["hat"]], "explanation": "anfangen → auxiliaire haben (hat)." },
+        { "id": "4", "prompt": "4. Um 10.30 Uhr ___ er Frau Körner angerufen.", "acceptedAnswers": [["hat"]], "explanation": "anrufen → auxiliaire haben (hat)." },
+        { "id": "5", "prompt": "5. Er ___ in die Kantine gegangen.", "acceptedAnswers": [["ist"]], "explanation": "gehen (déplacement) → auxiliaire sein (ist)." },
+        { "id": "6", "prompt": "6. Danach ___ er zwei Briefe aus Italien übersetzt.", "acceptedAnswers": [["hat"]], "explanation": "übersetzen → auxiliaire haben (hat)." },
+        { "id": "7", "prompt": "7. Um 17.00 Uhr ___ er in die Stadt gefahren und ___ im Supermarkt eingekauft.", "acceptedAnswers": [["ist"], ["hat"]], "explanation": "fahren → ist ; einkaufen → hat." },
+        { "id": "8", "prompt": "8. Um 22.30 Uhr ___ er ins Bett gegangen.", "acceptedAnswers": [["ist"]], "explanation": "gehen (déplacement) → auxiliaire sein (ist)." }
+      ]
+    },
+    {
+      "id": "A19",
+      "title": "Teil A — Hast du schon ... ? (Fragen im Perfekt)",
+      "instruction": "Transforme la question en mettant le verbe entre parenthèses au participe passé (Perfekt).",
+      "type": "transform",
+      "grammarTip": "En question oui/non au Perfekt : auxiliaire (Hast/Habt/Ist) en 1re position, participe passé tout à la fin.",
+      "items": [
+        { "id": "1", "prompt": "1. Hast du schon (frühstücken)?", "acceptedAnswers": ["Hast du schon gefrühstückt"], "explanation": "frühstücken → gefrühstückt." },
+        { "id": "2", "prompt": "2. Hast du die E-Mail schon (schreiben)?", "acceptedAnswers": ["Hast du die E-Mail schon geschrieben"], "explanation": "schreiben (irrégulier) → geschrieben." },
+        { "id": "3", "prompt": "3. Habt ihr die Hausaufgaben schon (machen)?", "acceptedAnswers": ["Habt ihr die Hausaufgaben schon gemacht"], "explanation": "machen → gemacht." },
+        { "id": "4", "prompt": "4. Hast du das Buch schon (lesen)?", "acceptedAnswers": ["Hast du das Buch schon gelesen"], "explanation": "lesen (irrégulier) → gelesen." },
+        { "id": "5", "prompt": "5. Hat Susanne die Kollegen in München schon (anrufen)?", "acceptedAnswers": ["Hat Susanne die Kollegen in München schon angerufen"], "explanation": "anrufen (séparable, irrég.) → angerufen." },
+        { "id": "6", "prompt": "6. Ist Paul schon zum Flughafen (fahren)?", "acceptedAnswers": ["Ist Paul schon zum Flughafen gefahren"], "explanation": "fahren (déplacement, sein) → gefahren." },
+        { "id": "7", "prompt": "7. Hast du schon den Termin mit Frau Kümmel (vereinbaren)?", "acceptedAnswers": ["Hast du schon den Termin mit Frau Kümmel vereinbart"], "explanation": "vereinbaren (inséparable, pas de ge-) → vereinbart." },
+        { "id": "8", "prompt": "8. Hat Maria die Briefe aus Portugal schon (übersetzen)?", "acceptedAnswers": ["Hat Maria die Briefe aus Portugal schon übersetzt"], "explanation": "übersetzen (inséparable, pas de ge-) → übersetzt." },
+        { "id": "9", "prompt": "9. Hast du für heute Abend schon (einkaufen)?", "acceptedAnswers": ["Hast du für heute Abend schon eingekauft"], "explanation": "einkaufen (séparable) → eingekauft." },
+        { "id": "10", "prompt": "10. Habt ihr den Film schon (sehen)?", "acceptedAnswers": ["Habt ihr den Film schon gesehen"], "explanation": "sehen (irrégulier) → gesehen." },
+        { "id": "11", "prompt": "11. Ist Otto schon (aufstehen)?", "acceptedAnswers": ["Ist Otto schon aufgestanden"], "explanation": "aufstehen (séparable, sein) → aufgestanden." },
+        { "id": "12", "prompt": "12. Hast du schon deine Hausaufgaben (machen)?", "acceptedAnswers": ["Hast du schon deine Hausaufgaben gemacht"], "explanation": "machen → gemacht." }
+      ]
+    },
+    {
+      "id": "A23",
+      "title": "Teil A — Am Computer : Was schief gegangen ist",
+      "instruction": "Complète chaque phrase au Perfekt avec le bon participe de la banque de mots.",
+      "type": "fill_blank",
+      "wordBank": ["gespeichert", "weitergeleitet", "angeschlossen", "eingeschaltet", "gelöscht", "gesendet"],
+      "grammarTip": "Vocabulaire informatique : speichern (enregistrer), weiterleiten (transférer), anschließen (brancher), einschalten (allumer), löschen (supprimer), senden (envoyer).",
+      "items": [
+        { "id": "1", "prompt": "1. Die E-Mail ist nicht angekommen. Martin hat sie nicht ___.", "acceptedAnswers": [["gesendet", "gesandt"]], "explanation": "senden → gesendet (envoyé)." },
+        { "id": "2", "prompt": "2. Der Computer geht nicht. Vera hat ihn nicht ___.", "acceptedAnswers": [["eingeschaltet"]], "explanation": "einschalten → eingeschaltet (allumé)." },
+        { "id": "3", "prompt": "3. Ich kann den Text nicht drucken. Du hast den Drucker nicht ___.", "acceptedAnswers": [["angeschlossen"]], "explanation": "anschließen → angeschlossen (branché)." },
+        { "id": "4", "prompt": "4. Die Daten sind immer noch da. Frau Klein hat sie nicht ___.", "acceptedAnswers": [["gelöscht"]], "explanation": "löschen → gelöscht (supprimé)." },
+        { "id": "5", "prompt": "5. Paul hat die Information nicht bekommen. Ihr habt sie nicht ___.", "acceptedAnswers": [["weitergeleitet"]], "explanation": "weiterleiten → weitergeleitet (transféré)." }
+      ]
+    },
+    {
+      "id": "A25b",
+      "title": "Teil A — Ein Reparaturauftrag (Dialog)",
+      "instruction": "Complète le dialogue téléphonique avec les verbes de la banque de mots.",
+      "type": "fill_blank",
+      "wordBank": ["erwarten", "glauben", "funktionieren", "kommen", "sein", "gehen", "sprechen", "verbinden", "haben", "arbeiten"],
+      "grammarTip": "Expressions clés : Ich verbinde Sie (je vous mets en ligne), Es geht um 18 Uhr (c'est possible à 18 h), den Monteur erwarten.",
+      "items": [
+        { "id": "1", "prompt": "1. Kann ich bitte Frau Klein ___? – Einen Moment bitte, ich ___ Sie.", "acceptedAnswers": [["sprechen"], ["verbinde"]], "explanation": "sprechen (infinitif après Kann) ; ich verbinde Sie." },
+        { "id": "2", "prompt": "2. Ich ___ ein Problem. Der Fernseher ___ jetzt nicht mehr.", "acceptedAnswers": [["habe"], ["funktioniert", "geht"]], "explanation": "ein Problem haben ; funktionieren (ou gehen)." },
+        { "id": "3", "prompt": "3. Das ___ ich nicht! Der neue Fernseher ist kaputt?", "acceptedAnswers": [["glaube"]], "explanation": "Das glaube ich nicht! (je ne peux pas le croire)." },
+        { "id": "4", "prompt": "4. Kann der Monteur heute noch ___? – Nein, das ___ leider nicht möglich.", "acceptedAnswers": [["kommen"], ["ist"]], "explanation": "kommen (infinitif) ; das ist leider nicht möglich." },
+        { "id": "5", "prompt": "5. Um 15.00 Uhr muss ich noch ___. ___ es um 18.00 Uhr?", "acceptedAnswers": [["arbeiten"], ["Geht"]], "explanation": "arbeiten (infinitif après muss) ; Geht es ... ? (est-ce possible ?)." },
+        { "id": "6", "prompt": "6. Gut, dann ___ ich den Monteur morgen um 18.00 Uhr.", "acceptedAnswers": [["erwarte"]], "explanation": "erwarten = attendre (den Monteur = masculin accusatif)." }
+      ]
+    },
+    {
+      "id": "A31a",
+      "title": "Teil A — Lesen Sie die Anzeigen",
+      "instruction": "Choisis le bon numéro d'annonce (1 à 6) selon le besoin exprimé (page 127).",
+      "type": "choice",
+      "grammarTip": "1 = Vélos • 2 = Magasin de musique • 3 = Urgences médicales • 4 = Dentiste (Zahnarzt) • 5 = Musiciens amateurs • 6 = École de langues.",
+      "items": [
+        { "id": "1", "prompt": "1. Sie haben schreckliche Zahnschmerzen.", "choices": ["Anzeige 1 (Fahrräder)", "Anzeige 2 (Musik)", "Anzeige 3 (Notdienst)", "Anzeige 4 (Zahnarzt)"], "acceptedAnswers": ["Anzeige 4 (Zahnarzt)"], "explanation": "Zahnschmerzen (mal de dents) → Zahnarztpraxis (Anzeige 4)." },
+        { "id": "2", "prompt": "2. Sie möchten Deutsch lernen.", "choices": ["Anzeige 4 (Zahnarzt)", "Anzeige 5 (Hausmusik)", "Anzeige 6 (Sprachenschule)", "Anzeige 1 (Fahrräder)"], "acceptedAnswers": ["Anzeige 6 (Sprachenschule)"], "explanation": "Cours de langues → Sprachenschule (Anzeige 6)." },
+        { "id": "3", "prompt": "3. Sie möchten ein Fahrrad kaufen.", "choices": ["Anzeige 1 (Fahrräder)", "Anzeige 2 (Musik)", "Anzeige 3 (Notdienst)", "Anzeige 6 (Sprachenschule)"], "acceptedAnswers": ["Anzeige 1 (Fahrräder)"], "explanation": "Vélos neufs → Anzeige 1." },
+        { "id": "4", "prompt": "4. Sie suchen eine Gitarre für Ihren Sohn.", "choices": ["Anzeige 2 (Musik)", "Anzeige 5 (Hausmusik)", "Anzeige 1 (Fahrräder)", "Anzeige 4 (Zahnarzt)"], "acceptedAnswers": ["Anzeige 2 (Musik)"], "explanation": "Acheter une guitare → magasin de musique (Anzeige 2)." },
+        { "id": "5", "prompt": "5. Sie möchten mit anderen Leuten Musik machen.", "choices": ["Anzeige 2 (Musik)", "Anzeige 5 (Hausmusik)", "Anzeige 3 (Notdienst)", "Anzeige 6 (Sprachenschule)"], "acceptedAnswers": ["Anzeige 5 (Hausmusik)"], "explanation": "Jouer de la musique ensemble → Anzeige 5." },
+        { "id": "6", "prompt": "6. Sie haben starke Bauchschmerzen.", "choices": ["Anzeige 3 (Notdienst)", "Anzeige 4 (Zahnarzt)", "Anzeige 1 (Fahrräder)", "Anzeige 6 (Sprachenschule)"], "acceptedAnswers": ["Anzeige 3 (Notdienst)"], "explanation": "Urgence médicale → Medizinischer Notdienst (Anzeige 3)." }
+      ]
+    },
+    {
+      "id": "B1b",
+      "title": "Teil B — Die Welt sieht immer mehr fern",
+      "instruction": "Complète les données du texte B1a (page 129).",
+      "type": "fill_blank",
+      "grammarTip": "Données clés : Nordamerika 4,21 Std./Tag, über 100 Sender (USA) • Europa 3,33 Std., Griechenland am meisten, Shows & Serien • Asien 3,23 Std., Japaner Spitzenreiter, 2 Milliarden (Miss-World-Show en Chine).",
+      "items": [
+        { "id": "1", "prompt": "1. Die „Miss-World-Show“ in China haben ca. ___ Milliarden Menschen gesehen.", "acceptedAnswers": [["zwei", "2"]], "explanation": "ca. zwei Milliarden Menschen." },
+        { "id": "2", "prompt": "2. In Europa sehen die Menschen in ___ am meisten fern.", "acceptedAnswers": [["Griechenland"]], "explanation": "En Europe, la Grèce arrive en tête." },
+        { "id": "3", "prompt": "3. In Nordamerika sehen die Menschen täglich ___ Stunden fern.", "acceptedAnswers": [["4,21", "4.21"]], "explanation": "4,21 heures par jour." },
+        { "id": "4", "prompt": "4. In Europa sind ___ und Serien die beliebtesten Sendungen.", "acceptedAnswers": [["Shows"]], "explanation": "Shows und Serien." },
+        { "id": "5", "prompt": "5. In den USA gibt es über ___ Sender.", "acceptedAnswers": [["100", "hundert"]], "explanation": "Plus de 100 chaînes." }
+      ]
+    },
+    {
+      "id": "B4",
+      "title": "Teil B — Können Sie ohne Fernseher leben? (richtig / falsch)",
+      "instruction": "Réponds selon le texte B3 (page 130).",
+      "type": "choice",
+      "grammarTip": "Résumé : 58 % ne peuvent pas vivre sans TV (3 h 30/jour). Mais beaucoup trouvent les programmes répétitifs et n'aiment pas la pub. Les infos (Nachrichten) sont appréciées (48 %) ; le sport est n°1.",
+      "items": [
+        { "id": "1", "prompt": "1. 58 % der Deutschen können ohne Fernseher nicht leben.", "choices": ["richtig", "falsch"], "acceptedAnswers": ["richtig"], "explanation": "Vrai : pour 58 %, la TV est un loisir important." },
+        { "id": "2", "prompt": "2. Das Fernsehangebot ist sehr unterschiedlich.", "choices": ["richtig", "falsch"], "acceptedAnswers": ["falsch"], "explanation": "Faux : le texte dit « auf fast allen Sendern läuft das Gleiche »." },
+        { "id": "3", "prompt": "3. Alle Sendungen im Fernsehen sind schlecht.", "choices": ["richtig", "falsch"], "acceptedAnswers": ["falsch"], "explanation": "Faux : « Natürlich ist im Fernsehen nicht alles schlecht »." },
+        { "id": "4", "prompt": "4. Werbung im Fernsehen ist sehr beliebt.", "choices": ["richtig", "falsch"], "acceptedAnswers": ["falsch"], "explanation": "Faux : « Viele Zuschauer mögen keine Werbung. »" },
+        { "id": "5", "prompt": "5. 48 % der Deutschen sehen Nachrichten.", "choices": ["richtig", "falsch"], "acceptedAnswers": ["richtig"], "explanation": "Vrai : 48 % utilisent la TV pour les actualités." }
+      ]
+    },
+    {
+      "id": "B5",
+      "title": "Teil B — Ergänzen Sie die Verben (Fernsehen)",
+      "instruction": "Complète le résumé du texte B3 avec les verbes conjugués de la banque de mots.",
+      "type": "fill_blank",
+      "wordBank": ["fernsehen", "führen", "laufen", "ausschalten", "mögen", "finden", "nutzen"],
+      "grammarTip": "Attention aux verbes séparables (fernsehen → sehen ... fern, ausschalten → schalten ... aus).",
+      "items": [
+        { "id": "1", "prompt": "1. Dreieinhalb Stunden täglich ___ die Deutschen ___.", "acceptedAnswers": [["sehen"], ["fern"]], "explanation": "fernsehen est séparable : sehen ... fern." },
+        { "id": "2", "prompt": "2. 48 % der Deutschen ___ das Fernsehen für aktuelle Informationen.", "acceptedAnswers": [["nutzen"]], "explanation": "nutzen = utiliser." },
+        { "id": "3", "prompt": "3. Aber immer mehr Zuschauer ___ das Fernsehangebot langweilig.", "acceptedAnswers": [["finden"]], "explanation": "finden = trouver (avoir un avis)." },
+        { "id": "4", "prompt": "4. Sie ___ keine Werbung.", "acceptedAnswers": [["mögen"]], "explanation": "mögen = aimer bien (3e pluriel : mögen)." },
+        { "id": "5", "prompt": "5. Doch sie ___ den Fernseher nicht ___.", "acceptedAnswers": [["schalten"], ["aus"]], "explanation": "ausschalten est séparable : schalten ... aus." },
+        { "id": "6", "prompt": "6. Sie ___ Gespräche – und der Fernseher ___ weiter.", "acceptedAnswers": [["führen"], ["läuft"]], "explanation": "Gespräche führen ; laufen (au → äu) : der Fernseher läuft." }
+      ]
+    },
     {
       "id": "C1",
       "title": "Trennbare Verben",
@@ -1293,6 +1517,27 @@
           "acceptedAnswers": [["am"], ["um"]],
           "explanation": "Date (3. März) → am ; heure précise (15.00 Uhr) → um."
         }
+      ]
+    },
+    {
+      "id": "D1",
+      "title": "Teil D — Wichtige Redemittel (Rückblick FR → DE)",
+      "instruction": "Traduis ces phrases clés de la journée, du téléphone et des rendez-vous en allemand.",
+      "type": "transform",
+      "grammarTip": "am + jour/date, um + heure, von ... bis + durée. Pense aux verbes séparables (absagen, aufstehen) et aux majuscules.",
+      "items": [
+        { "id": "1", "prompt": "1. Quelle heure est-il ?", "acceptedAnswers": ["Wie spät ist es", "Wie viel Uhr ist es"], "explanation": "Wie spät ist es? / Wie viel Uhr ist es?" },
+        { "id": "2", "prompt": "2. Il est huit heures et demie.", "acceptedAnswers": ["Es ist halb neun", "Es ist acht Uhr dreißig"], "explanation": "En allemand, halb neun = une demi-heure avant 9 h (= 8 h 30) !" },
+        { "id": "3", "prompt": "3. Quand te lèves-tu ?", "acceptedAnswers": ["Wann stehst du auf"], "explanation": "aufstehen est séparable : Wann stehst du auf?" },
+        { "id": "4", "prompt": "4. Je dois encore écrire des e-mails.", "acceptedAnswers": ["Ich muss noch E-Mails schreiben"], "explanation": "muss en 2e position, infinitif schreiben à la fin." },
+        { "id": "5", "prompt": "5. Puis-je parler à Mme Klein, s'il vous plaît ?", "acceptedAnswers": ["Kann ich bitte Frau Klein sprechen", "Kann ich Frau Klein bitte sprechen"], "explanation": "Formule standard au téléphone." },
+        { "id": "6", "prompt": "6. Un instant, je vous mets en ligne.", "acceptedAnswers": ["Einen Moment ich verbinde Sie", "Einen Moment bitte ich verbinde Sie"], "explanation": "Einen Moment (masculin accusatif) ; verbinden = mettre en relation." },
+        { "id": "7", "prompt": "7. Je voudrais prendre un rendez-vous.", "acceptedAnswers": ["Ich möchte gern einen Termin vereinbaren", "Ich möchte gerne einen Termin vereinbaren", "Ich möchte einen Termin vereinbaren"], "explanation": "einen Termin (masculin accusatif) + vereinbaren à la fin." },
+        { "id": "8", "prompt": "8. Quand avez-vous du temps ?", "acceptedAnswers": ["Wann haben Sie Zeit"], "explanation": "Zeit haben → Wann haben Sie Zeit?" },
+        { "id": "9", "prompt": "9. Malheureusement, ça ne va pas demain.", "acceptedAnswers": ["Morgen geht es leider nicht", "Leider geht es morgen nicht", "Das geht morgen leider nicht"], "explanation": "gehen = être possible (Es geht leider nicht)." },
+        { "id": "10", "prompt": "10. Je dois malheureusement annuler le rendez-vous.", "acceptedAnswers": ["Ich muss den Termin leider absagen", "Ich muss leider den Termin absagen"], "explanation": "den Termin (masculin accusatif) ; absagen à la fin." },
+        { "id": "11", "prompt": "11. Madame, Monsieur, (formule d'appel formelle)", "acceptedAnswers": ["Sehr geehrte Damen und Herren"], "explanation": "Formule d'ouverture d'un courrier/e-mail formel." },
+        { "id": "12", "prompt": "12. Cordialement / Sincères salutations (formel)", "acceptedAnswers": ["Mit freundlichen Grüßen", "Mit besten Grüßen"], "explanation": "Mit + datif pluriel : Mit freundlichen Grüßen." }
       ]
     }
   ]
