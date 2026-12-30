@@ -1,0 +1,1299 @@
+{
+  "bookId": "begegnungen_a1",
+  "bookTitle": "Begegnungen A1+",
+  "chapterId": "kap05",
+  "title": "Kapitel 5 — Teil C : Übungen zu Grammatik und Wortschatz",
+  "verifiedByHuman": false,
+  "exercises": [
+    {
+      "id": "C1",
+      "title": "Trennbare Verben",
+      "instruction": "Complète les phrases avec le verbe séparable conjugué et son préfixe rejeté en fin de phrase.",
+      "type": "fill_blank",
+      "wordBank": ["abfahren", "aufhören", "aufwachen", "ausschalten", "ausmachen"],
+      "grammarTip": "Dans un verbe séparable au présent, la base se conjugue en 2e position et le préfixe (ab-, auf-, aus-) va tout à la fin de la phrase (Satzklammer).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Wann ___ das Flugzeug ___? (abfahren)",
+          "acceptedAnswers": [["fährt"], ["ab"]],
+          "explanation": "abfahren est séparable et irrégulier à la 3e pers. sg. (a → ä) : fährt ... ab."
+        },
+        {
+          "id": "2",
+          "prompt": "2. ___ du das Radio ___? (ausmachen)",
+          "acceptedAnswers": [["Machst"], ["aus"]],
+          "explanation": "En question oui/non, le verbe conjugué est en 1re position (majuscule) et aus- va en fin de phrase."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Wann ___ der Film ___? (aufhören)",
+          "acceptedAnswers": [["hört"], ["auf"]],
+          "explanation": "aufhören (finir/s'arrêter) : base hört en 2e position, préfixe auf à la fin."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Ich ___ morgens immer um 7.00 Uhr ___. (aufwachen)",
+          "acceptedAnswers": [["wache"], ["auf"]],
+          "explanation": "aufwachen (se réveiller) : wache avec ich, préfixe auf rejeté à la fin."
+        },
+        {
+          "id": "5",
+          "prompt": "5. ___ bitte den Fernseher ___! (ausschalten)",
+          "acceptedAnswers": [["Schalte", "Schalt", "Schaltet", "Schalten Sie"], ["aus"]],
+          "explanation": "À l'impératif (du/ihr/Sie), le préfixe aus se place toujours à la fin ; den Fernseher est masculin à l'accusatif."
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Trennbare und nicht trennbare Verben",
+      "instruction": "Réponds positivement à la question (ex. « Ja, ich fange ... an. »). Les réponses négatives cohérentes sont aussi acceptées.",
+      "type": "transform",
+      "grammarTip": "Préfixes séparables (an-, auf-, aus-, ein-, fern-) → rejetés à la fin. Préfixes inséparables (be-, ver-, er-, emp-) → jamais séparés.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Möchten Sie anfangen? (Réponse avec « Ja, ich ... »)",
+          "acceptedAnswers": ["Ja, ich fange an", "Nein, ich fange nicht an"],
+          "explanation": "anfangen est séparable : an- part à la fin de la phrase."
+        },
+        {
+          "id": "2",
+          "prompt": "Möchten Sie das Fenster aufmachen? (Réponse avec « Ja, ich ... »)",
+          "acceptedAnswers": [
+            "Ja, ich mache das Fenster auf",
+            "Nein, ich mache das Fenster nicht auf"
+          ],
+          "explanation": "aufmachen est séparable : le COD neutre das Fenster (accusatif) reste entre mache et auf."
+        },
+        {
+          "id": "3",
+          "prompt": "Möchten Sie das Licht ausschalten? (Réponse avec « Ja, ich ... »)",
+          "acceptedAnswers": [
+            "Ja, ich schalte das Licht aus",
+            "Nein, ich schalte das Licht nicht aus"
+          ],
+          "explanation": "ausschalten est séparable : das Licht (neutre, accusatif) s'intercale avant aus."
+        },
+        {
+          "id": "4",
+          "prompt": "Möchten Sie heute einkaufen? (Réponse avec « Ja, ich ... »)",
+          "acceptedAnswers": [
+            "Ja, ich kaufe heute ein",
+            "Nein, ich kaufe heute nicht ein"
+          ],
+          "explanation": "einkaufen est séparable : l'adverbe de temps heute se place avant ein."
+        },
+        {
+          "id": "5",
+          "prompt": "Möchten Sie fernsehen? (Réponse avec « Ja, ich ... »)",
+          "acceptedAnswers": ["Ja, ich sehe fern", "Nein, ich sehe nicht fern"],
+          "explanation": "fernsehen est séparable : sehe reste en 2e position, fern va à la fin."
+        },
+        {
+          "id": "6",
+          "prompt": "Möchten Sie die Wohnung verkaufen? (Réponse avec « Ja, ich ... »)",
+          "acceptedAnswers": [
+            "Ja, ich verkaufe die Wohnung",
+            "Nein, ich verkaufe die Wohnung nicht"
+          ],
+          "explanation": "ver- est un préfixe inséparable : verkaufen ne se coupe jamais."
+        },
+        {
+          "id": "7",
+          "prompt": "Möchten Sie beginnen? (Réponse avec « Ja, ich ... »)",
+          "acceptedAnswers": ["Ja, ich beginne", "Nein, ich beginne nicht"],
+          "explanation": "be- est un préfixe inséparable : beginnen reste en un seul mot."
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "Modalverben — Konjugation",
+      "instruction": "Complète la conjugaison de chaque verbe modal (une colonne du tableau par item).",
+      "type": "fill_blank",
+      "grammarTip": "Au singulier, ich et er/sie/es ont la même forme sans terminaison (-e/-t) pour les verbes modaux.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "möchte(n)\nich: ___\ndu: ___\ner/sie/es: möchte\nwir: ___\nihr: ___\nsie/Sie: ___",
+          "acceptedAnswers": [["möchte"], ["möchtest"], ["möchten"], ["möchtet"], ["möchten"]],
+          "explanation": "möchte(n) garde le radical möcht- à toutes les personnes (ich/er/sie/es = möchte)."
+        },
+        {
+          "id": "2",
+          "prompt": "müssen\nich: ___\ndu: musst\ner/sie/es: ___\nwir: ___\nihr: ___\nsie/Sie: ___",
+          "acceptedAnswers": [["muss"], ["muss"], ["müssen"], ["müsst"], ["müssen"]],
+          "explanation": "müssen perd son Umlaut au singulier (muss, musst, muss) et le retrouve au pluriel."
+        },
+        {
+          "id": "3",
+          "prompt": "können\nich: ___\ndu: ___\ner/sie/es: ___\nwir: können\nihr: ___\nsie/Sie: ___",
+          "acceptedAnswers": [["kann"], ["kannst"], ["kann"], ["könnt"], ["können"]],
+          "explanation": "können change ö → a au singulier (kann, kannst, kann) ; ich et er/sie/es sont identiques."
+        },
+        {
+          "id": "4",
+          "prompt": "mögen\nich: ___\ndu: ___\ner/sie/es: ___\nwir: ___\nihr: mögt\nsie/Sie: ___",
+          "acceptedAnswers": [["mag"], ["magst"], ["mag"], ["mögen"], ["mögen"]],
+          "explanation": "mögen change ö → a au singulier (mag, magst, mag) et garde ö au pluriel."
+        },
+        {
+          "id": "5",
+          "prompt": "sollen\nich: ___\ndu: ___\ner/sie/es: ___\nwir: ___\nihr: ___\nsie/Sie: sollen",
+          "acceptedAnswers": [["soll"], ["sollst"], ["soll"], ["sollen"], ["sollt"]],
+          "explanation": "sollen ne change pas de voyelle : ich/er/sie/es = soll (sans terminaison)."
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "Modalverben im Kontext",
+      "instruction": "Choisis et conjugue le verbe modal adapté au sens de chaque phrase.",
+      "type": "fill_blank",
+      "wordBank": ["sollen", "müssen", "mögen", "können", "möchte(n)"],
+      "grammarTip": "müssen = obligation, sollen = consigne/devoir moral, können = capacité/possibilité, mögen = aimer bien, möchte(n) = vouloir poliment.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Der Arzt sagt: Ich ___ nicht rauchen.",
+          "acceptedAnswers": [["soll", "darf"]],
+          "explanation": "Une consigne rapportée (Der Arzt sagt) s'exprime avec sollen à la 1re pers. : soll."
+        },
+        {
+          "id": "2",
+          "prompt": "2. ___ du Kaffee? – Ja, gern.",
+          "acceptedAnswers": [["Möchtest", "Magst"]],
+          "explanation": "Pour proposer poliment une boisson, on utilise möchten (Möchtest du) ou mögen (Magst du)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. ___ ich heute schon um 16.00 Uhr nach Hause gehen? – Ja, natürlich.",
+          "acceptedAnswers": [["Kann", "Darf"]],
+          "explanation": "Demander la permission/possibilité avec ich : Kann ich (ou Darf ich)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Ich ___ den neuen Kollegen nicht. Er ist sehr unhöflich.",
+          "acceptedAnswers": [["mag"]],
+          "explanation": "Pour dire qu'on aime bien ou pas quelqu'un, on emploie mögen (ich mag ... nicht) ; den neuen Kollegen est à l'accusatif."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Ich ___ eine Tasse Tee, bitte.",
+          "acceptedAnswers": [["möchte", "hätte"]],
+          "explanation": "Pour commander poliment : ich möchte (+ accusatif féminin eine Tasse Tee)."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Mein Computer ist kaputt. Ich ___ nicht arbeiten.",
+          "acceptedAnswers": [["kann"]],
+          "explanation": "Impossibilité matérielle (l'ordinateur est en panne) → können : ich kann."
+        },
+        {
+          "id": "7",
+          "prompt": "7. Ich ___ heute Abend lange im Büro bleiben. Ich habe viel Arbeit.",
+          "acceptedAnswers": [["muss"]],
+          "explanation": "Obligation due à la charge de travail → müssen : ich muss."
+        },
+        {
+          "id": "8",
+          "prompt": "8. Klaus ___ sehr gut Deutsch sprechen.",
+          "acceptedAnswers": [["kann"]],
+          "explanation": "Compétence/capacité linguistique → können : Klaus kann."
+        },
+        {
+          "id": "9",
+          "prompt": "9. ___ ich noch etwas aus dem Supermarkt mitbringen?",
+          "acceptedAnswers": [["Soll", "Kann"]],
+          "explanation": "Proposer son aide en demandant une consigne → Soll ich ... mitbringen?"
+        },
+        {
+          "id": "10",
+          "prompt": "10. Wann ___ du nach Berlin fahren? – Ich ___ schon am Dienstag fahren.",
+          "acceptedAnswers": [
+            ["musst", "sollst", "möchtest", "kannst"],
+            ["muss", "soll", "möchte", "kann"]
+          ],
+          "explanation": "Question/réponse symétriques sur l'obligation ou le souhait de voyage (du musst / ich muss, etc.)."
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "Perfekt : haben oder sein ?",
+      "instruction": "Complète uniquement l'auxiliaire conjugué (haben ou sein) au Perfekt.",
+      "type": "fill_blank",
+      "grammarTip": "sein s'utilise avec les verbes de déplacement (gehen, fahren, kommen, fliegen) et de changement d'état (aufstehen, aufwachen, passieren), plus bleiben et sein.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Wann ___ du gestern aufgestanden?",
+          "acceptedAnswers": [["bist"]],
+          "explanation": "aufstehen (se lever) indique un changement d'état → auxiliaire sein (du bist)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Wie lange ___ du gestern gearbeitet?",
+          "acceptedAnswers": [["hast"]],
+          "explanation": "arbeiten est un verbe d'action sans déplacement → auxiliaire haben (du hast)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. ___ du heute schon gefrühstückt?",
+          "acceptedAnswers": [["Hast"]],
+          "explanation": "frühstücken prend haben ; en début de question, majuscule obligatoire : Hast."
+        },
+        {
+          "id": "4",
+          "prompt": "4. ___ du schon einmal in den USA gewesen?",
+          "acceptedAnswers": [["Bist"]],
+          "explanation": "sein (gewesen) se conjugue toujours avec sein → Bist du."
+        },
+        {
+          "id": "5",
+          "prompt": "5. ___ du am Wochenende lange geschlafen?",
+          "acceptedAnswers": [["Hast"]],
+          "explanation": "schlafen (dormir) est un état sans changement → auxiliaire haben (Hast)."
+        },
+        {
+          "id": "6",
+          "prompt": "6. ___ du heute schon ferngesehen?",
+          "acceptedAnswers": [["Hast"]],
+          "explanation": "fernsehen (regarder la télé) prend l'auxiliaire haben → Hast."
+        },
+        {
+          "id": "7",
+          "prompt": "7. ___ du schon einmal nach Japan geflogen?",
+          "acceptedAnswers": [["Bist"]],
+          "explanation": "fliegen (voler/aller en avion) exprime un déplacement → auxiliaire sein (Bist)."
+        },
+        {
+          "id": "8",
+          "prompt": "8. ___ du gestern einen Wein getrunken?",
+          "acceptedAnswers": [["Hast"]],
+          "explanation": "trinken a un COD à l'accusatif (einen Wein, masculin) → auxiliaire haben (Hast)."
+        },
+        {
+          "id": "9",
+          "prompt": "9. ___ du schon einmal im Büro übernachtet?",
+          "acceptedAnswers": [["Hast"]],
+          "explanation": "übernachten (passer la nuit) ne marque pas de déplacement → auxiliaire haben (Hast)."
+        },
+        {
+          "id": "10",
+          "prompt": "10. ___ du gestern ins Kino gegangen?",
+          "acceptedAnswers": [["Bist"]],
+          "explanation": "gehen (aller) marque un déplacement vers une destination (ins Kino, accusatif) → sein (Bist)."
+        },
+        {
+          "id": "11",
+          "prompt": "11. ___ du schon einmal einen Fisch gegessen?",
+          "acceptedAnswers": [["Hast"]],
+          "explanation": "essen a un COD à l'accusatif (einen Fisch, masculin) → auxiliaire haben (Hast)."
+        }
+      ]
+    },
+    {
+      "id": "C6a",
+      "title": "Perfekt : regelmäßige Verben ohne Präfix",
+      "instruction": "Écris la phrase au Perfekt à partir des éléments donnés.",
+      "type": "transform",
+      "grammarTip": "Verbes réguliers sans préfixe : ge- + radical + -t (ou -et après -t/-d, ex. arbeiten → gearbeitet). L'auxiliaire est en 2e position et le participe tout à la fin.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "ich – den ganzen Tag – hart arbeiten",
+          "acceptedAnswers": ["Ich habe den ganzen Tag hart gearbeitet"],
+          "explanation": "arbeiten → gearbeitet (-et après -t). den ganzen Tag est un complément de durée masculin à l'accusatif."
+        },
+        {
+          "id": "2",
+          "prompt": "ich – keine Hausaufgaben – machen",
+          "acceptedAnswers": ["Ich habe keine Hausaufgaben gemacht"],
+          "explanation": "machen → gemacht. aucune = keine devant le pluriel Hausaufgaben à l'accusatif."
+        },
+        {
+          "id": "3",
+          "prompt": "die Sekretärin – ein Hotelzimmer – buchen",
+          "acceptedAnswers": ["Die Sekretärin hat ein Hotelzimmer gebucht"],
+          "explanation": "buchen → gebucht. ein Hotelzimmer est neutre à l'accusatif."
+        },
+        {
+          "id": "4",
+          "prompt": "Hans – das Computerproblem – lösen",
+          "acceptedAnswers": ["Hans hat das Computerproblem gelöst"],
+          "explanation": "lösen → gelöst. das Computerproblem est neutre à l'accusatif."
+        },
+        {
+          "id": "5",
+          "prompt": "wir – im Konzert – fantastische Musik – hören",
+          "acceptedAnswers": ["Wir haben im Konzert fantastische Musik gehört"],
+          "explanation": "hören → gehört. im Konzert = in dem Konzert (datif, lieu fixe)."
+        },
+        {
+          "id": "6",
+          "prompt": "ich – mein Auto – im Parkverbot – parken",
+          "acceptedAnswers": [
+            "Ich habe mein Auto im Parkverbot geparkt",
+            "Ich habe im Parkverbot mein Auto geparkt"
+          ],
+          "explanation": "parken → geparkt. mein Auto est neutre à l'accusatif ; im Parkverbot est au datif (position)."
+        },
+        {
+          "id": "7",
+          "prompt": "Frau und Herr Schmalz – die ganze Nacht – Walzer – tanzen",
+          "acceptedAnswers": [
+            "Frau und Herr Schmalz haben die ganze Nacht Walzer getanzt"
+          ],
+          "explanation": "tanzen → getanzt. die ganze Nacht est féminin à l'accusatif (durée)."
+        },
+        {
+          "id": "8",
+          "prompt": "Herr Klein – E-Mail – um 18.30 Uhr – senden",
+          "acceptedAnswers": [
+            "Herr Klein hat um 18.30 Uhr eine E-Mail gesendet",
+            "Herr Klein hat die E-Mail um 18.30 Uhr gesendet",
+            "Herr Klein hat eine E-Mail um 18.30 Uhr gesendet",
+            "Herr Klein hat um 18.30 Uhr E-Mail gesendet"
+          ],
+          "explanation": "senden → gesendet (ou gesandt). On ajoute normalement l'article eine/die devant le féminin E-Mail."
+        },
+        {
+          "id": "9",
+          "prompt": "der Chef – für seine Frau – Blumen – kaufen",
+          "acceptedAnswers": [
+            "Der Chef hat für seine Frau Blumen gekauft",
+            "Der Chef hat Blumen für seine Frau gekauft"
+          ],
+          "explanation": "kaufen → gekauft. La préposition für est toujours suivie de l'accusatif (seine Frau)."
+        },
+        {
+          "id": "10",
+          "prompt": "wir – mit Susanne – ein Gespräch – führen",
+          "acceptedAnswers": [
+            "Wir haben mit Susanne ein Gespräch geführt",
+            "Wir haben ein Gespräch mit Susanne geführt"
+          ],
+          "explanation": "führen → geführt. mit est toujours suivi du datif (Susanne) ; ein Gespräch est neutre à l'accusatif."
+        },
+        {
+          "id": "11",
+          "prompt": "sie (Pl.) – im Hotel – frühstücken",
+          "acceptedAnswers": ["Sie haben im Hotel gefrühstückt"],
+          "explanation": "frühstücken → gefrühstückt. im Hotel = in dem Hotel (datif, lieu fixe)."
+        },
+        {
+          "id": "12",
+          "prompt": "Anton – in Frankfurt – wohnen",
+          "acceptedAnswers": ["Anton hat in Frankfurt gewohnt"],
+          "explanation": "wohnen → gewohnt. Auxiliaire haben + participe en fin de phrase."
+        },
+        {
+          "id": "13",
+          "prompt": "ich – die E-Mail – gestern – löschen",
+          "acceptedAnswers": [
+            "Ich habe gestern die E-Mail gelöscht",
+            "Ich habe die E-Mail gestern gelöscht",
+            "Gestern habe ich die E-Mail gelöscht"
+          ],
+          "explanation": "löschen → gelöscht. die E-Mail est féminin à l'accusatif."
+        },
+        {
+          "id": "14",
+          "prompt": "Klara – 3 Jahre – in Spanien – leben",
+          "acceptedAnswers": [
+            "Klara hat 3 Jahre in Spanien gelebt",
+            "Klara hat drei Jahre in Spanien gelebt",
+            "Klara hat in Spanien 3 Jahre gelebt",
+            "Klara hat in Spanien drei Jahre gelebt"
+          ],
+          "explanation": "leben → gelebt. Le complément de durée 3 Jahre est à l'accusatif."
+        },
+        {
+          "id": "15",
+          "prompt": "Marianne – früher – 20 Zigaretten am Tag – rauchen",
+          "acceptedAnswers": [
+            "Marianne hat früher 20 Zigaretten am Tag geraucht",
+            "Früher hat Marianne 20 Zigaretten am Tag geraucht"
+          ],
+          "explanation": "rauchen → geraucht. am Tag = an dem Tag (datif temporel)."
+        },
+        {
+          "id": "16",
+          "prompt": "Martin – zum Abendessen – Spaghetti – kochen",
+          "acceptedAnswers": [
+            "Martin hat zum Abendessen Spaghetti gekocht",
+            "Martin hat Spaghetti zum Abendessen gekocht"
+          ],
+          "explanation": "kochen → gekocht. zum = zu dem (zu est toujours suivi du datif)."
+        }
+      ]
+    },
+    {
+      "id": "C6b",
+      "title": "Perfekt : regelmäßige Verben mit Präfix",
+      "instruction": "Écris la phrase au Perfekt (attention aux préfixes séparables et inséparables !).",
+      "type": "transform",
+      "grammarTip": "Séparable : préfixe + ge + radical + t (eingekauft). Inséparable (be-, ver-, über-...) : PAS de ge- (bezahlt).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Herr Krause – seine Rechnung – nicht bezahlen",
+          "acceptedAnswers": ["Herr Krause hat seine Rechnung nicht bezahlt"],
+          "explanation": "bezahlen est inséparable (be-) → bezahlt sans ge-. seine Rechnung est féminin à l'accusatif."
+        },
+        {
+          "id": "2",
+          "prompt": "ich – einen Termin mit Frau Kümmel – vereinbaren",
+          "acceptedAnswers": [
+            "Ich habe einen Termin mit Frau Kümmel vereinbart",
+            "Ich habe mit Frau Kümmel einen Termin vereinbart"
+          ],
+          "explanation": "vereinbaren est inséparable (ver-) → vereinbart sans ge-. Termin est masculin à l'accusatif (einen Termin)."
+        },
+        {
+          "id": "3",
+          "prompt": "Peter – schon – ein Bier – bestellen",
+          "acceptedAnswers": [
+            "Peter hat schon ein Bier bestellt",
+            "Peter hat ein Bier schon bestellt"
+          ],
+          "explanation": "bestellen est inséparable (be-) → bestellt sans ge-. ein Bier est neutre à l'accusatif."
+        },
+        {
+          "id": "4",
+          "prompt": "Martin – den Brief – schon – übersetzen",
+          "acceptedAnswers": [
+            "Martin hat den Brief schon übersetzt",
+            "Martin hat schon den Brief übersetzt"
+          ],
+          "explanation": "übersetzen (traduire) est ici inséparable → übersetzt sans ge-. den Brief est masculin à l'accusatif."
+        },
+        {
+          "id": "5",
+          "prompt": "Herr Feuerstein – die Gäste – begrüßen",
+          "acceptedAnswers": ["Herr Feuerstein hat die Gäste begrüßt"],
+          "explanation": "begrüßen est inséparable (be-) → begrüßt sans ge-. Attention au ß."
+        },
+        {
+          "id": "6",
+          "prompt": "Oma – den Fernseher – einschalten",
+          "acceptedAnswers": ["Oma hat den Fernseher eingeschaltet"],
+          "explanation": "einschalten est séparable → einge- + schalt + -et. den Fernseher est masculin à l'accusatif."
+        },
+        {
+          "id": "7",
+          "prompt": "Kurt – Fleisch und Gemüse – einkaufen",
+          "acceptedAnswers": ["Kurt hat Fleisch und Gemüse eingekauft"],
+          "explanation": "einkaufen est séparable → ge- s'insère entre ein et kauft : eingekauft."
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "title": "Unregelmäßige Verben : Präsens und Perfekt",
+      "instruction": "Complète la forme au présent (avec le sujet indiqué) puis l'auxiliaire du Perfekt (haben ou sein).",
+      "type": "fill_blank",
+      "grammarTip": "Pense aux changements de voyelle au présent (e → i/ie, a → ä) et aux verbes de déplacement/changement d'état avec sein.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Präsens: ___ | Perfekt: er ___ gelesen",
+          "acceptedAnswers": [["er liest", "liest"], ["hat"]],
+          "explanation": "lesen : e → ie avec er (er liest), participe gelesen avec haben."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Präsens: ___ | Perfekt: ihr ___ geschrieben",
+          "acceptedAnswers": [["ihr schreibt", "schreibt"], ["habt"]],
+          "explanation": "schreiben : régulier au présent (ihr schreibt), participe geschrieben avec habt."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Präsens: ___ | Perfekt: er ___ angefangen",
+          "acceptedAnswers": [["er fängt an", "fängt an"], ["hat"]],
+          "explanation": "anfangen est séparable avec Umlaut a → ä (er fängt an), auxiliaire hat."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Präsens: ___ | Perfekt: wir ___ gesungen",
+          "acceptedAnswers": [["wir singen", "singen"], ["haben"]],
+          "explanation": "singen : wir singen, auxiliaire haben."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Präsens (sie Sg.): ___ | Perfekt: sie ___ gesprochen",
+          "acceptedAnswers": [["sie spricht", "spricht", "sie sprechen", "sprechen"], ["hat", "haben"]],
+          "explanation": "sprechen (3e sg.) : e → i (sie spricht), auxiliaire hat."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Präsens: ___ | Perfekt: er ___ gegessen",
+          "acceptedAnswers": [["er isst", "isst"], ["hat"]],
+          "explanation": "essen : e → i (er isst), auxiliaire hat."
+        },
+        {
+          "id": "7",
+          "prompt": "7. Präsens: ___ | Perfekt: er ___ aufgestanden",
+          "acceptedAnswers": [["er steht auf", "steht auf"], ["ist"]],
+          "explanation": "aufstehen est séparable (er steht auf) ; changement d'état → auxiliaire sein (ist)."
+        },
+        {
+          "id": "8",
+          "prompt": "8. Präsens: ___ | Perfekt: du ___ getrunken",
+          "acceptedAnswers": [["du trinkst", "trinkst"], ["hast"]],
+          "explanation": "trinken : du trinkst, auxiliaire hast."
+        },
+        {
+          "id": "9",
+          "prompt": "9. Präsens: ___ | Perfekt: du ___ geschlafen",
+          "acceptedAnswers": [["du schläfst", "schläfst"], ["hast"]],
+          "explanation": "schlafen : a → ä avec du (du schläfst), auxiliaire hast."
+        },
+        {
+          "id": "10",
+          "prompt": "10. Präsens (sie Sg.): ___ | Perfekt: sie ___ gesehen",
+          "acceptedAnswers": [["sie sieht", "sieht", "sie sehen", "sehen"], ["hat", "haben"]],
+          "explanation": "sehen (3e sg.) : e → ie (sie sieht), auxiliaire hat."
+        },
+        {
+          "id": "11",
+          "prompt": "11. Präsens: ___ | Perfekt: ihr ___ angekommen",
+          "acceptedAnswers": [["ihr kommt an", "kommt an"], ["seid"]],
+          "explanation": "ankommen est séparable (ihr kommt an) ; déplacement → auxiliaire sein (seid)."
+        },
+        {
+          "id": "12",
+          "prompt": "12. Präsens: ___ | Perfekt: er ___ gelaufen",
+          "acceptedAnswers": [["er läuft", "läuft"], ["ist"]],
+          "explanation": "laufen : au → äu (er läuft) ; déplacement → auxiliaire sein (ist)."
+        },
+        {
+          "id": "13",
+          "prompt": "13. Präsens: ___ | Perfekt: ich ___ ferngesehen",
+          "acceptedAnswers": [["ich sehe fern", "sehe fern"], ["habe"]],
+          "explanation": "fernsehen est séparable (ich sehe fern), auxiliaire habe."
+        },
+        {
+          "id": "14",
+          "prompt": "14. Präsens: ___ | Perfekt: du ___ gegangen",
+          "acceptedAnswers": [["du gehst", "gehst"], ["bist"]],
+          "explanation": "gehen (du gehst) est un verbe de déplacement → auxiliaire sein (bist)."
+        },
+        {
+          "id": "15",
+          "prompt": "15. Präsens: ___ | Perfekt: wir ___ begonnen",
+          "acceptedAnswers": [["wir beginnen", "beginnen"], ["haben"]],
+          "explanation": "beginnen est inséparable (wir beginnen), participe begonnen sans ge-, auxiliaire haben."
+        }
+      ]
+    },
+    {
+      "id": "C8",
+      "title": "Perfekt : unregelmäßige Verben im Satz",
+      "instruction": "Complète chaque phrase avec l'auxiliaire conjugué (haben/sein) et le participe passé adapté.",
+      "type": "fill_blank",
+      "wordBank": [
+        "getrunken",
+        "gefunden",
+        "gegangen",
+        "gegessen",
+        "geschrieben",
+        "geblieben",
+        "geschlafen",
+        "gesehen",
+        "gesungen",
+        "angekommen",
+        "gelesen",
+        "begonnen"
+      ],
+      "grammarTip": "Place toujours l'auxiliaire en 2e position (ou 1re en question) et le participe passé tout à la fin de la phrase.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Ich ___ ein gutes Buch ___.",
+          "acceptedAnswers": [["habe"], ["gelesen"]],
+          "explanation": "lesen → gelesen avec haben. ein gutes Buch est neutre à l'accusatif."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Hanna ___ den ganzen Abend zu Hause ___.",
+          "acceptedAnswers": [["ist"], ["geblieben"]],
+          "explanation": "bleiben (rester) prend toujours l'auxiliaire sein → ist geblieben."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Wann ___ der Zug aus Berlin ___?",
+          "acceptedAnswers": [["ist"], ["angekommen"]],
+          "explanation": "ankommen (arriver) est un déplacement → ist angekommen."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Der Kurs ___ schon um 9.00 Uhr ___.",
+          "acceptedAnswers": [["hat"], ["begonnen"]],
+          "explanation": "beginnen → begonnen (inséparable, pas de ge-) avec haben."
+        },
+        {
+          "id": "5",
+          "prompt": "5. ___ ihr das tolle Foto ___?",
+          "acceptedAnswers": [["Habt"], ["gesehen"]],
+          "explanation": "sehen → gesehen avec ihr habt (majuscule en début de question). das tolle Foto = neutre accusatif."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Am Abend ___ wir im Restaurant einen Fisch ___.",
+          "acceptedAnswers": [["haben"], ["gegessen"]],
+          "explanation": "essen → gegessen avec haben. einen Fisch est masculin à l'accusatif."
+        },
+        {
+          "id": "7",
+          "prompt": "7. Peter ___ schon 20 E-Mails ___.",
+          "acceptedAnswers": [["hat"], ["geschrieben"]],
+          "explanation": "schreiben → geschrieben avec haben."
+        },
+        {
+          "id": "8",
+          "prompt": "8. Wir ___ zusammen ein schönes Lied ___.",
+          "acceptedAnswers": [["haben"], ["gesungen"]],
+          "explanation": "singen → gesungen avec haben. ein schönes Lied est neutre à l'accusatif."
+        },
+        {
+          "id": "9",
+          "prompt": "9. ___ du schon eine Arbeit ___?",
+          "acceptedAnswers": [["Hast"], ["gefunden"]],
+          "explanation": "finden → gefunden avec du hast (eine Arbeit = féminin accusatif)."
+        },
+        {
+          "id": "10",
+          "prompt": "10. Wann ___ du gestern ins Bett ___?",
+          "acceptedAnswers": [["bist"], ["gegangen"]],
+          "explanation": "gehen (ins Bett gehen = aller se coucher) est un déplacement → bist gegangen."
+        },
+        {
+          "id": "11",
+          "prompt": "11. Otto ___ gestern auf der Party zu viel Bier ___.",
+          "acceptedAnswers": [["hat"], ["getrunken"]],
+          "explanation": "trinken → getrunken avec haben."
+        },
+        {
+          "id": "12",
+          "prompt": "12. Ich ___ heute Nacht nur fünf Stunden ___.",
+          "acceptedAnswers": [["habe"], ["geschlafen"]],
+          "explanation": "schlafen → geschlafen prend toujours haben (même si un tableau du livre a une coquille !)."
+        }
+      ]
+    },
+    {
+      "id": "C9",
+      "title": "Fragen im Perfekt beantworten",
+      "instruction": "Réponds par une phrase complète au Perfekt en utilisant l'indication entre parenthèses.",
+      "type": "transform",
+      "grammarTip": "En allemand, le verbe conjugué (auxiliaire haben/sein) est toujours en 2e position, même quand la phrase commence par un complément de temps.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Wann bist du gestern aufgestanden? (um 7.00 Uhr)",
+          "acceptedAnswers": [
+            "Ich bin gestern um 7.00 Uhr aufgestanden",
+            "Ich bin um 7.00 Uhr aufgestanden",
+            "Gestern bin ich um 7.00 Uhr aufgestanden",
+            "Um 7.00 Uhr bin ich aufgestanden"
+          ],
+          "explanation": "aufstehen → ist/bin aufgestanden (sein). Devant une heure précise, on met um."
+        },
+        {
+          "id": "2",
+          "prompt": "Was hast du zum Frühstück gegessen? (ein Brötchen mit Käse)",
+          "acceptedAnswers": [
+            "Ich habe zum Frühstück ein Brötchen mit Käse gegessen",
+            "Ich habe ein Brötchen mit Käse gegessen",
+            "Zum Frühstück habe ich ein Brötchen mit Käse gegessen"
+          ],
+          "explanation": "ein Brötchen est neutre à l'accusatif ; mit Käse est au datif (mit + datif)."
+        },
+        {
+          "id": "3",
+          "prompt": "Wann bist du gestern zur Arbeit gegangen? (um 8.30 Uhr)",
+          "acceptedAnswers": [
+            "Ich bin gestern um 8.30 Uhr zur Arbeit gegangen",
+            "Ich bin um 8.30 Uhr zur Arbeit gegangen",
+            "Ich bin um 8.30 Uhr gegangen",
+            "Um 8.30 Uhr bin ich zur Arbeit gegangen"
+          ],
+          "explanation": "gehen → bin gegangen (sein). zur = zu der (zu + datif féminin)."
+        },
+        {
+          "id": "4",
+          "prompt": "Wie viele Tassen Kaffee hast du gestern getrunken? (3 Tassen)",
+          "acceptedAnswers": [
+            "Ich habe gestern 3 Tassen Kaffee getrunken",
+            "Ich habe 3 Tassen Kaffee getrunken",
+            "Ich habe gestern drei Tassen Kaffee getrunken",
+            "Ich habe drei Tassen Kaffee getrunken",
+            "Gestern habe ich 3 Tassen Kaffee getrunken"
+          ],
+          "explanation": "trinken → habe getrunken. L'auxiliaire habe reste en 2e position."
+        },
+        {
+          "id": "5",
+          "prompt": "Wann hast du gestern Mittagspause gemacht? (von 12.30 bis 13.00 Uhr)",
+          "acceptedAnswers": [
+            "Ich habe gestern von 12.30 bis 13.00 Uhr Mittagspause gemacht",
+            "Ich habe von 12.30 bis 13.00 Uhr Mittagspause gemacht",
+            "Von 12.30 bis 13.00 Uhr habe ich Mittagspause gemacht"
+          ],
+          "explanation": "machen → habe gemacht. Pour une plage horaire : von ... bis ..."
+        },
+        {
+          "id": "6",
+          "prompt": "Wie viele E-Mails hast du gestern geschrieben? (12 E-Mails)",
+          "acceptedAnswers": [
+            "Ich habe gestern 12 E-Mails geschrieben",
+            "Ich habe 12 E-Mails geschrieben",
+            "Ich habe gestern zwölf E-Mails geschrieben",
+            "Ich habe zwölf E-Mails geschrieben",
+            "Gestern habe ich 12 E-Mails geschrieben"
+          ],
+          "explanation": "schreiben → habe geschrieben (verbe irrégulier)."
+        },
+        {
+          "id": "7",
+          "prompt": "Wie lange hast du gestern gearbeitet? (8 Stunden)",
+          "acceptedAnswers": [
+            "Ich habe gestern 8 Stunden gearbeitet",
+            "Ich habe 8 Stunden gearbeitet",
+            "Ich habe gestern acht Stunden gearbeitet",
+            "Ich habe acht Stunden gearbeitet",
+            "Gestern habe ich 8 Stunden gearbeitet"
+          ],
+          "explanation": "arbeiten → habe gearbeitet (-et après -t)."
+        },
+        {
+          "id": "8",
+          "prompt": "Wann bist du gestern nach Hause gegangen? (um 18.00 Uhr)",
+          "acceptedAnswers": [
+            "Ich bin gestern um 18.00 Uhr nach Hause gegangen",
+            "Ich bin um 18.00 Uhr nach Hause gegangen",
+            "Um 18.00 Uhr bin ich nach Hause gegangen"
+          ],
+          "explanation": "gehen → bin gegangen (sein). nach Hause = à la maison (direction)."
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "title": "Trennbare Verben im Präsens, mit Modalverb und im Perfekt",
+      "instruction": "Forme une phrase avec les éléments donnés selon le temps indiqué : (a) Präsens, (b) avec verbe modal, (c) Perfekt.",
+      "type": "transform",
+      "grammarTip": "Avec un modal, le verbe séparable reste en un seul bloc à l'infinitif à la fin (muss ... absagen). Au Perfekt, ge- se place entre le préfixe et le radical (abgesagt).",
+      "items": [
+        {
+          "id": "1a",
+          "prompt": "1a. ich – Termin – absagen (Präsens)",
+          "acceptedAnswers": ["Ich sage den Termin ab", "Ich sage einen Termin ab"],
+          "explanation": "absagen est séparable ; Termin est masculin à l'accusatif (den Termin)."
+        },
+        {
+          "id": "1b",
+          "prompt": "1b. ich – Termin – absagen (Präsens mit Modalverb : müssen)",
+          "acceptedAnswers": [
+            "Ich muss den Termin absagen",
+            "Ich soll den Termin absagen",
+            "Ich kann den Termin absagen",
+            "Ich möchte den Termin absagen",
+            "Ich will den Termin absagen"
+          ],
+          "explanation": "Avec un verbe modal, absagen reste soudé à l'infinitif en fin de phrase."
+        },
+        {
+          "id": "1c",
+          "prompt": "1c. ich – Termin – absagen (Perfekt)",
+          "acceptedAnswers": ["Ich habe den Termin abgesagt", "Ich habe einen Termin abgesagt"],
+          "explanation": "absagen → abgesagt (séparable, auxiliaire haben) ; den Termin = masculin accusatif."
+        },
+        {
+          "id": "2a",
+          "prompt": "2a. der Bus – um 14.00 Uhr – abfahren (Präsens)",
+          "acceptedAnswers": ["Der Bus fährt um 14.00 Uhr ab"],
+          "explanation": "abfahren : a → ä à la 3e sg. (fährt) et préfixe ab à la fin."
+        },
+        {
+          "id": "2b",
+          "prompt": "2b. der Bus – um 14.00 Uhr – abfahren (Präsens mit Modalverb : sollen)",
+          "acceptedAnswers": [
+            "Der Bus soll um 14.00 Uhr abfahren",
+            "Der Bus muss um 14.00 Uhr abfahren",
+            "Der Bus kann um 14.00 Uhr abfahren",
+            "Der Bus will um 14.00 Uhr abfahren"
+          ],
+          "explanation": "Avec sollen/müssen/können, abfahren reste à l'infinitif en fin de phrase."
+        },
+        {
+          "id": "2c",
+          "prompt": "2c. der Bus – um 14.00 Uhr – abfahren (Perfekt)",
+          "acceptedAnswers": ["Der Bus ist um 14.00 Uhr abgefahren"],
+          "explanation": "abfahren exprime un déplacement → auxiliaire sein (ist abgefahren)."
+        },
+        {
+          "id": "3a",
+          "prompt": "3a. ich – die Arbeit – um 9.00 Uhr – anfangen (Präsens)",
+          "acceptedAnswers": ["Ich fange die Arbeit um 9.00 Uhr an", "Ich fange um 9.00 Uhr die Arbeit an"],
+          "explanation": "anfangen est séparable ; die Arbeit est féminin à l'accusatif."
+        },
+        {
+          "id": "3b",
+          "prompt": "3b. ich – die Arbeit – um 9.00 Uhr – anfangen (Präsens mit Modalverb : müssen)",
+          "acceptedAnswers": [
+            "Ich muss die Arbeit um 9.00 Uhr anfangen",
+            "Ich muss um 9.00 Uhr die Arbeit anfangen",
+            "Ich soll die Arbeit um 9.00 Uhr anfangen",
+            "Ich kann die Arbeit um 9.00 Uhr anfangen",
+            "Ich möchte die Arbeit um 9.00 Uhr anfangen"
+          ],
+          "explanation": "Le modal occupe la 2e position et rejette anfangen (infinitif) tout à la fin."
+        },
+        {
+          "id": "3c",
+          "prompt": "3c. ich – die Arbeit – um 9.00 Uhr – anfangen (Perfekt)",
+          "acceptedAnswers": ["Ich habe die Arbeit um 9.00 Uhr angefangen", "Ich habe um 9.00 Uhr die Arbeit angefangen"],
+          "explanation": "anfangen → angefangen (verbe irrégulier séparable, auxiliaire haben)."
+        },
+        {
+          "id": "4a",
+          "prompt": "4a. ich – meinen Freund – heute – anrufen (Präsens)",
+          "acceptedAnswers": ["Ich rufe meinen Freund heute an", "Ich rufe heute meinen Freund an"],
+          "explanation": "anrufen est séparable et demande l'accusatif : meinen Freund (masculin accusatif)."
+        },
+        {
+          "id": "4b",
+          "prompt": "4b. ich – meinen Freund – heute – anrufen (Präsens mit Modalverb : wollen)",
+          "acceptedAnswers": [
+            "Ich will meinen Freund heute anrufen",
+            "Ich will heute meinen Freund anrufen",
+            "Ich möchte meinen Freund heute anrufen",
+            "Ich muss meinen Freund heute anrufen",
+            "Ich kann meinen Freund heute anrufen",
+            "Ich soll meinen Freund heute anrufen"
+          ],
+          "explanation": "anrufen reste en un mot à la fin après le verbe modal."
+        },
+        {
+          "id": "4c",
+          "prompt": "4c. ich – meinen Freund – heute – anrufen (Perfekt)",
+          "acceptedAnswers": ["Ich habe meinen Freund heute angerufen", "Ich habe heute meinen Freund angerufen"],
+          "explanation": "anrufen → angerufen (irrégulier, auxiliaire haben) ; meinen Freund = masculin accusatif."
+        },
+        {
+          "id": "5a",
+          "prompt": "5a. ich – morgen – schon um 6.00 Uhr – aufstehen (Präsens)",
+          "acceptedAnswers": ["Ich stehe morgen schon um 6.00 Uhr auf"],
+          "explanation": "aufstehen est séparable : stehe ... auf."
+        },
+        {
+          "id": "5b",
+          "prompt": "5b. ich – morgen – schon um 6.00 Uhr – aufstehen (Präsens mit Modalverb : müssen)",
+          "acceptedAnswers": [
+            "Ich muss morgen schon um 6.00 Uhr aufstehen",
+            "Ich soll morgen schon um 6.00 Uhr aufstehen",
+            "Ich kann morgen schon um 6.00 Uhr aufstehen",
+            "Ich möchte morgen schon um 6.00 Uhr aufstehen",
+            "Ich will morgen schon um 6.00 Uhr aufstehen"
+          ],
+          "explanation": "Avec müssen, aufstehen reste soudé à la fin."
+        },
+        {
+          "id": "5c",
+          "prompt": "5c. ich – morgen – schon um 6.00 Uhr – aufstehen (Perfekt)",
+          "acceptedAnswers": ["Ich bin morgen schon um 6.00 Uhr aufgestanden", "Ich bin schon um 6.00 Uhr aufgestanden"],
+          "explanation": "aufstehen marque un changement d'état → auxiliaire sein (bin aufgestanden)."
+        },
+        {
+          "id": "6a",
+          "prompt": "6a. ich – heute – im Supermarkt – einkaufen (Präsens)",
+          "acceptedAnswers": ["Ich kaufe heute im Supermarkt ein"],
+          "explanation": "einkaufen est séparable ; im Supermarkt = in dem Supermarkt (datif, lieu fixe)."
+        },
+        {
+          "id": "6b",
+          "prompt": "6b. ich – heute – im Supermarkt – einkaufen (Präsens mit Modalverb : müssen)",
+          "acceptedAnswers": [
+            "Ich muss heute im Supermarkt einkaufen",
+            "Ich kann heute im Supermarkt einkaufen",
+            "Ich soll heute im Supermarkt einkaufen",
+            "Ich möchte heute im Supermarkt einkaufen",
+            "Ich will heute im Supermarkt einkaufen"
+          ],
+          "explanation": "Le modal se conjugue en 2e position ; einkaufen reste à l'infinitif à la fin."
+        },
+        {
+          "id": "6c",
+          "prompt": "6c. ich – heute – im Supermarkt – einkaufen (Perfekt)",
+          "acceptedAnswers": ["Ich habe heute im Supermarkt eingekauft"],
+          "explanation": "einkaufen → eingekauft (régulier séparable, auxiliaire haben)."
+        },
+        {
+          "id": "7a",
+          "prompt": "7a. ich – abends – oft – fernsehen (Präsens)",
+          "acceptedAnswers": ["Ich sehe abends oft fern", "Ich sehe oft abends fern"],
+          "explanation": "fernsehen est séparable : sehe ... fern."
+        },
+        {
+          "id": "7b",
+          "prompt": "7b. ich – abends – oft – fernsehen (Präsens mit Modalverb : können)",
+          "acceptedAnswers": [
+            "Ich kann abends oft fernsehen",
+            "Ich möchte abends oft fernsehen",
+            "Ich will abends oft fernsehen",
+            "Ich muss abends oft fernsehen"
+          ],
+          "explanation": "Avec un modal, fernsehen reste en un seul bloc à la fin."
+        },
+        {
+          "id": "7c",
+          "prompt": "7c. ich – abends – oft – fernsehen (Perfekt)",
+          "acceptedAnswers": ["Ich habe abends oft ferngesehen", "Ich habe oft abends ferngesehen"],
+          "explanation": "fernsehen → ferngesehen (irrégulier séparable, auxiliaire haben)."
+        },
+        {
+          "id": "8a",
+          "prompt": "8a. ich – das Fenster – aufmachen (Präsens)",
+          "acceptedAnswers": ["Ich mache das Fenster auf"],
+          "explanation": "aufmachen est séparable ; das Fenster est neutre à l'accusatif."
+        },
+        {
+          "id": "8b",
+          "prompt": "8b. ich – das Fenster – aufmachen (Präsens mit Modalverb : können)",
+          "acceptedAnswers": [
+            "Ich kann das Fenster aufmachen",
+            "Ich muss das Fenster aufmachen",
+            "Ich soll das Fenster aufmachen",
+            "Ich möchte das Fenster aufmachen",
+            "Ich will das Fenster aufmachen"
+          ],
+          "explanation": "Avec un modal, aufmachen va à la fin sans séparation."
+        },
+        {
+          "id": "8c",
+          "prompt": "8c. ich – das Fenster – aufmachen (Perfekt)",
+          "acceptedAnswers": ["Ich habe das Fenster aufgemacht"],
+          "explanation": "aufmachen → aufgemacht (régulier séparable, auxiliaire haben)."
+        },
+        {
+          "id": "9a",
+          "prompt": "9a. der Unterricht – um 19.00 Uhr – aufhören (Präsens)",
+          "acceptedAnswers": ["Der Unterricht hört um 19.00 Uhr auf"],
+          "explanation": "aufhören est séparable : hört ... auf."
+        },
+        {
+          "id": "9b",
+          "prompt": "9b. der Unterricht – um 19.00 Uhr – aufhören (Präsens mit Modalverb : sollen)",
+          "acceptedAnswers": [
+            "Der Unterricht soll um 19.00 Uhr aufhören",
+            "Der Unterricht muss um 19.00 Uhr aufhören",
+            "Der Unterricht kann um 19.00 Uhr aufhören"
+          ],
+          "explanation": "Avec sollen, aufhören reste à l'infinitif en fin de phrase."
+        },
+        {
+          "id": "9c",
+          "prompt": "9c. der Unterricht – um 19.00 Uhr – aufhören (Perfekt)",
+          "acceptedAnswers": ["Der Unterricht hat um 19.00 Uhr aufgehört"],
+          "explanation": "aufhören → aufgehört (régulier séparable, auxiliaire haben)."
+        },
+        {
+          "id": "10a",
+          "prompt": "10a. der Zug – um 18.00 Uhr – ankommen (Präsens)",
+          "acceptedAnswers": ["Der Zug kommt um 18.00 Uhr an"],
+          "explanation": "ankommen est séparable : kommt ... an."
+        },
+        {
+          "id": "10b",
+          "prompt": "10b. der Zug – um 18.00 Uhr – ankommen (Präsens mit Modalverb : sollen)",
+          "acceptedAnswers": [
+            "Der Zug soll um 18.00 Uhr ankommen",
+            "Der Zug muss um 18.00 Uhr ankommen",
+            "Der Zug kann um 18.00 Uhr ankommen"
+          ],
+          "explanation": "Avec sollen, ankommen reste soudé à la fin."
+        },
+        {
+          "id": "10c",
+          "prompt": "10c. der Zug – um 18.00 Uhr – ankommen (Perfekt)",
+          "acceptedAnswers": ["Der Zug ist um 18.00 Uhr angekommen"],
+          "explanation": "ankommen est un verbe de déplacement → auxiliaire sein (ist angekommen)."
+        },
+        {
+          "id": "11a",
+          "prompt": "11a. ich – das Licht – ausmachen (Präsens)",
+          "acceptedAnswers": ["Ich mache das Licht aus"],
+          "explanation": "ausmachen est séparable ; das Licht est neutre à l'accusatif."
+        },
+        {
+          "id": "11b",
+          "prompt": "11b. ich – das Licht – ausmachen (Präsens mit Modalverb : müssen)",
+          "acceptedAnswers": [
+            "Ich muss das Licht ausmachen",
+            "Ich soll das Licht ausmachen",
+            "Ich kann das Licht ausmachen",
+            "Ich möchte das Licht ausmachen",
+            "Ich will das Licht ausmachen"
+          ],
+          "explanation": "Avec müssen, ausmachen reste à l'infinitif à la fin."
+        },
+        {
+          "id": "11c",
+          "prompt": "11c. ich – das Licht – ausmachen (Perfekt)",
+          "acceptedAnswers": ["Ich habe das Licht ausgemacht"],
+          "explanation": "ausmachen → ausgemacht (régulier séparable, auxiliaire haben)."
+        },
+        {
+          "id": "12a",
+          "prompt": "12a. ich – meine Freunde – zum Essen – einladen (Präsens)",
+          "acceptedAnswers": [
+            "Ich lade meine Freunde zum Essen ein",
+            "Ich lade meine Freunde zu dem Essen ein"
+          ],
+          "explanation": "einladen est séparable ; meine Freunde est au pluriel accusatif, zum = zu dem (datif)."
+        },
+        {
+          "id": "12b",
+          "prompt": "12b. ich – meine Freunde – zum Essen – einladen (Präsens mit Modalverb : möchten)",
+          "acceptedAnswers": [
+            "Ich möchte meine Freunde zum Essen einladen",
+            "Ich will meine Freunde zum Essen einladen",
+            "Ich kann meine Freunde zum Essen einladen",
+            "Ich muss meine Freunde zum Essen einladen",
+            "Ich soll meine Freunde zum Essen einladen"
+          ],
+          "explanation": "Avec möchten, einladen reste en un seul mot à la fin."
+        },
+        {
+          "id": "12c",
+          "prompt": "12c. ich – meine Freunde – zum Essen – einladen (Perfekt)",
+          "acceptedAnswers": [
+            "Ich habe meine Freunde zum Essen eingeladen",
+            "Ich habe meine Freunde zu dem Essen eingeladen"
+          ],
+          "explanation": "einladen → eingeladen (irrégulier séparable, auxiliaire haben)."
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "title": "Hast du schon ... ? (Verben auf -ieren)",
+      "instruction": "Forme 4 questions au Perfekt commençant par « Hast du schon ...? » en associant un verbe et un complément de la banque de mots.",
+      "type": "transform",
+      "wordBank": [
+        "fotografieren",
+        "telefonieren",
+        "kopieren",
+        "installieren",
+        "den schönen Baum",
+        "das neue Programm",
+        "mit Heinz",
+        "die Übung"
+      ],
+      "grammarTip": "Les verbes en -ieren ne prennent JAMAIS de ge- au participe passé : fotografiert, telefoniert, kopiert, installiert.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. fotografieren + den schönen Baum → Question « Hast du schon ...? »",
+          "acceptedAnswers": ["Hast du schon den schönen Baum fotografiert"],
+          "explanation": "fotografieren → fotografiert (sans ge-). den schönen Baum est masculin à l'accusatif."
+        },
+        {
+          "id": "2",
+          "prompt": "2. telefonieren + mit Heinz → Question « Hast du schon ...? »",
+          "acceptedAnswers": ["Hast du schon mit Heinz telefoniert"],
+          "explanation": "telefonieren → telefoniert (sans ge-). mit est suivi du datif (Heinz)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. kopieren + die Übung → Question « Hast du schon ...? »",
+          "acceptedAnswers": ["Hast du schon die Übung kopiert"],
+          "explanation": "kopieren → kopiert (sans ge-). die Übung est féminin à l'accusatif."
+        },
+        {
+          "id": "4",
+          "prompt": "4. installieren + das neue Programm → Question « Hast du schon ...? »",
+          "acceptedAnswers": ["Hast du schon das neue Programm installiert"],
+          "explanation": "installieren → installiert (sans ge-). das neue Programm est neutre à l'accusatif."
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "title": "Ein ganz normaler Arbeitstag (Text im Perfekt)",
+      "instruction": "Réécris chaque phrase au Perfekt (1 phrase = 1 item).",
+      "type": "transform",
+      "grammarTip": "Attention à la 2e position du verbe conjugué quand la phrase commence par un horaire ou un adverbe (Um 9.00 Uhr ist sie ...).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Hanna steht um 8.00 Uhr auf, danach frühstückt sie.",
+          "acceptedAnswers": [
+            "Hanna ist gestern um 8.00 Uhr aufgestanden, danach hat sie gefrühstückt",
+            "Hanna ist um 8.00 Uhr aufgestanden, danach hat sie gefrühstückt"
+          ],
+          "explanation": "aufstehen → ist aufgestanden (sein) ; frühstücken → hat gefrühstückt (haben)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Um 9.00 Uhr fährt sie mit dem Auto zur Arbeit.",
+          "acceptedAnswers": ["Um 9.00 Uhr ist sie mit dem Auto zur Arbeit gefahren"],
+          "explanation": "fahren (déplacement) → ist gefahren ; mit dem Auto et zur Arbeit sont au datif."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Zuerst liest sie ihre E-Mails.",
+          "acceptedAnswers": ["Zuerst hat sie ihre E-Mails gelesen"],
+          "explanation": "lesen → hat gelesen. Auxiliaire hat en 2e position après Zuerst."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Um 10.00 Uhr trinkt sie mit Frau Müller einen Kaffee.",
+          "acceptedAnswers": [
+            "Um 10.00 Uhr hat sie mit Frau Müller einen Kaffee getrunken",
+            "Um 10.00 Uhr hat sie einen Kaffee mit Frau Müller getrunken"
+          ],
+          "explanation": "trinken → hat getrunken. einen Kaffee est masculin à l'accusatif."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Von 10.30 bis 12.00 Uhr beantwortet sie die E-Mails und Briefe.",
+          "acceptedAnswers": ["Von 10.30 bis 12.00 Uhr hat sie die E-Mails und Briefe beantwortet"],
+          "explanation": "beantworten est inséparable (be-) et finit en -t → beantwortet (sans ge-)."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Sie vereinbart zwei Termine mit der Firma KOK.",
+          "acceptedAnswers": [
+            "Sie hat zwei Termine mit der Firma KOK vereinbart",
+            "Sie hat mit der Firma KOK zwei Termine vereinbart"
+          ],
+          "explanation": "vereinbaren est inséparable (ver-) → vereinbart (sans ge-). mit der Firma = datif féminin."
+        },
+        {
+          "id": "7",
+          "prompt": "7. Von 13.00 bis 13.30 Uhr macht sie Mittagspause.",
+          "acceptedAnswers": ["Von 13.00 bis 13.30 Uhr hat sie Mittagspause gemacht"],
+          "explanation": "machen → hat gemacht."
+        },
+        {
+          "id": "8",
+          "prompt": "8. Sie isst in der Kantine Fleisch mit Gemüse und Kartoffeln.",
+          "acceptedAnswers": [
+            "Sie hat in der Kantine Fleisch mit Gemüse und Kartoffeln gegessen"
+          ],
+          "explanation": "essen → hat gegessen (verbe irrégulier). in der Kantine = datif féminin (lieu fixe)."
+        },
+        {
+          "id": "9",
+          "prompt": "9. Am Nachmittag bucht sie für den Chef einen Flug nach Rom.",
+          "acceptedAnswers": [
+            "Am Nachmittag hat sie für den Chef einen Flug nach Rom gebucht"
+          ],
+          "explanation": "buchen → hat gebucht. für den Chef et einen Flug sont tous deux masculins à l'accusatif."
+        },
+        {
+          "id": "10",
+          "prompt": "10. Sie kopiert viele Dokumente.",
+          "acceptedAnswers": ["Sie hat viele Dokumente kopiert"],
+          "explanation": "kopieren (-ieren) → hat kopiert (sans ge-)."
+        },
+        {
+          "id": "11",
+          "prompt": "11. Von 15.00 bis 15.30 Uhr führt sie ein Gespräch mit dem Computerspezialisten.",
+          "acceptedAnswers": [
+            "Von 15.00 bis 15.30 Uhr hat sie ein Gespräch mit dem Computerspezialisten geführt"
+          ],
+          "explanation": "führen → hat geführt. mit dem Computerspezialisten est masculin au datif (N-Deklination)."
+        },
+        {
+          "id": "12",
+          "prompt": "12. Um 16.00 Uhr begrüßt sie die Gäste aus Moskau.",
+          "acceptedAnswers": ["Um 16.00 Uhr hat sie die Gäste aus Moskau begrüßt"],
+          "explanation": "begrüßen est inséparable (be-) → hat begrüßt (sans ge-). aus est toujours suivi du datif."
+        },
+        {
+          "id": "13",
+          "prompt": "13. Von 16.30 bis 17.30 Uhr schreibt sie wieder E-Mails.",
+          "acceptedAnswers": ["Von 16.30 bis 17.30 Uhr hat sie wieder E-Mails geschrieben"],
+          "explanation": "schreiben → hat geschrieben (verbe irrégulier)."
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "title": "Temporale Präpositionen",
+      "instruction": "Complète chaque phrase avec la bonne préposition temporelle.",
+      "type": "fill_blank",
+      "wordBank": ["am", "um", "von", "bis", "vor", "nach"],
+      "grammarTip": "am + jour/date (am Mittwoch), um + heure précise (um 16.00 Uhr), von ... bis + durée, vor = avant, nach = après.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Marcus steht ___ 8.00 Uhr auf.",
+          "acceptedAnswers": [["um"]],
+          "explanation": "Devant une heure précise, on emploie toujours um."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Der Unterricht ist ___ 18.30 ___ 21.00 Uhr.",
+          "acceptedAnswers": [["von"], ["bis"]],
+          "explanation": "Pour indiquer un début et une fin : von ... bis ..."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Es ist 19.05, also fünf Minuten ___ 19.00 Uhr.",
+          "acceptedAnswers": [["nach"]],
+          "explanation": "19.05 = cinq minutes après 19 h → nach."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Haben Sie ___ Freitag Zeit?",
+          "acceptedAnswers": [["am"]],
+          "explanation": "Devant un jour de la semaine, on utilise am (an + dem)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Ich habe ___ 13.00 Uhr einen Termin.",
+          "acceptedAnswers": [["um"]],
+          "explanation": "Heure précise → um 13.00 Uhr."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Das Flugzeug landet kurz ___ 16.00 Uhr.",
+          "acceptedAnswers": [["vor", "nach"]],
+          "explanation": "Les deux sont grammaticalement valides (juste avant / juste après 16 h) ; le livre donne kurz vor ou kurz nach."
+        },
+        {
+          "id": "7",
+          "prompt": "7. Die Besprechung geht ___ 15.00 Uhr.",
+          "acceptedAnswers": [["bis"]],
+          "explanation": "geht bis = dure jusqu'à 15 h."
+        },
+        {
+          "id": "8",
+          "prompt": "8. Wir besuchen ___ Sonntag das Foto-Museum.",
+          "acceptedAnswers": [["am"]],
+          "explanation": "Devant un jour de la semaine → am Sonntag."
+        },
+        {
+          "id": "9",
+          "prompt": "9. Er war schon 8.55 Uhr, also fünf Minuten ___ 9.00 Uhr im Büro.",
+          "acceptedAnswers": [["vor"]],
+          "explanation": "8.55 = cinq minutes avant 9 h → vor."
+        },
+        {
+          "id": "10",
+          "prompt": "10. Der Fernsehmonteur kommt ___ 3. März ___ 15.00 Uhr.",
+          "acceptedAnswers": [["am"], ["um"]],
+          "explanation": "Date (3. März) → am ; heure précise (15.00 Uhr) → um."
+        }
+      ]
+    }
+  ]
+}

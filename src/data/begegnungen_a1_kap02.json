@@ -1,0 +1,1841 @@
+{
+  "bookId": "begegnungen_a1",
+  "bookTitle": "Begegnungen A1+",
+  "chapterId": "kap02",
+  "title": "Kapitel 2 — Erste Kontakte am Arbeitsplatz (Teil A, B, C, D)",
+  "verifiedByHuman": false,
+  "exercises": [
+    {
+      "id": "A9",
+      "title": "Teil A — Was ist das Problem?",
+      "instruction": "Complète chaque phrase avec l'infinitif adapté (après le verbe modal kann).",
+      "type": "fill_blank",
+      "wordBank": ["arbeiten", "drucken", "fahren", "schreiben", "sehen", "sitzen", "spielen", "telefonieren"],
+      "grammarTip": "Avec kann nicht, le verbe d'action reste toujours à l'infinitif tout à la fin de la phrase (Ich kann nicht telefonieren).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Mein Telefon ist kaputt. Ich kann nicht ___.",
+          "acceptedAnswers": [["telefonieren"]],
+          "explanation": "das Telefon (neutre nominatif) → on ne peut plus téléphoner (telefonieren)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Mein Computer ist kaputt. Ich kann nicht ___.",
+          "acceptedAnswers": [["arbeiten", "schreiben", "spielen"]],
+          "explanation": "der Computer (masculin nominatif) → arbeiten (ou schreiben / spielen)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Mein Drucker ist kaputt. Ich kann nicht ___.",
+          "acceptedAnswers": [["drucken"]],
+          "explanation": "der Drucker (l'imprimante, masculin) → drucken (imprimer)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Mein Kugelschreiber ist kaputt. Ich kann nicht ___.",
+          "acceptedAnswers": [["schreiben"]],
+          "explanation": "der Kugelschreiber (le stylo, masculin) → schreiben (écrire)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Meine Brille ist kaputt. Ich kann nicht ___.",
+          "acceptedAnswers": [["sehen"]],
+          "explanation": "die Brille (féminin singulier en allemand → Meine) → sehen (voir)."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Mein Stuhl ist kaputt. Ich kann nicht ___.",
+          "acceptedAnswers": [["sitzen"]],
+          "explanation": "der Stuhl (la chaise, masculin) → sitzen (s'asseoir / être assis)."
+        },
+        {
+          "id": "7",
+          "prompt": "7. Mein Auto ist kaputt. Ich kann nicht ___.",
+          "acceptedAnswers": [["fahren"]],
+          "explanation": "das Auto (neutre nominatif) → fahren (conduire)."
+        },
+        {
+          "id": "8",
+          "prompt": "8. Meine Maus ist kaputt. Ich kann nicht ___.",
+          "acceptedAnswers": [["arbeiten", "spielen"]],
+          "explanation": "die Maus (féminin nominatif → Meine) → arbeiten (ou spielen)."
+        }
+      ]
+    },
+    {
+      "id": "A10",
+      "title": "Teil A — Bestimmter Artikel (der / die / das)",
+      "instruction": "Retrouve l'article défini (der, die ou das) correspondant à la terminaison de l'adjectif au nominatif.",
+      "type": "fill_blank",
+      "grammarTip": "Au nominatif après ein/eine : -er indique le masculin (der), -e indique le féminin (die), -es indique le neutre (das).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Das ist ein neuer Drucker. → ___ Drucker",
+          "acceptedAnswers": [["der"]],
+          "explanation": "La terminaison -er dans neuer indique que Drucker est masculin → der."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Das ist eine moderne Lampe. → ___ Lampe",
+          "acceptedAnswers": [["die"]],
+          "explanation": "eine + moderne (-e) indique que Lampe est féminin → die."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Das ist ein kleines Büro. → ___ Büro",
+          "acceptedAnswers": [["das"]],
+          "explanation": "La terminaison -es dans kleines indique que Büro est neutre → das."
+        }
+      ]
+    },
+    {
+      "id": "A12",
+      "title": "Teil A — Gegenteile (Antonymes)",
+      "instruction": "Trouve l'adjectif contraire dans la banque de mots.",
+      "type": "fill_blank",
+      "wordBank": ["unmodern", "alt", "groß", "dunkel", "billig", "unbequem", "langweilig", "hässlich", "unpraktisch"],
+      "grammarTip": "Le préfixe un- permet souvent de former le contraire en allemand (bequem → unbequem, praktisch → unpraktisch, modern → unmodern).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. neu ↔ ___",
+          "acceptedAnswers": [["alt"]],
+          "explanation": "neu (nouveau/neuf) ↔ alt (vieux/ancien)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. schön ↔ ___",
+          "acceptedAnswers": [["hässlich"]],
+          "explanation": "schön (beau) ↔ hässlich (laid)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. modern ↔ ___",
+          "acceptedAnswers": [["unmodern", "altmodisch"]],
+          "explanation": "modern ↔ unmodern (ou altmodisch = démodé)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. bequem ↔ ___",
+          "acceptedAnswers": [["unbequem"]],
+          "explanation": "bequem (confortable) ↔ unbequem (inconfortable)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. teuer ↔ ___",
+          "acceptedAnswers": [["billig", "preiswert"]],
+          "explanation": "teuer (cher) ↔ billig / preiswert (bon marché)."
+        },
+        {
+          "id": "6",
+          "prompt": "6. praktisch ↔ ___",
+          "acceptedAnswers": [["unpraktisch"]],
+          "explanation": "praktisch (pratique) ↔ unpraktisch (peu pratique)."
+        },
+        {
+          "id": "7",
+          "prompt": "7. interessant ↔ ___",
+          "acceptedAnswers": [["langweilig"]],
+          "explanation": "interessant ↔ langweilig (ennuyeux)."
+        },
+        {
+          "id": "8",
+          "prompt": "8. hell ↔ ___",
+          "acceptedAnswers": [["dunkel"]],
+          "explanation": "hell (clair/lumineux) ↔ dunkel (sombre)."
+        }
+      ]
+    },
+    {
+      "id": "A15",
+      "title": "Teil A — An der Universität : Was kann man wo machen?",
+      "instruction": "Associe chaque lieu de l'université à l'activité correspondante.",
+      "type": "choice",
+      "grammarTip": "in + datif indique un lieu fixe : in der Cafeteria (féminin → der), im Sekretariat (neutre : in dem → im).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. In der Cafeteria kann man ...",
+          "choices": ["Kaffee trinken", "Sport treiben", "Bücher ausleihen und lesen", "Informationen bekommen"],
+          "acceptedAnswers": ["Kaffee trinken"],
+          "explanation": "In der Cafeteria (datif féminin) : on y boit un café."
+        },
+        {
+          "id": "2",
+          "prompt": "2. In der Mensa kann man ...",
+          "choices": ["zu Mittag essen", "Fremdsprachen lernen", "Übungen hören und sprechen", "Sport treiben"],
+          "acceptedAnswers": ["zu Mittag essen"],
+          "explanation": "die Mensa = le restaurant universitaire (où on déjeune)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. In der Bibliothek kann man ...",
+          "choices": ["Bücher ausleihen und lesen", "Kaffee trinken", "Sport treiben", "Informationen bekommen"],
+          "acceptedAnswers": ["Bücher ausleihen und lesen"],
+          "explanation": "In der Bibliothek (datif féminin) : on emprunte et on lit des livres."
+        },
+        {
+          "id": "4",
+          "prompt": "4. In der Sporthalle kann man ...",
+          "choices": ["Sport treiben", "zu Mittag essen", "Fremdsprachen lernen", "Bücher ausleihen und lesen"],
+          "acceptedAnswers": ["Sport treiben"],
+          "explanation": "die Sporthalle = le gymnase (Sport treiben = faire du sport)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Im Sprachenzentrum kann man ...",
+          "choices": ["Fremdsprachen lernen", "Kaffee trinken", "Sport treiben", "zu Mittag essen"],
+          "acceptedAnswers": ["Fremdsprachen lernen"],
+          "explanation": "das Sprachenzentrum (neutre → im) = le centre de langues."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Im Sekretariat kann man ...",
+          "choices": ["Informationen bekommen", "zu Mittag essen", "Bücher ausleihen und lesen", "Übungen hören und sprechen"],
+          "acceptedAnswers": ["Informationen bekommen"],
+          "explanation": "das Sekretariat (neutre → im) : on y obtient des informations."
+        },
+        {
+          "id": "7",
+          "prompt": "7. Im Sprachlabor kann man ...",
+          "choices": ["Übungen hören und sprechen", "Sport treiben", "Kaffee trinken", "zu Mittag essen"],
+          "acceptedAnswers": ["Übungen hören und sprechen"],
+          "explanation": "das Sprachlabor (neutre → im) = le laboratoire de langues."
+        }
+      ]
+    },
+    {
+      "id": "A16",
+      "title": "Teil A — Position der Verben (Satzklammer)",
+      "instruction": "Remets les blocs dans le bon ordre pour former une phrase correcte avec können.",
+      "type": "reorder",
+      "grammarTip": "Le verbe modal conjugué (kann / können) est TOUJOURS en 2e position, et l'infinitif va tout à la fin de la phrase.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Construis la phrase (avec « Hier » ou « Studenten » en 1re position) :",
+          "tokens": ["Hier", "Studenten", "können", "etwas", "essen"],
+          "acceptedAnswers": [
+            "Hier können Studenten etwas essen",
+            "Studenten können hier etwas essen"
+          ],
+          "explanation": "können occupe la 2e position et essen (infinitif) ferme la phrase."
+        },
+        {
+          "id": "2",
+          "prompt": "Construis la phrase :",
+          "tokens": ["Im Sekretariat", "Informationen", "bekommen", "kann", "man"],
+          "acceptedAnswers": [
+            "Im Sekretariat kann man Informationen bekommen",
+            "Man kann im Sekretariat Informationen bekommen"
+          ],
+          "explanation": "kann reste en 2e position (sujet man juste après si Im Sekretariat est en 1re position) ; bekommen va à la fin."
+        },
+        {
+          "id": "3",
+          "prompt": "Construis la phrase :",
+          "tokens": ["Ich", "sehr gut", "kann", "schwimmen"],
+          "acceptedAnswers": ["Ich kann sehr gut schwimmen"],
+          "explanation": "Ich (1) + kann (2) + sehr gut (3) + schwimmen (fin)."
+        },
+        {
+          "id": "4",
+          "prompt": "Construis la phrase :",
+          "tokens": ["Hier", "Zeitung", "lesen", "kann", "man"],
+          "acceptedAnswers": [
+            "Hier kann man Zeitung lesen",
+            "Man kann hier Zeitung lesen"
+          ],
+          "explanation": "kann est en 2e position, lesen (infinitif) termine la phrase."
+        },
+        {
+          "id": "5",
+          "prompt": "Construis la phrase :",
+          "tokens": ["Wir", "Englisch", "lernen", "können", "im Sprachenzentrum"],
+          "acceptedAnswers": [
+            "Wir können im Sprachenzentrum Englisch lernen",
+            "Wir können Englisch im Sprachenzentrum lernen",
+            "Im Sprachenzentrum können wir Englisch lernen"
+          ],
+          "explanation": "können est en 2e position et lernen (infinitif) clôt la Satzklammer."
+        }
+      ]
+    },
+    {
+      "id": "A17",
+      "title": "Teil A — Was kann man ... ? (Kollokationen)",
+      "instruction": "Choisis le verbe qui s'associe naturellement à chaque nom.",
+      "type": "choice",
+      "grammarTip": "Apprends les paires nom + verbe ensemble (ex. einen Sprachkurs besuchen, eine Rechnung bezahlen).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Rechnungen ...",
+          "choices": ["bezahlen", "trinken", "spielen", "besuchen"],
+          "acceptedAnswers": ["bezahlen"],
+          "explanation": "die Rechnung (facture) → bezahlen (payer)."
+        },
+        {
+          "id": "2",
+          "prompt": "Bücher ...",
+          "choices": ["lesen", "trinken", "bezahlen", "fahren"],
+          "acceptedAnswers": ["lesen"],
+          "explanation": "Bücher lesen (lire des livres) ; on peut aussi dire schreiben ou sammeln."
+        },
+        {
+          "id": "3",
+          "prompt": "Sprachen ...",
+          "choices": ["lernen", "bezahlen", "sammeln", "trinken"],
+          "acceptedAnswers": ["lernen"],
+          "explanation": "Sprachen lernen (apprendre des langues)."
+        },
+        {
+          "id": "4",
+          "prompt": "Informationen ...",
+          "choices": ["bekommen", "spielen", "trinken", "besuchen"],
+          "acceptedAnswers": ["bekommen"],
+          "explanation": "Informationen bekommen (obtenir/recevoir des informations)."
+        },
+        {
+          "id": "5",
+          "prompt": "Zeitung ...",
+          "choices": ["lesen", "lernen", "bezahlen", "spielen"],
+          "acceptedAnswers": ["lesen"],
+          "explanation": "Zeitung lesen (lire le journal)."
+        },
+        {
+          "id": "6",
+          "prompt": "Sprachkurse ...",
+          "choices": ["besuchen", "trinken", "schreiben", "lesen"],
+          "acceptedAnswers": ["besuchen"],
+          "explanation": "einen Sprachkurs besuchen = suivre un cours de langue."
+        },
+        {
+          "id": "7",
+          "prompt": "Kaffee ...",
+          "choices": ["trinken", "spielen", "lernen", "besuchen"],
+          "acceptedAnswers": ["trinken"],
+          "explanation": "Kaffee trinken (boire du café)."
+        },
+        {
+          "id": "8",
+          "prompt": "Englisch ...",
+          "choices": ["lernen", "bezahlen", "trinken", "sammeln"],
+          "acceptedAnswers": ["lernen"],
+          "explanation": "Englisch lernen (apprendre l'anglais)."
+        },
+        {
+          "id": "9",
+          "prompt": "Briefmarken ...",
+          "choices": ["sammeln", "trinken", "besuchen", "lernen"],
+          "acceptedAnswers": ["sammeln"],
+          "explanation": "Briefmarken sammeln (collectionner des timbres)."
+        },
+        {
+          "id": "10",
+          "prompt": "Computerprogramme ...",
+          "choices": ["schreiben", "trinken", "besuchen", "spielen"],
+          "acceptedAnswers": ["schreiben"],
+          "explanation": "Computerprogramme schreiben (écrire/programmer des logiciels)."
+        }
+      ]
+    },
+    {
+      "id": "A21",
+      "title": "Teil A — Was machen Sie gern? (lieber)",
+      "instruction": "Réponds négativement en utilisant « lieber » (préférer) et le mot entre parenthèses.",
+      "type": "transform",
+      "grammarTip": "lieber est le comparatif de gern : Ich lese lieber Bücher (J'aime mieux / je préfère lire des livres).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Fotografierst du gern Menschen? (schöne Landschaften)",
+          "acceptedAnswers": ["Nein, ich fotografiere lieber schöne Landschaften"],
+          "explanation": "lieber se place juste après le verbe conjugué ; schöne Landschaften est au pluriel accusatif."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Fährst du gern Fahrrad? (Auto)",
+          "acceptedAnswers": ["Nein, ich fahre lieber Auto"],
+          "explanation": "fahren est irrégulier à du (fährst) mais régulier à ich (fahre)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Lernst du gern Französisch? (Deutsch)",
+          "acceptedAnswers": ["Nein, ich lerne lieber Deutsch"],
+          "explanation": "ich lerne lieber + Deutsch (les langues prennent une majuscule en allemand)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Liest du gern Zeitungen? (Bücher)",
+          "acceptedAnswers": ["Nein, ich lese lieber Bücher"],
+          "explanation": "lesen : du liest (e → ie), ich lese (e normal)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Hörst du gern Rockmusik? (klassische Musik)",
+          "acceptedAnswers": ["Nein, ich höre lieber klassische Musik"],
+          "explanation": "die Musik est féminin accusatif → klassische (-e)."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Trinkst du gern Wein? (Bier)",
+          "acceptedAnswers": ["Nein, ich trinke lieber Bier"],
+          "explanation": "ich trinke lieber Bier."
+        },
+        {
+          "id": "7",
+          "prompt": "7. Spielst du gern Schach? (Fußball)",
+          "acceptedAnswers": ["Nein, ich spiele lieber Fußball"],
+          "explanation": "ich spiele lieber Fußball (attention au ß)."
+        },
+        {
+          "id": "8",
+          "prompt": "8. Sammelst du gern alte Autos? (Briefmarken)",
+          "acceptedAnswers": [
+            "Nein, ich sammle lieber Briefmarken",
+            "Nein, ich sammele lieber Briefmarken"
+          ],
+          "explanation": "sammeln perd le -e- intérieur avec ich : ich sammle (ou sammele)."
+        },
+        {
+          "id": "9",
+          "prompt": "9. Tanzt du gern Tango? (Walzer)",
+          "acceptedAnswers": ["Nein, ich tanze lieber Walzer"],
+          "explanation": "ich tanze lieber Walzer."
+        }
+      ]
+    },
+    {
+      "id": "A22",
+      "title": "Teil A — In der Cafeteria (Leseverstehen)",
+      "instruction": "Indique si chaque affirmation sur le dialogue entre Jan et Katja est vraie (richtig) ou fausse (falsch).",
+      "type": "choice",
+      "grammarTip": "Résumé du dialogue : Jan vient de Hambourg et étudie l'informatique ; il joue au foot et écoute de la musique. Katja vient de Munich et étudie la médecine ; elle parle anglais, français et un peu espagnol.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Jan studiert Informatik.",
+          "choices": ["richtig", "falsch"],
+          "acceptedAnswers": ["richtig"],
+          "explanation": "Vrai : Jan étudie bien l'informatique."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Katja studiert auch Informatik.",
+          "choices": ["richtig", "falsch"],
+          "acceptedAnswers": ["falsch"],
+          "explanation": "Faux : Katja étudie la médecine (Medizin)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Jan kommt aus Berlin.",
+          "choices": ["richtig", "falsch"],
+          "acceptedAnswers": ["falsch"],
+          "explanation": "Faux : Jan vient de Hambourg (Hamburg)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Katja kommt aus München.",
+          "choices": ["richtig", "falsch"],
+          "acceptedAnswers": ["richtig"],
+          "explanation": "Vrai : Katja vient bien de Munich (aus München)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Katja spricht Englisch, Französisch und ein bisschen Spanisch.",
+          "choices": ["richtig", "falsch"],
+          "acceptedAnswers": ["richtig"],
+          "explanation": "Vrai : Katja parle ces trois langues."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Jan spielt gern Fußball und hört gern Musik.",
+          "choices": ["richtig", "falsch"],
+          "acceptedAnswers": ["richtig"],
+          "explanation": "Vrai : ce sont bien les loisirs de Jan."
+        }
+      ]
+    },
+    {
+      "id": "A24",
+      "title": "Teil A — du oder Sie ? (Informell sprechen)",
+      "instruction": "Passe chaque question de la forme polie (Sie) à la forme familière indiquée entre parenthèses (du ou ihr).",
+      "type": "transform",
+      "grammarTip": "Au présent : du prend -st (sauf après -s/-ß/-z où on met juste -t : du heißt) ; ihr prend -t.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Wie heißen Sie? (du)",
+          "acceptedAnswers": ["Wie heißt du"],
+          "explanation": "Après -ß, pas de double s : du heißt."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Woher kommen Sie? (du)",
+          "acceptedAnswers": ["Woher kommst du"],
+          "explanation": "du → terminaison -st (kommst)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Was studieren Sie? (du)",
+          "acceptedAnswers": ["Was studierst du"],
+          "explanation": "du → terminaison -st (studierst)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Spielen Sie gern Tennis? (ihr)",
+          "acceptedAnswers": ["Spielt ihr gern Tennis"],
+          "explanation": "ihr → terminaison -t (Spielt, majuscule en début de question)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Wo wohnen Sie? (ihr)",
+          "acceptedAnswers": ["Wo wohnt ihr"],
+          "explanation": "ihr → terminaison -t (wohnt)."
+        }
+      ]
+    },
+    {
+      "id": "A25",
+      "title": "Teil A — Was passt zu welchem Verb?",
+      "instruction": "Choisis le verbe qui convient le mieux au nom affiché.",
+      "type": "choice",
+      "grammarTip": "spielen = jeux/instruments, machen = activités (Yoga), fahren = véhicules/ski, hören = musique, sammeln = collections.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Gitarre",
+          "choices": ["spielen", "machen", "fahren", "sammeln"],
+          "acceptedAnswers": ["spielen"],
+          "explanation": "Gitarre spielen (jouer de la guitare)."
+        },
+        {
+          "id": "2",
+          "prompt": "Yoga",
+          "choices": ["machen", "spielen", "lesen", "hören"],
+          "acceptedAnswers": ["machen"],
+          "explanation": "Yoga machen (faire du yoga)."
+        },
+        {
+          "id": "3",
+          "prompt": "Romane",
+          "choices": ["lesen", "lernen", "tanzen", "fahren"],
+          "acceptedAnswers": ["lesen"],
+          "explanation": "Romane lesen (lire des romans)."
+        },
+        {
+          "id": "4",
+          "prompt": "Fremdsprachen",
+          "choices": ["lernen", "fahren", "tanzen", "hören"],
+          "acceptedAnswers": ["lernen"],
+          "explanation": "Fremdsprachen lernen (apprendre des langues étrangères)."
+        },
+        {
+          "id": "5",
+          "prompt": "Jazz",
+          "choices": ["hören", "lesen", "fahren", "sammeln"],
+          "acceptedAnswers": ["hören"],
+          "explanation": "Jazz hören (écouter du jazz)."
+        },
+        {
+          "id": "6",
+          "prompt": "Walzer",
+          "choices": ["tanzen", "spielen", "lernen", "sammeln"],
+          "acceptedAnswers": ["tanzen"],
+          "explanation": "Walzer tanzen (danser la valse)."
+        },
+        {
+          "id": "7",
+          "prompt": "Ski",
+          "choices": ["fahren", "machen", "spielen", "lesen"],
+          "acceptedAnswers": ["fahren"],
+          "explanation": "Ski fahren (faire du ski)."
+        },
+        {
+          "id": "8",
+          "prompt": "Briefmarken",
+          "choices": ["sammeln", "hören", "tanzen", "fahren"],
+          "acceptedAnswers": ["sammeln"],
+          "explanation": "Briefmarken sammeln (collectionner des timbres)."
+        },
+        {
+          "id": "9",
+          "prompt": "Schach",
+          "choices": ["spielen", "machen", "lernen", "fahren"],
+          "acceptedAnswers": ["spielen"],
+          "explanation": "Schach spielen (jouer aux échecs)."
+        },
+        {
+          "id": "10",
+          "prompt": "Musik",
+          "choices": ["hören", "fahren", "lesen", "sammeln"],
+          "acceptedAnswers": ["hören"],
+          "explanation": "Musik hören (écouter de la musique)."
+        },
+        {
+          "id": "11",
+          "prompt": "Fahrrad",
+          "choices": ["fahren", "spielen", "tanzen", "machen"],
+          "acceptedAnswers": ["fahren"],
+          "explanation": "Fahrrad fahren (faire du vélo)."
+        },
+        {
+          "id": "12",
+          "prompt": "Euromünzen",
+          "choices": ["sammeln", "hören", "tanzen", "lesen"],
+          "acceptedAnswers": ["sammeln"],
+          "explanation": "Euromünzen sammeln (collectionner des pièces en euro)."
+        }
+      ]
+    },
+    {
+      "id": "B1",
+      "title": "Teil B — Was kann man alles sammeln? (Wortschatz)",
+      "instruction": "Choisis la bonne traduction française de chaque objet de collection.",
+      "type": "choice",
+      "grammarTip": "Tous les noms allemands prennent une majuscule, même au pluriel (die Briefmarken, die Münzen).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Briefmarken",
+          "choices": ["des timbres", "des coquillages", "des pierres", "des pièces de monnaie"],
+          "acceptedAnswers": ["des timbres"],
+          "explanation": "die Briefmarke → pluriel die Briefmarken (timbres-poste)."
+        },
+        {
+          "id": "2",
+          "prompt": "Münzen",
+          "choices": ["des pièces de monnaie", "des timbres", "des cartes postales", "des œuvres d'art"],
+          "acceptedAnswers": ["des pièces de monnaie"],
+          "explanation": "die Münze → pluriel die Münzen (pièces de monnaie)."
+        },
+        {
+          "id": "3",
+          "prompt": "Ansichtskarten",
+          "choices": ["des cartes postales", "des timbres", "des nains de jardin", "des insectes"],
+          "acceptedAnswers": ["des cartes postales"],
+          "explanation": "die Ansichtskarte → pluriel die Ansichtskarten."
+        },
+        {
+          "id": "4",
+          "prompt": "Gartenzwerge",
+          "choices": ["des nains de jardin", "des coquillages", "des œuvres d'art", "des pierres"],
+          "acceptedAnswers": ["des nains de jardin"],
+          "explanation": "der Gartenzwerg → pluriel die Gartenzwerge."
+        },
+        {
+          "id": "5",
+          "prompt": "Muscheln",
+          "choices": ["des coquillages", "des pierres", "des insectes", "des cartes postales"],
+          "acceptedAnswers": ["des coquillages"],
+          "explanation": "die Muschel → pluriel die Muscheln."
+        },
+        {
+          "id": "6",
+          "prompt": "Kunstwerke",
+          "choices": ["des œuvres d'art", "des nains de jardin", "des pièces de monnaie", "des timbres"],
+          "acceptedAnswers": ["des œuvres d'art"],
+          "explanation": "das Kunstwerk → pluriel die Kunstwerke."
+        },
+        {
+          "id": "7",
+          "prompt": "Käfer",
+          "choices": ["des coléoptères / insectes", "des pierres", "des coquillages", "des cartes postales"],
+          "acceptedAnswers": ["des coléoptères / insectes"],
+          "explanation": "der Käfer → pluriel die Käfer (identique au singulier)."
+        },
+        {
+          "id": "8",
+          "prompt": "Steine",
+          "choices": ["des pierres", "des coquillages", "des timbres", "des nains de jardin"],
+          "acceptedAnswers": ["des pierres"],
+          "explanation": "der Stein → pluriel die Steine."
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "title": "Teil B — Viele Deutsche sammeln etwas (Statistik)",
+      "instruction": "Complète chaque phrase selon le graphique « Die beliebtesten Sammelobjekte (in Prozent) » de la page 47.",
+      "type": "fill_blank",
+      "grammarTip": "En allemand, le verbe après « ... Prozent » est généralement au pluriel (36 Prozent sammeln Bücher).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. 36 Prozent sammeln ___.",
+          "acceptedAnswers": [["Bücher"]],
+          "explanation": "1er du classement (36 %) : Bücher (pluriel de das Buch, avec Umlaut)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. 30 Prozent sammeln ___.",
+          "acceptedAnswers": [["CDs"]],
+          "explanation": "2e du classement (30 %) : CDs."
+        },
+        {
+          "id": "3",
+          "prompt": "3. 18 Prozent sammeln ___.",
+          "acceptedAnswers": [["Münzen"]],
+          "explanation": "3e du classement (18 %) : Münzen (pièces de monnaie)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. 12 Prozent sammeln ___.",
+          "acceptedAnswers": [["Stofftiere", "Puppen", "Stofftiere/Puppen"]],
+          "explanation": "12 % : Stofftiere/Puppen (peluches / poupées)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. 10 Prozent sammeln ___.",
+          "acceptedAnswers": [["Briefmarken"]],
+          "explanation": "10 % : Briefmarken (timbres)."
+        }
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Artikel zuordnen (der / die / das)",
+      "instruction": "Choisis le bon article défini (der = masculin, die = féminin, das = neutre) pour chaque nom, puis complète les deux règles.",
+      "type": "choice",
+      "grammarTip": "En allemand, le genre (der / die / das) doit toujours être appris avec le nom. Astuce : -ung est toujours féminin (die) et la majorité des mots en -e sont féminins (die).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "___ Kantine",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "die Kantine est féminin (la plupart des noms terminés en -e sont féminins)."
+        },
+        {
+          "id": "2",
+          "prompt": "___ Sporthalle",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "die Sporthalle est féminin (mot composé : le genre est toujours celui du dernier mot, die Halle)."
+        },
+        {
+          "id": "3",
+          "prompt": "___ Kaffeemaschine",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "die Kaffeemaschine est féminin (genre de die Maschine)."
+        },
+        {
+          "id": "4",
+          "prompt": "___ Drucker",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["der"],
+          "explanation": "der Drucker (l'imprimante) est masculin : beaucoup d'appareils/noms en -er sont masculins."
+        },
+        {
+          "id": "5",
+          "prompt": "___ Computer",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["der"],
+          "explanation": "der Computer est masculin (terminaison -er)."
+        },
+        {
+          "id": "6",
+          "prompt": "___ Universität",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "die Universität est féminin : tous les noms en -tät sont féminins."
+        },
+        {
+          "id": "7",
+          "prompt": "___ Telefon",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["das"],
+          "explanation": "das Telefon est neutre."
+        },
+        {
+          "id": "8",
+          "prompt": "___ Büro",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["das"],
+          "explanation": "das Büro est neutre."
+        },
+        {
+          "id": "9",
+          "prompt": "___ Bleistift",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["der"],
+          "explanation": "der Bleistift (le crayon) est masculin (genre de der Stift)."
+        },
+        {
+          "id": "10",
+          "prompt": "___ Kugelschreiber",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["der"],
+          "explanation": "der Kugelschreiber (le stylo) est masculin (terminaison -er)."
+        },
+        {
+          "id": "11",
+          "prompt": "___ Maus",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "die Maus (la souris) est féminin."
+        },
+        {
+          "id": "12",
+          "prompt": "___ Buch",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["das"],
+          "explanation": "das Buch (le livre) est neutre."
+        },
+        {
+          "id": "13",
+          "prompt": "___ Bibliothek",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "die Bibliothek est féminin."
+        },
+        {
+          "id": "14",
+          "prompt": "___ Verwaltung",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "die Verwaltung est féminin : tous les noms terminés en -ung sont féminins."
+        },
+        {
+          "id": "15",
+          "prompt": "___ Brille",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "die Brille (les lunettes, singulier en allemand) est féminin."
+        },
+        {
+          "id": "16",
+          "prompt": "___ Faxgerät",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["das"],
+          "explanation": "das Faxgerät est neutre (genre du dernier mot : das Gerät)."
+        },
+        {
+          "id": "17",
+          "prompt": "___ Sprachkurs",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["der"],
+          "explanation": "der Sprachkurs est masculin (genre de der Kurs)."
+        },
+        {
+          "id": "18",
+          "prompt": "___ Sprachenzentrum",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["das"],
+          "explanation": "das Sprachenzentrum est neutre (tous les mots en -um sont neutres)."
+        },
+        {
+          "id": "19",
+          "prompt": "___ Zeitung",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "die Zeitung est féminin : tous les noms en -ung sont toujours féminins."
+        },
+        {
+          "id": "20",
+          "prompt": "___ Stuhl",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["der"],
+          "explanation": "der Stuhl (la chaise) est masculin."
+        },
+        {
+          "id": "21",
+          "prompt": "___ Telefonnummer",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "die Telefonnummer est féminin (genre de die Nummer)."
+        },
+        {
+          "id": "22",
+          "prompt": "___ Schreibtisch",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["der"],
+          "explanation": "der Schreibtisch est masculin (genre de der Tisch)."
+        },
+        {
+          "id": "23",
+          "prompt": "___ Problem",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["das"],
+          "explanation": "das Problem est neutre."
+        },
+        {
+          "id": "24",
+          "prompt": "___ Bild",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["das"],
+          "explanation": "das Bild (l'image/le tableau) est neutre."
+        },
+        {
+          "id": "25",
+          "prompt": "___ Name",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["der"],
+          "explanation": "Attention exception : der Name se termine en -e mais est masculin (et prend -n aux autres cas)."
+        },
+        {
+          "id": "26",
+          "prompt": "Règle : Wörter auf -ung (Zeitung, Verwaltung ...) sind immer ___.",
+          "choices": ["der (maskulin)", "die (feminin)", "das (neutrum)"],
+          "acceptedAnswers": ["die (feminin)"],
+          "explanation": "Tous les noms allemands terminés en -ung sont systématiquement féminins (die)."
+        },
+        {
+          "id": "27",
+          "prompt": "Règle : Viele Wörter auf -e (Kantine, Sporthalle ...) sind ___.",
+          "choices": ["der (maskulin)", "die (feminin)", "das (neutrum)"],
+          "acceptedAnswers": ["die (feminin)"],
+          "explanation": "Une grande majorité des noms terminés en -e sont féminins (exceptions fréquentes : der Name, der Käse)."
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Was kann man kombinieren? (Adjektivendung im Nominativ)",
+      "instruction": "Forme une phrase sur le modèle « Das ist ein modernes Büro. » avec l'adjectif proposé (attention à la terminaison -er / -e / -es !).",
+      "type": "transform",
+      "wordBank": [
+        "schön",
+        "interessant",
+        "neu",
+        "modern",
+        "klein",
+        "preiswert",
+        "alt",
+        "hell",
+        "langweilig",
+        "praktisch",
+        "bequem",
+        "hässlich"
+      ],
+      "grammarTip": "Au nominatif après ein / eine : masculin → ein neuer Computer (-er), féminin → eine neue Lampe (-e), neutre → ein neues Telefon (-es).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Telefon (modern) → Das ist ein ...",
+          "acceptedAnswers": ["Das ist ein modernes Telefon"],
+          "explanation": "das Telefon est neutre : au nominatif après ein, l'adjectif prend -es (modernes)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Kantine (modern) → Das ist ...",
+          "acceptedAnswers": ["Das ist eine moderne Kantine"],
+          "explanation": "die Kantine est féminin : eine + adjectif en -e (moderne)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Kaffeemaschine (neu) → Das ist ...",
+          "acceptedAnswers": ["Das ist eine neue Kaffeemaschine"],
+          "explanation": "die Kaffeemaschine est féminin : eine neue."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Bibliothek (groß / hell) → Das ist ... (utilise « hell »)",
+          "acceptedAnswers": ["Das ist eine helle Bibliothek", "Das ist eine große Bibliothek"],
+          "explanation": "die Bibliothek est féminin : eine + adjectif en -e (helle)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Buch (interessant) → Das ist ...",
+          "acceptedAnswers": ["Das ist ein interessantes Buch"],
+          "explanation": "das Buch est neutre : au nominatif après ein, l'adjectif prend -es (interessantes)."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Faxgerät (praktisch) → Das ist ...",
+          "acceptedAnswers": ["Das ist ein praktisches Faxgerät"],
+          "explanation": "das Faxgerät est neutre : ein praktisches."
+        },
+        {
+          "id": "7",
+          "prompt": "7. Lampe (schön) → Das ist ...",
+          "acceptedAnswers": ["Das ist eine schöne Lampe"],
+          "explanation": "die Lampe est féminin : eine schöne."
+        },
+        {
+          "id": "8",
+          "prompt": "8. Schreibtisch (modern) → Das ist ...",
+          "acceptedAnswers": ["Das ist ein moderner Schreibtisch"],
+          "explanation": "der Schreibtisch est masculin : au nominatif après ein, l'adjectif prend -er (moderner)."
+        },
+        {
+          "id": "9",
+          "prompt": "9. Stuhl (bequem) → Das ist ...",
+          "acceptedAnswers": ["Das ist ein bequemer Stuhl"],
+          "explanation": "der Stuhl est masculin : ein bequemer (-er au nominatif masculin)."
+        },
+        {
+          "id": "10",
+          "prompt": "10. Uhr (alt) → Das ist ...",
+          "acceptedAnswers": ["Das ist eine alte Uhr"],
+          "explanation": "die Uhr est féminin : eine alte (-e au nominatif féminin)."
+        },
+        {
+          "id": "11",
+          "prompt": "11. Regal (klein) → Das ist ...",
+          "acceptedAnswers": ["Das ist ein kleines Regal"],
+          "explanation": "das Regal est neutre : ein kleines (-es au nominatif neutre)."
+        },
+        {
+          "id": "12",
+          "prompt": "12. Bild (hässlich) → Das ist ...",
+          "acceptedAnswers": ["Das ist ein hässliches Bild"],
+          "explanation": "das Bild est neutre : ein hässliches (-es au nominatif neutre)."
+        },
+        {
+          "id": "13",
+          "prompt": "13. Bleistift (preiswert) → Das ist ...",
+          "acceptedAnswers": ["Das ist ein preiswerter Bleistift"],
+          "explanation": "der Bleistift est masculin : ein preiswerter (-er au nominatif masculin)."
+        },
+        {
+          "id": "14",
+          "prompt": "14. Kugelschreiber (neu) → Das ist ...",
+          "acceptedAnswers": ["Das ist ein neuer Kugelschreiber"],
+          "explanation": "der Kugelschreiber est masculin : ein neuer (-er au nominatif masculin)."
+        },
+        {
+          "id": "15",
+          "prompt": "15. Problem (klein) → Das ist ...",
+          "acceptedAnswers": ["Das ist ein kleines Problem"],
+          "explanation": "das Problem est neutre : ein kleines (-es au nominatif neutre)."
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "Bestimmter Artikel und Antonym",
+      "instruction": "Complète l'article défini (Der / Die / Das) pour Mme Sommer, puis l'article défini et l'adjectif contraire pour M. Winter.",
+      "type": "fill_blank",
+      "grammarTip": "Tous les noms ici sont sujets (nominatif) : masculin = Der, féminin = Die, neutre = Das.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. ___ Computer ist neu. → ___ Computer ist ___.",
+          "acceptedAnswers": [["Der"], ["Der"], ["alt"]],
+          "explanation": "der Computer (masculin nominatif) ; contraire de neu (neuf) = alt (vieux)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. ___ Lampe ist schön. → ___ Lampe ist ___.",
+          "acceptedAnswers": [["Die"], ["Die"], ["hässlich"]],
+          "explanation": "die Lampe (féminin nominatif) ; contraire de schön = hässlich."
+        },
+        {
+          "id": "3",
+          "prompt": "3. ___ Sprachkurs ist interessant. → ___ Sprachkurs ist ___.",
+          "acceptedAnswers": [["Der"], ["Der"], ["langweilig"]],
+          "explanation": "der Sprachkurs (masculin nominatif) ; contraire de interessant = langweilig."
+        },
+        {
+          "id": "4",
+          "prompt": "4. ___ Büro ist groß. → ___ Büro ist ___.",
+          "acceptedAnswers": [["Das"], ["Das"], ["klein"]],
+          "explanation": "das Büro (neutre nominatif) ; contraire de groß = klein."
+        },
+        {
+          "id": "5",
+          "prompt": "5. ___ Schreibtisch ist modern. → ___ Schreibtisch ist ___.",
+          "acceptedAnswers": [["Der"], ["Der"], ["altmodisch", "unmodern", "alt"]],
+          "explanation": "der Schreibtisch (masculin nominatif) ; contraire de modern = altmodisch / unmodern / alt."
+        },
+        {
+          "id": "6",
+          "prompt": "6. ___ Zimmer ist hell. → ___ Zimmer ist ___.",
+          "acceptedAnswers": [["Das"], ["Das"], ["dunkel"]],
+          "explanation": "das Zimmer (neutre nominatif) ; contraire de hell (lumineux) = dunkel (sombre)."
+        },
+        {
+          "id": "7",
+          "prompt": "7. ___ Stuhl ist bequem. → ___ Stuhl ist ___.",
+          "acceptedAnswers": [["Der"], ["Der"], ["unbequem"]],
+          "explanation": "der Stuhl (masculin nominatif) ; contraire de bequem (confortable) = unbequem."
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "Possessivartikel (mein, dein, sein, ihr, unser, euer, Ihr)",
+      "instruction": "Complète les déterminants possessifs selon le pronom indiqué (attention à la majuscule en début de phrase et à la terminaison -e au féminin).",
+      "type": "fill_blank",
+      "grammarTip": "Au nominatif, les possessifs fonctionnent comme ein : pas de terminaison au masculin/neutre (mein Drucker, mein Buch), et -e au féminin/pluriel (meine Freundin).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Ist das ... Buch? (ex. ich → mein)\ndu: Ist das ___ Buch?\ner: Ist das ___ Buch?\nsie: Ist das ___ Buch?\nwir: Ist das ___ Buch?\nSie: Ist das ___ Buch?",
+          "acceptedAnswers": [["dein"], ["sein"], ["ihr"], ["unser"], ["Ihr"]],
+          "explanation": "das Buch est neutre nominatif : pas de terminaison (dein, sein, ihr, unser, Ihr avec majuscule de politesse)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. ... Drucker geht nicht.\nich: ___ Drucker geht nicht.\ndu: ___ Drucker geht nicht.\nSie: ___ Drucker geht nicht.\nwir: ___ Drucker geht nicht.\nihr: ___ Drucker geht nicht.",
+          "acceptedAnswers": [["Mein"], ["Dein"], ["Ihr"], ["Unser"], ["Euer"]],
+          "explanation": "der Drucker est masculin nominatif (sujet) : aucune terminaison, majuscule en début de phrase."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Das ist ... Freundin Maria.\nich: Das ist ___ Freundin Maria.\ner: Das ist ___ Freundin Maria.\nsie: Das ist ___ Freundin Maria.\nwir: Das ist ___ Freundin Maria.",
+          "acceptedAnswers": [["meine"], ["seine"], ["ihre"], ["unsere"]],
+          "explanation": "die Freundin est féminin nominatif : on ajoute -e à tous les possessifs."
+        },
+        {
+          "id": "4",
+          "prompt": "4. ... Bruder ist Arzt.\nich: ___ Bruder ist Arzt.\ner: ___ Bruder ist Arzt.\nsie: ___ Bruder ist Arzt.\nwir: ___ Bruder ist Arzt.",
+          "acceptedAnswers": [["Mein"], ["Sein"], ["Ihr"], ["Unser"]],
+          "explanation": "der Bruder est masculin nominatif : pas de terminaison (Mein, Sein, Ihr, Unser)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. ... Sohn spielt sehr gut Violine.\nwir: ___ Sohn spielt sehr gut Violine.\ner: ___ Sohn spielt sehr gut Violine.",
+          "acceptedAnswers": [["Unser"], ["Sein"]],
+          "explanation": "der Sohn est masculin nominatif : pas de terminaison (Unser, Sein)."
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "Informell oder formell ? (dein / euer ↔ Ihr / Ihre)",
+      "instruction": "Transforme chaque question en version informelle (dein/euer) ou formelle (Ihr/Ihre).",
+      "type": "transform",
+      "grammarTip": "Formel (Sie) : Ihr (masc./neutre), Ihre (fém./plur.) avec majuscule obligatoire. Informel : dein/deine (du) ou euer/eure (ihr).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Formell : Ist das Ihr Büro? → Informell :",
+          "acceptedAnswers": ["Ist das dein Büro", "Ist das euer Büro"],
+          "explanation": "das Büro est neutre : Ihr devient dein (tu) ou euer (vous pluriel)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Formell : Sind das Ihre Kinder? → Informell :",
+          "acceptedAnswers": ["Sind das deine Kinder", "Sind das eure Kinder"],
+          "explanation": "die Kinder est au pluriel : Ihre devient deine (tu) ou eure (vous pluriel, euer perd son e central)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Informell : Ist das dein Auto? → Formell :",
+          "acceptedAnswers": ["Ist das Ihr Auto"],
+          "explanation": "das Auto est neutre : dein devient Ihr (avec majuscule de politesse)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Formell : Ist das Ihr Drucker? → Informell :",
+          "acceptedAnswers": ["Ist das dein Drucker", "Ist das euer Drucker"],
+          "explanation": "der Drucker est masculin : Ihr devient dein (tu) ou euer (vous pluriel)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Informell : Ist das dein Laptop? → Formell :",
+          "acceptedAnswers": ["Ist das Ihr Laptop"],
+          "explanation": "der Laptop est masculin : dein devient Ihr (avec majuscule)."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Formell : Ist das Ihr Schreibtisch? → Informell :",
+          "acceptedAnswers": ["Ist das dein Schreibtisch", "Ist das euer Schreibtisch"],
+          "explanation": "der Schreibtisch est masculin : Ihr devient dein (tu) ou euer (vous pluriel)."
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "title": "Pronomen (er / sie / es)",
+      "instruction": "Remplace le nom de la question par le bon pronom sujet : er (masculin), sie (féminin ou pluriel), es (neutre).",
+      "type": "choice",
+      "grammarTip": "En allemand, les objets aussi sont remplacés par er (der), sie (die / pluriel) ou es (das).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Ist das dein neuer Computer? – Ja, aber ___ funktioniert nicht.",
+          "choices": ["er", "sie", "es"],
+          "acceptedAnswers": ["er"],
+          "explanation": "der Computer est masculin → er."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Ist das dein Bleistift? – Ja, aber ___ schreibt nicht.",
+          "choices": ["er", "sie", "es"],
+          "acceptedAnswers": ["er"],
+          "explanation": "der Bleistift est masculin → er."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Funktioniert dein Telefon? – Nein, ___ ist kaputt.",
+          "choices": ["er", "sie", "es"],
+          "acceptedAnswers": ["es"],
+          "explanation": "das Telefon est neutre → es."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Sind die Lampen kaputt? – Nein, ___ gehen.",
+          "choices": ["er", "sie", "es"],
+          "acceptedAnswers": ["sie"],
+          "explanation": "die Lampen est au pluriel → sie (3e pers. pluriel)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Geht deine Uhr? – Ja, ___ funktioniert gut.",
+          "choices": ["er", "sie", "es"],
+          "acceptedAnswers": ["sie"],
+          "explanation": "die Uhr est féminin → sie."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Ist das dein Auto? – Ja, aber ___ fährt nicht.",
+          "choices": ["er", "sie", "es"],
+          "acceptedAnswers": ["es"],
+          "explanation": "das Auto est neutre → es."
+        },
+        {
+          "id": "7",
+          "prompt": "7. Ist dein Schreibtisch neu? – Ja, ___ ist neu.",
+          "choices": ["er", "sie", "es"],
+          "acceptedAnswers": ["er"],
+          "explanation": "der Schreibtisch est masculin → er."
+        },
+        {
+          "id": "8",
+          "prompt": "8. Ist das Buch spannend? – Nein, ___ ist langweilig.",
+          "choices": ["er", "sie", "es"],
+          "acceptedAnswers": ["es"],
+          "explanation": "das Buch est neutre → es."
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "title": "Fragen und Antworten mit können",
+      "instruction": "Complète la question avec können puis la réponse affirmative (modèle : « Kannst du tanzen? — Natürlich kann ich tanzen! »).",
+      "type": "fill_blank",
+      "grammarTip": "Satzklammer avec können : le verbe modal est conjugué en 1re/2e position et l'infinitif est rejeté tout à la fin.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Können – Sie – Gitarre spielen? → ___? — Natürlich ___!",
+          "acceptedAnswers": [
+            ["Können Sie Gitarre spielen"],
+            ["kann ich Gitarre spielen"]
+          ],
+          "explanation": "Sie → Können Sie ; réponse avec ich → kann ich Gitarre spielen."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Können – du – Auto fahren? → ___? — Natürlich ___!",
+          "acceptedAnswers": [
+            ["Kannst du Auto fahren"],
+            ["kann ich Auto fahren"]
+          ],
+          "explanation": "du → Kannst du ; réponse avec ich → kann ich Auto fahren."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Können – ihr – Fußball spielen? → ___? — Natürlich ___!",
+          "acceptedAnswers": [
+            ["Könnt ihr Fußball spielen"],
+            ["können wir Fußball spielen"]
+          ],
+          "explanation": "ihr → Könnt ihr ; réponse avec wir → können wir Fußball spielen."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Können – Sie – kochen? → ___? — Natürlich ___!",
+          "acceptedAnswers": [
+            ["Können Sie kochen"],
+            ["kann ich kochen"]
+          ],
+          "explanation": "Sie → Können Sie kochen ; réponse avec ich → kann ich kochen."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Können – du – Klavier spielen? → ___? — Natürlich ___!",
+          "acceptedAnswers": [
+            ["Kannst du Klavier spielen"],
+            ["kann ich Klavier spielen"]
+          ],
+          "explanation": "du → Kannst du ; réponse avec ich → kann ich Klavier spielen."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Können – Sie – hier gut arbeiten? → ___? — Natürlich ___!",
+          "acceptedAnswers": [
+            ["Können Sie hier gut arbeiten"],
+            ["kann ich hier gut arbeiten"]
+          ],
+          "explanation": "arbeiten reste à l'infinitif tout à la fin après le complément hier gut."
+        },
+        {
+          "id": "7",
+          "prompt": "7. Können – du – Englisch? → ___? — Natürlich ___!",
+          "acceptedAnswers": [
+            ["Kannst du Englisch", "Kannst du Englisch sprechen"],
+            ["kann ich Englisch", "kann ich Englisch sprechen"]
+          ],
+          "explanation": "Avec une langue, können peut s'employer seul (Kannst du Englisch?) ou avec sprechen."
+        },
+        {
+          "id": "8",
+          "prompt": "8. Können – ihr – gut singen? → ___? — Natürlich ___!",
+          "acceptedAnswers": [
+            ["Könnt ihr gut singen"],
+            ["können wir gut singen"]
+          ],
+          "explanation": "ihr → Könnt ihr ; réponse avec wir → können wir gut singen."
+        },
+        {
+          "id": "9",
+          "prompt": "9. Können – ich – hier Kaffee trinken? → ___? — Natürlich ___!",
+          "acceptedAnswers": [
+            ["Kann ich hier Kaffee trinken"],
+            ["kannst du hier Kaffee trinken", "können Sie hier Kaffee trinken"]
+          ],
+          "explanation": "Question avec ich (Kann ich) → réponse avec du (kannst du) ou Sie (können Sie)."
+        }
+      ]
+    },
+    {
+      "id": "C8",
+      "title": "Das Modalverb können",
+      "instruction": "Complète chaque phrase avec la forme conjuguée de können.",
+      "type": "fill_blank",
+      "grammarTip": "Conjugaison de können : ich kann, du kannst, er/sie/es/man kann, wir können, ihr könnt, sie/Sie können.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. ___ ihr kochen?",
+          "acceptedAnswers": [["Könnt"]],
+          "explanation": "ihr → könnt (majuscule en début de question)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. ___ du Bulgarisch sprechen?",
+          "acceptedAnswers": [["Kannst"]],
+          "explanation": "du → kannst (majuscule en début de question)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Wo ___ man Kaffee trinken?",
+          "acceptedAnswers": [["kann"]],
+          "explanation": "man se conjugue toujours comme er/sie/es → kann."
+        },
+        {
+          "id": "4",
+          "prompt": "4. ___ ihr Ski fahren?",
+          "acceptedAnswers": [["Könnt"]],
+          "explanation": "ihr → könnt (majuscule en début de question)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Ich ___ nicht singen.",
+          "acceptedAnswers": [["kann"]],
+          "explanation": "ich → kann (sans terminaison)."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Wir ___ nicht nach Berlin fahren.",
+          "acceptedAnswers": [["können"]],
+          "explanation": "wir → können (garde son Umlaut ö au pluriel)."
+        }
+      ]
+    },
+    {
+      "id": "C9",
+      "title": "Verbkonjugation (Tabelle)",
+      "instruction": "Complète les cases vides du tableau de conjugaison pour chaque verbe.",
+      "type": "fill_blank",
+      "grammarTip": "Attention aux verbes forts (fahren a→ä, lesen e→ie) et aux verbes en -eln/-ern (ich sammle, du sammelst ; ich wandere).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "fahren\nich: fahre\ndu: ___!\ner/sie/es/man: fährt!\nwir: ___\nihr: fahrt\nsie: ___\nSie: ___",
+          "acceptedAnswers": [["fährst"], ["fahren"], ["fahren"], ["fahren"]],
+          "explanation": "fahren prend un Umlaut (a → ä) à du/er/sie/es : du fährst, er fährt."
+        },
+        {
+          "id": "2",
+          "prompt": "tanzen\nich: ___\ndu: tanzt!\ner/sie/es/man: tanzt\nwir: ___\nihr: ___\nsie: tanzen\nSie: tanzen",
+          "acceptedAnswers": [["tanze"], ["tanzen"], ["tanzt"]],
+          "explanation": "Après -z, on n'ajoute pas de -s à du : du tanzt (identique à er/ihr)."
+        },
+        {
+          "id": "3",
+          "prompt": "lesen\nich: ___\ndu: liest!\ner/sie/es/man: ___!\nwir: lesen\nihr: ___\nsie: ___\nSie: ___",
+          "acceptedAnswers": [["lese"], ["liest"], ["lest"], ["lesen"], ["lesen"]],
+          "explanation": "lesen change e → ie à du/er/sie/es (liest) et retrouve e à ihr (lest)."
+        },
+        {
+          "id": "4",
+          "prompt": "sammeln\nich: sammle!\ndu: ___\ner/sie/es/man: sammelt\nwir: ___\nihr: ___\nsie: ___\nSie: ___",
+          "acceptedAnswers": [["sammelst"], ["sammeln"], ["sammelt"], ["sammeln"], ["sammeln"]],
+          "explanation": "Les verbes en -eln perdent souvent le -e- à ich (sammle) et n'ajoutent que -n à wir/sie/Sie (sammeln)."
+        },
+        {
+          "id": "5",
+          "prompt": "wandern\nich: ___\ndu: wanderst\ner/sie/es/man: ___\nwir: ___\nihr: ___\nsie: wandern\nSie: wandern",
+          "acceptedAnswers": [["wandere", "wandre"], ["wandert"], ["wandern"], ["wandert"]],
+          "explanation": "Verbe en -ern : ich wandere (ou wandre), wir/sie/Sie wandern (juste -n)."
+        },
+        {
+          "id": "6",
+          "prompt": "fotografieren\nich: ___\ndu: ___\ner/sie/es/man: ___\nwir: fotografieren\nihr: ___\nsie: ___\nSie: ___",
+          "acceptedAnswers": [
+            ["fotografiere"],
+            ["fotografierst"],
+            ["fotografiert"],
+            ["fotografiert"],
+            ["fotografieren"],
+            ["fotografieren"]
+          ],
+          "explanation": "fotografieren est parfaitement régulier : -e, -st, -t, -en, -t, -en, -en."
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "title": "Verben im Dialog ergänzen",
+      "instruction": "Conjugue les verbes entre parenthèses pour compléter chaque mini-dialogue.",
+      "type": "fill_blank",
+      "grammarTip": "Pense à la majuscule en début de question et aux verbes irréguliers (fahren → fahren/fährst, können → können/kann).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Wohnen Sie auch in Marburg? (wohnen) – Nein, ich ___ in Gießen. (wohnen)",
+          "acceptedAnswers": [["wohne"]],
+          "explanation": "ich → wohne."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Was ___ Sie am Freitag? (machen) – Wir ___ nach Köln. (fahren)",
+          "acceptedAnswers": [["machen"], ["fahren"]],
+          "explanation": "Sie → machen ; wir → fahren."
+        },
+        {
+          "id": "3",
+          "prompt": "3. ___ Ihre Frau Gitarre spielen? (können) – Ja, sie ___ sehr gut Gitarre. (spielen)",
+          "acceptedAnswers": [["Kann"], ["spielt"]],
+          "explanation": "Ihre Frau = 3e pers. sg. (sie) → Kann (en début de question) et spielt."
+        },
+        {
+          "id": "4",
+          "prompt": "4. ___ du auch Astronomie? (studieren) – Nein, ich ___ Psychologie. (studieren)",
+          "acceptedAnswers": [["Studierst"], ["studiere"]],
+          "explanation": "du → Studierst (majuscule) ; ich → studiere."
+        },
+        {
+          "id": "5",
+          "prompt": "5. ___ du am Mittwoch nach Köln? (fahren) – Nein, ich ___ am Mittwoch. (arbeiten)",
+          "acceptedAnswers": [["Fährst"], ["arbeite"]],
+          "explanation": "fahren est fort : du fährst (a → ä). arbeiten → ich arbeite."
+        },
+        {
+          "id": "6",
+          "prompt": "6. ___ ihr am Sonntag kommen? (können) – Nein, am Sonntag ___ unsere Eltern. (kommen)",
+          "acceptedAnswers": [["Könnt"], ["kommen"]],
+          "explanation": "ihr → Könnt ; unsere Eltern (pluriel) → kommen."
+        },
+        {
+          "id": "7",
+          "prompt": "7. ___ du gern Walzer? (tanzen) – Nein, ich ___ nicht tanzen. (können)",
+          "acceptedAnswers": [["Tanzt"], ["kann"]],
+          "explanation": "tanzen avec du → Tanzt (sans double s/z) ; ich → kann."
+        },
+        {
+          "id": "8",
+          "prompt": "8. ___ ihr gern? (fotografieren) – Ja, wir ___ sehr gern. (fotografieren)",
+          "acceptedAnswers": [["Fotografiert"], ["fotografieren"]],
+          "explanation": "ihr → Fotografiert ; wir → fotografieren."
+        },
+        {
+          "id": "9",
+          "prompt": "9. ___ ihr am Wochenende? (wandern) – Nein, wir ___ Deutsch. (lernen)",
+          "acceptedAnswers": [["Wandert"], ["lernen"]],
+          "explanation": "ihr → Wandert ; wir → lernen."
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "title": "Welches Verb passt ?",
+      "instruction": "Choisis le bon verbe dans la banque de mots et conjugue-le (attention aux majuscules en début de phrase !).",
+      "type": "fill_blank",
+      "wordBank": [
+        "fahren",
+        "lesen",
+        "spielen",
+        "machen",
+        "können (4×)",
+        "studieren",
+        "sammeln",
+        "singen",
+        "hören"
+      ],
+      "grammarTip": "Quand il y a déjà un infinitif à la fin de la phrase (tanzen, schreiben, spielen, fahren), c'est un verbe modal (können) qu'il faut conjuguer au début !",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. ___ du im Chor?",
+          "acceptedAnswers": [["Singst"]],
+          "explanation": "im Chor = dans la chorale → singen (du singst, majuscule)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. ___ du Briefmarken?",
+          "acceptedAnswers": [["Sammelst"]],
+          "explanation": "Briefmarken (timbres) → sammeln (collectionner) : du sammelst."
+        },
+        {
+          "id": "3",
+          "prompt": "3. ___ du heute Yoga?",
+          "acceptedAnswers": [["Machst"]],
+          "explanation": "Yoga machen → du machst."
+        },
+        {
+          "id": "4",
+          "prompt": "4. ___ Sie gern Musik?",
+          "acceptedAnswers": [["Hören"]],
+          "explanation": "Musik hören (écouter de la musique) → Hören Sie."
+        },
+        {
+          "id": "5",
+          "prompt": "5. ___ ihr Tango tanzen?",
+          "acceptedAnswers": [["Könnt"]],
+          "explanation": "Présence de l'infinitif tanzen à la fin → modal können : Könnt ihr."
+        },
+        {
+          "id": "6",
+          "prompt": "6. ___ du Gedichte schreiben?",
+          "acceptedAnswers": [["Kannst"]],
+          "explanation": "Présence de l'infinitif schreiben à la fin → modal können : Kannst du."
+        },
+        {
+          "id": "7",
+          "prompt": "7. ___ sie auch Chemie?",
+          "acceptedAnswers": [["Studiert", "Studieren"]],
+          "explanation": "Chemie est une matière universitaire → studieren (sie studiert / studieren)."
+        },
+        {
+          "id": "8",
+          "prompt": "8. ___ Sie Saxophon?",
+          "acceptedAnswers": [["Spielen"]],
+          "explanation": "On utilise spielen devant un instrument de musique → Spielen Sie."
+        },
+        {
+          "id": "9",
+          "prompt": "9. ___ du ein Instrument spielen?",
+          "acceptedAnswers": [["Kannst"]],
+          "explanation": "Présence de l'infinitif spielen à la fin → modal können : Kannst du."
+        },
+        {
+          "id": "10",
+          "prompt": "10. ___ du gern Ski?",
+          "acceptedAnswers": [["Fährst"]],
+          "explanation": "Ski fahren (faire du ski) : du fährst (a → ä)."
+        },
+        {
+          "id": "11",
+          "prompt": "11. ___ dein Bruder Auto fahren?",
+          "acceptedAnswers": [["Kann"]],
+          "explanation": "Présence de l'infinitif fahren à la fin → modal können : dein Bruder = er → Kann."
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "title": "Was/Wen kann man nicht ... ?",
+      "instruction": "Repère l'intrus et forme une phrase négative sur le modèle : « Fremdsprachen kann man nicht sammeln. »",
+      "type": "transform",
+      "grammarTip": "L'élément mis en avant occupe la 1re position, suivi immédiatement de kann (2e position) et de l'infinitif à la fin. Pense à l'accusatif (einen Kaffee, einen Roman) !",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. spielen : ein Instrument – Fußball – einen Kaffee – Saxofon – Schach",
+          "acceptedAnswers": ["Einen Kaffee kann man nicht spielen"],
+          "explanation": "einen Kaffee (masculin accusatif) est l'intrus : on ne peut pas « jouer » un café."
+        },
+        {
+          "id": "2",
+          "prompt": "2. besuchen : Freunde – einen Sprachkurs – einen Roman",
+          "acceptedAnswers": ["Einen Roman kann man nicht besuchen"],
+          "explanation": "einen Roman (masculin accusatif) est l'intrus : un roman se lit (lesen), il ne se visite pas."
+        },
+        {
+          "id": "3",
+          "prompt": "3. lernen : Latein – Deutsch – Mathematik – Zeitung",
+          "acceptedAnswers": [
+            "Zeitung kann man nicht lernen",
+            "Eine Zeitung kann man nicht lernen"
+          ],
+          "explanation": "Zeitung est l'intrus : on lit le journal, on ne l'apprend pas comme une matière."
+        },
+        {
+          "id": "4",
+          "prompt": "4. bezahlen : eine Rechnung – ein Buch – einen Sprachkurs – Englisch",
+          "acceptedAnswers": ["Englisch kann man nicht bezahlen"],
+          "explanation": "Englisch est l'intrus : on ne peut pas payer une langue."
+        },
+        {
+          "id": "5",
+          "prompt": "5. fahren : Golf – Motorrad – Auto – Fahrrad – Ski",
+          "acceptedAnswers": ["Golf kann man nicht fahren"],
+          "explanation": "Golf est l'intrus : on joue au golf (spielen), on ne le conduit pas."
+        },
+        {
+          "id": "6",
+          "prompt": "6. hören : klassische Musik – Jazz – Rockmusik – Fußball",
+          "acceptedAnswers": ["Fußball kann man nicht hören"],
+          "explanation": "Fußball est l'intrus parmi les genres musicaux."
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "title": "Die Negation : nicht oder kein/keine ?",
+      "instruction": "Complète avec nicht, kein ou keine.",
+      "type": "fill_blank",
+      "grammarTip": "kein/keine s'utilise devant un nom sans article (ou avec ein/eine) : masculin/neutre nominatif = kein, féminin/pluriel = keine. nicht nie un verbe ou un adjectif.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Hier kann man ___ lesen.",
+          "acceptedAnswers": [["nicht"]],
+          "explanation": "On nie le verbe lesen (pas de nom) → nicht."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Paul kann ___ tanzen.",
+          "acceptedAnswers": [["nicht"]],
+          "explanation": "On nie le verbe tanzen → nicht."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Hier ist ___ Computer.",
+          "acceptedAnswers": [["kein"]],
+          "explanation": "der Computer est masculin nominatif sans article → kein."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Ich kann ___ arbeiten.",
+          "acceptedAnswers": [["nicht"]],
+          "explanation": "On nie le verbe arbeiten → nicht."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Wir rauchen ___.",
+          "acceptedAnswers": [["nicht"]],
+          "explanation": "On nie le verbe rauchen → nicht."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Susanne kann ___ gut Ski fahren.",
+          "acceptedAnswers": [["nicht"]],
+          "explanation": "On nie l'adverbe/adjectif gut → nicht."
+        },
+        {
+          "id": "7",
+          "prompt": "7. Hier ist ___ Kaffeemaschine.",
+          "acceptedAnswers": [["keine"]],
+          "explanation": "die Kaffeemaschine est féminin nominatif → keine."
+        },
+        {
+          "id": "8",
+          "prompt": "8. Der Kaffee ist ___ warm, er ist kalt.",
+          "acceptedAnswers": [["nicht"]],
+          "explanation": "On nie l'adjectif warm → nicht."
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "title": "Lokale Präpositionen (aus / in / an / bei / nach)",
+      "instruction": "Complète avec la bonne préposition de lieu.",
+      "type": "fill_blank",
+      "grammarTip": "Woher? (origine) → aus. Wo? (lieu fixe, datif) → in (ville/pays), an der Universität, bei (entreprise). Wohin? (direction) → nach (ville/pays sans article).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Er arbeitet als Informatiker ___ der Universität.",
+          "acceptedAnswers": [["an"]],
+          "explanation": "Devant Universität (lieu fixe au datif féminin), on emploie toujours an : an der Universität."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Am Wochenende fährt er ___ München.",
+          "acceptedAnswers": [["nach"]],
+          "explanation": "Direction (Wohin?) vers une ville → nach."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Sarah kommt ___ Frankreich.",
+          "acceptedAnswers": [["aus"]],
+          "explanation": "Origine (Woher?) → aus."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Sie studiert ___ der Universität ___ Paris Medizin.",
+          "acceptedAnswers": [["an"], ["in"]],
+          "explanation": "an der Universität (datif féminin) + in Paris (ville, lieu fixe)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Hans Behrens arbeitet ___ BASF ___ Ludwigshafen.",
+          "acceptedAnswers": [["bei"], ["in"]],
+          "explanation": "Devant le nom d'une entreprise → bei ; devant la ville → in."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Susanne kommt auch ___ Ludwigshafen.",
+          "acceptedAnswers": [["aus"]],
+          "explanation": "Origine (Woher?) → aus."
+        },
+        {
+          "id": "7",
+          "prompt": "7. ___ Österreich wohnen 8,2 Millionen Menschen.",
+          "acceptedAnswers": [["In"]],
+          "explanation": "Lieu fixe (Wo?) dans un pays → In (majuscule en début de phrase)."
+        },
+        {
+          "id": "8",
+          "prompt": "8. Wir fahren am Montag ___ Österreich.",
+          "acceptedAnswers": [["nach"]],
+          "explanation": "Direction (Wohin?) vers un pays sans article → nach."
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "title": "Fragewörter (wie / was / wo / woher / welche)",
+      "instruction": "Complète chaque question avec le bon mot interrogatif.",
+      "type": "fill_blank",
+      "wordBank": ["wie", "was", "wo", "woher", "welche"],
+      "grammarTip": "wie = comment, was = quoi/quel métier, wo = où (sans mouvement), woher = d'où, welche = quel(le)s devant un nom.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. ___ Sprachen sprichst du?",
+          "acceptedAnswers": [["Welche"]],
+          "explanation": "Devant le nom pluriel Sprachen → Welche (majuscule en début de phrase)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. ___ kommt ihr?",
+          "acceptedAnswers": [["Woher"]],
+          "explanation": "Origine avec kommen → Woher."
+        },
+        {
+          "id": "3",
+          "prompt": "3. ___ sind Sie von Beruf?",
+          "acceptedAnswers": [["Was"]],
+          "explanation": "Expression figée pour demander la profession : Was sind Sie von Beruf?"
+        },
+        {
+          "id": "4",
+          "prompt": "4. ___ ist Ihre E-Mail-Adresse?",
+          "acceptedAnswers": [["Wie"]],
+          "explanation": "En allemand, on demande un numéro, un nom ou une adresse avec Wie."
+        },
+        {
+          "id": "5",
+          "prompt": "5. ___ wohnt er?",
+          "acceptedAnswers": [["Wo"]],
+          "explanation": "Lieu fixe avec wohnen → Wo."
+        },
+        {
+          "id": "6",
+          "prompt": "6. ___ kann ich hier Tennis spielen?",
+          "acceptedAnswers": [["Wo"]],
+          "explanation": "Lieu fixe → Wo."
+        }
+      ]
+    },
+    {
+      "id": "D1",
+      "title": "Teil D — Wichtige Redemittel (Rückblick FR → DE)",
+      "instruction": "Traduis ces phrases clés de la vie quotidienne et du bureau en allemand.",
+      "type": "transform",
+      "grammarTip": "Pense aux majuscules sur les noms allemands et à la 2e position du verbe conjugué.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Mon imprimante est cassée.",
+          "acceptedAnswers": ["Mein Drucker ist kaputt"],
+          "explanation": "der Drucker est masculin nominatif → Mein Drucker."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Je ne peux pas imprimer.",
+          "acceptedAnswers": ["Ich kann nicht drucken"],
+          "explanation": "Satzklammer avec können : kann en 2e position, infinitif drucken à la fin."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Combien coûte l'ordinateur ?",
+          "acceptedAnswers": ["Was kostet der Computer", "Wie viel kostet der Computer"],
+          "explanation": "der Computer est masculin nominatif (sujet de kosten)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Pouvez-vous répéter, s'il vous plaît ?",
+          "acceptedAnswers": ["Können Sie das bitte wiederholen"],
+          "explanation": "Forme polie avec Sie ; wiederholen (inséparable) reste à l'infinitif à la fin."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Pouvez-vous expliquer cela encore une fois, s'il vous plaît ?",
+          "acceptedAnswers": [
+            "Können Sie das bitte noch einmal erklären",
+            "Können Sie das noch einmal erklären"
+          ],
+          "explanation": "erklären (inséparable) reste à l'infinitif en fin de phrase."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Qu'est-ce que cela signifie ?",
+          "acceptedAnswers": ["Was bedeutet das"],
+          "explanation": "bedeuten → bedeutet (3e pers. sg. avec das)."
+        },
+        {
+          "id": "7",
+          "prompt": "7. Je joue volontiers au football.",
+          "acceptedAnswers": ["Ich spiele gern Fußball", "Ich spiele gerne Fußball"],
+          "explanation": "gern (ou gerne) exprime le plaisir et se place juste après le verbe."
+        },
+        {
+          "id": "8",
+          "prompt": "8. Je ne cuisine pas volontiers. / Je n'aime pas cuisiner.",
+          "acceptedAnswers": ["Ich koche nicht gern", "Ich koche nicht gerne"],
+          "explanation": "La négation de gern est toujours nicht gern."
+        },
+        {
+          "id": "9",
+          "prompt": "9. Je préfère lire des livres.",
+          "acceptedAnswers": ["Ich lese lieber Bücher"],
+          "explanation": "lieber est le comparatif de gern."
+        },
+        {
+          "id": "10",
+          "prompt": "10. C'est un bureau moderne.",
+          "acceptedAnswers": ["Das ist ein modernes Büro"],
+          "explanation": "das Büro est neutre nominatif : ein + adjectif en -es (modernes)."
+        },
+        {
+          "id": "11",
+          "prompt": "11. Mes lunettes sont cassées.",
+          "acceptedAnswers": ["Meine Brille ist kaputt"],
+          "explanation": "Attention : die Brille est féminin singulier en allemand (Meine Brille ist)."
+        },
+        {
+          "id": "12",
+          "prompt": "12. Où peut-on boire un café ici ?",
+          "acceptedAnswers": [
+            "Wo kann man hier Kaffee trinken",
+            "Wo kann man hier einen Kaffee trinken"
+          ],
+          "explanation": "man se conjugue comme er/sie/es (kann) ; trinken va à la fin."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "bookId": "klipp_und_klar",
+  "bookTitle": "Klipp und Klar — Übungsgrammatik",
+  "chapterId": "schritte_04_06",
+  "title": "Schritte 4–6 : Verben (Vokalwechsel, Präfix, haben & sein)",
+  "verifiedByHuman": false,
+  "exercises": [
+    {
+      "id": "S4-1",
+      "title": "Schritt 4 — Vokalwechsel im Präsens (du / er)",
+      "instruction": "Conjugue chaque verbe fort à la personne indiquée (attention aux changements de voyelle : e→i, e→ie, a→ä, au→äu).",
+      "type": "fill_blank",
+      "grammarTip": "Le changement de voyelle au présent n'arrive qu'à du et er/sie/es (jamais à ich, wir, ihr, sie/Sie).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. fahren : du ___ / er ___",
+          "acceptedAnswers": [["fährst"], ["fährt"]],
+          "explanation": "fahren : a → ä à du et er/sie/es (fährst, fährt)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. lesen : du ___ / er ___",
+          "acceptedAnswers": [["liest"], ["liest"]],
+          "explanation": "lesen : e → ie ; après -s, du liest et er liest sont identiques."
+        },
+        {
+          "id": "3",
+          "prompt": "3. sprechen : du ___ / er ___",
+          "acceptedAnswers": [["sprichst"], ["spricht"]],
+          "explanation": "sprechen : e → i (du sprichst, er spricht)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. essen : du ___ / er ___",
+          "acceptedAnswers": [["isst"], ["isst"]],
+          "explanation": "essen : e → i ; du isst et er isst sont identiques."
+        },
+        {
+          "id": "5",
+          "prompt": "5. nehmen : du ___ / er ___",
+          "acceptedAnswers": [["nimmst"], ["nimmt"]],
+          "explanation": "nehmen : e → i et double m (du nimmst, er nimmt)."
+        },
+        {
+          "id": "6",
+          "prompt": "6. sehen : du ___ / er ___",
+          "acceptedAnswers": [["siehst"], ["sieht"]],
+          "explanation": "sehen : e → ie (du siehst, er sieht)."
+        },
+        {
+          "id": "7",
+          "prompt": "7. schlafen : du ___ / er ___",
+          "acceptedAnswers": [["schläfst"], ["schläft"]],
+          "explanation": "schlafen : a → ä (du schläfst, er schläft)."
+        },
+        {
+          "id": "8",
+          "prompt": "8. laufen : du ___ / er ___",
+          "acceptedAnswers": [["läufst"], ["läuft"]],
+          "explanation": "laufen : au → äu (du läufst, er läuft)."
+        }
+      ]
+    },
+    {
+      "id": "S4-2",
+      "title": "Schritt 4 — Verben mit Vokalwechsel im Alltag",
+      "instruction": "Choisis et conjugue le verbe fort adapté dans chaque phrase.",
+      "type": "fill_blank",
+      "wordBank": ["geben", "helfen", "nehmen", "lesen", "fahren", "sprechen", "essen", "sehen"],
+      "grammarTip": "Pense aussi au cas qui suit le verbe : helfen + datif (dem Kind), nehmen/lesen/essen/sehen + accusatif (einen Kaffee).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Was ___ du zum Frühstück? – Ein Brötchen mit Käse.",
+          "acceptedAnswers": [["isst"]],
+          "explanation": "essen (e → i) avec du : isst."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Der Lehrer ___ dem Schüler. (helfen)",
+          "acceptedAnswers": [["hilft"]],
+          "explanation": "helfen (e → i) : er hilft (+ datif masculin dem Schüler)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Maria ___ sehr gut Spanisch.",
+          "acceptedAnswers": [["spricht"]],
+          "explanation": "sprechen (e → i) : sie spricht."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Ich ___ einen Kaffee. Und was ___ du? (nehmen)",
+          "acceptedAnswers": [["nehme"], ["nimmst"]],
+          "explanation": "ich nehme (pas de changement) / du nimmst (e → i + mm)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. ___ du mir bitte das Salz? (geben)",
+          "acceptedAnswers": [["Gibst"]],
+          "explanation": "geben (e → i) : Gibst du (majuscule en début de question)."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Paul ___ am Abend oft ein Buch.",
+          "acceptedAnswers": [["liest"]],
+          "explanation": "lesen (e → ie) : er liest."
+        },
+        {
+          "id": "7",
+          "prompt": "7. Der Zug ___ um 10.15 Uhr nach Hamburg.",
+          "acceptedAnswers": [["fährt"]],
+          "explanation": "fahren (a → ä) : der Zug (= er) fährt."
+        },
+        {
+          "id": "8",
+          "prompt": "8. ___ du den Mann dort? (sehen)",
+          "acceptedAnswers": [["Siehst"]],
+          "explanation": "sehen (e → ie) : Siehst du (+ accusatif masculin den Mann)."
+        }
+      ]
+    },
+    {
+      "id": "S5-1",
+      "title": "Schritt 5 — Trennbar oder nicht trennbar?",
+      "instruction": "Indique si chaque verbe est séparable (trennbar) ou inséparable (nicht trennbar).",
+      "type": "choice",
+      "grammarTip": "Séparables (accentués sur le préfixe) : ab-, an-, auf-, aus-, ein-, fern-, mit-. Inséparables (jamais coupés) : be-, emp-, ent-, er-, ge-, ver-, zer-.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "anrufen (téléphoner)",
+          "choices": ["trennbar (séparable)", "nicht trennbar (inséparable)"],
+          "acceptedAnswers": ["trennbar (séparable)"],
+          "explanation": "an- est séparable : Ich rufe dich an."
+        },
+        {
+          "id": "2",
+          "prompt": "verstehen (comprendre)",
+          "choices": ["trennbar (séparable)", "nicht trennbar (inséparable)"],
+          "acceptedAnswers": ["nicht trennbar (inséparable)"],
+          "explanation": "ver- est toujours inséparable : Ich verstehe das."
+        },
+        {
+          "id": "3",
+          "prompt": "aufstehen (se lever)",
+          "choices": ["trennbar (séparable)", "nicht trennbar (inséparable)"],
+          "acceptedAnswers": ["trennbar (séparable)"],
+          "explanation": "auf- est séparable : Ich stehe um 7 Uhr auf."
+        },
+        {
+          "id": "4",
+          "prompt": "besuchen (visiter / rendre visite)",
+          "choices": ["trennbar (séparable)", "nicht trennbar (inséparable)"],
+          "acceptedAnswers": ["nicht trennbar (inséparable)"],
+          "explanation": "be- est toujours inséparable : Wir besuchen Berlin."
+        },
+        {
+          "id": "5",
+          "prompt": "einkaufen (faire les courses)",
+          "choices": ["trennbar (séparable)", "nicht trennbar (inséparable)"],
+          "acceptedAnswers": ["trennbar (séparable)"],
+          "explanation": "ein- est séparable : Er kauft im Supermarkt ein."
+        },
+        {
+          "id": "6",
+          "prompt": "bezahlen (payer)",
+          "choices": ["trennbar (séparable)", "nicht trennbar (inséparable)"],
+          "acceptedAnswers": ["nicht trennbar (inséparable)"],
+          "explanation": "be- est toujours inséparable : Sie bezahlt die Rechnung."
+        },
+        {
+          "id": "7",
+          "prompt": "fernsehen (regarder la télé)",
+          "choices": ["trennbar (séparable)", "nicht trennbar (inséparable)"],
+          "acceptedAnswers": ["trennbar (séparable)"],
+          "explanation": "fern- est séparable : Abends sehe ich fern."
+        },
+        {
+          "id": "8",
+          "prompt": "erzählen (raconter)",
+          "choices": ["trennbar (séparable)", "nicht trennbar (inséparable)"],
+          "acceptedAnswers": ["nicht trennbar (inséparable)"],
+          "explanation": "er- est toujours inséparable : Sie erzählt eine Geschichte."
+        }
+      ]
+    },
+    {
+      "id": "S5-2",
+      "title": "Schritt 5 — Trennbare Verben im Satz",
+      "instruction": "Complète la base conjuguée en 2e position et le préfixe séparable tout à la fin de la phrase.",
+      "type": "fill_blank",
+      "grammarTip": "La base se conjugue normalement (règles du présent) et le préfixe se place en tout dernier mot.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Ich ___ dich heute Abend ___. (anrufen)",
+          "acceptedAnswers": [["rufe"], ["an"]],
+          "explanation": "anrufen → rufe ... an (dich = accusatif de du)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Wann ___ du normalerweise ___? (aufstehen)",
+          "acceptedAnswers": [["stehst"], ["auf"]],
+          "explanation": "aufstehen → stehst ... auf."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Wir ___ am Samstag im Supermarkt ___. (einkaufen)",
+          "acceptedAnswers": [["kaufen"], ["ein"]],
+          "explanation": "einkaufen → kaufen ... ein (im Supermarkt = datif, lieu fixe)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. ___ ihr heute Abend ins Kino ___? (mitkommen)",
+          "acceptedAnswers": [["Kommt"], ["mit"]],
+          "explanation": "mitkommen → Kommt ... mit (majuscule en début de question)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Der Bus ___ um 14.30 Uhr ___. (abfahren)",
+          "acceptedAnswers": [["fährt"], ["ab"]],
+          "explanation": "abfahren (a → ä) → fährt ... ab."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Mein Vater ___ jeden Abend ___. (fernsehen)",
+          "acceptedAnswers": [["sieht"], ["fern"]],
+          "explanation": "fernsehen (e → ie) → sieht ... fern."
+        }
+      ]
+    },
+    {
+      "id": "S5-3",
+      "title": "Schritt 5 — Sätze mit trennbaren und nicht trennbaren Verben",
+      "instruction": "Construis une phrase correcte au présent à partir des éléments donnés.",
+      "type": "transform",
+      "grammarTip": "Vérifie d'abord si le préfixe est séparable (rejeté à la fin) ou inséparable (reste collé au verbe).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "ich – das Fenster – aufmachen",
+          "acceptedAnswers": ["Ich mache das Fenster auf"],
+          "explanation": "auf- est séparable ; das Fenster est neutre à l'accusatif."
+        },
+        {
+          "id": "2",
+          "prompt": "wir – den Film – nicht verstehen",
+          "acceptedAnswers": ["Wir verstehen den Film nicht"],
+          "explanation": "ver- est inséparable ; den Film est masculin à l'accusatif."
+        },
+        {
+          "id": "3",
+          "prompt": "Peter – seine Freundin – anrufen",
+          "acceptedAnswers": ["Peter ruft seine Freundin an"],
+          "explanation": "an- est séparable ; seine Freundin est féminin à l'accusatif."
+        },
+        {
+          "id": "4",
+          "prompt": "du – die Rechnung – bezahlen",
+          "acceptedAnswers": ["Du bezahlst die Rechnung"],
+          "explanation": "be- est inséparable ; die Rechnung est féminin à l'accusatif."
+        },
+        {
+          "id": "5",
+          "prompt": "der Kurs – um 9.00 Uhr – anfangen",
+          "acceptedAnswers": ["Der Kurs fängt um 9.00 Uhr an"],
+          "explanation": "anfangen est séparable et fort (a → ä) : fängt ... an."
+        }
+      ]
+    },
+    {
+      "id": "S6-1",
+      "title": "Schritt 6 — haben oder sein im Präsens?",
+      "instruction": "Complète avec la bonne forme conjuguée de haben ou sein au présent.",
+      "type": "fill_blank",
+      "grammarTip": "sein : ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben : ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Ich ___ müde und ___ keine Lust.",
+          "acceptedAnswers": [["bin"], ["habe"]],
+          "explanation": "müde sein (être fatigué) → bin ; keine Lust haben (ne pas avoir envie) → habe."
+        },
+        {
+          "id": "2",
+          "prompt": "2. ___ du heute Zeit? – Nein, ich ___ im Büro.",
+          "acceptedAnswers": [["Hast"], ["bin"]],
+          "explanation": "Zeit haben → Hast du ; im Büro sein → bin."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Wir ___ eine neue Wohnung. Sie ___ sehr hell.",
+          "acceptedAnswers": [["haben"], ["ist"]],
+          "explanation": "eine neue Wohnung (féminin accusatif) + haben ; Sie (= die Wohnung) ist."
+        },
+        {
+          "id": "4",
+          "prompt": "4. ___ ihr schon zu Hause? – Ja, aber wir ___ Hunger.",
+          "acceptedAnswers": [["Seid"], ["haben"]],
+          "explanation": "ihr + sein → Seid (majuscule) ; Hunger haben → haben."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Mein Bruder ___ Arzt und ___ zwei Kinder.",
+          "acceptedAnswers": [["ist"], ["hat"]],
+          "explanation": "Profession (sans article) → ist ; Kinder haben → hat."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Wo ___ du? – Ich ___ ein Problem mit meinem Auto.",
+          "acceptedAnswers": [["bist"], ["habe"]],
+          "explanation": "Wo bist du? (être) / ein Problem haben (avoir)."
+        }
+      ]
+    },
+    {
+      "id": "S6-2",
+      "title": "Schritt 6 — war / waren oder hatte / hatten? (Präteritum)",
+      "instruction": "Complète les phrases au passé (Präteritum) avec la bonne forme de sein (war...) ou haben (hatte...).",
+      "type": "fill_blank",
+      "grammarTip": "Au passé, l'allemand préfère presque toujours le Präteritum pour sein (war, warst, war, waren, wart, waren) et haben (hatte, hattest, hatte, hatten, hattet, hatten).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Gestern ___ ich in Berlin. (sein)",
+          "acceptedAnswers": [["war"]],
+          "explanation": "ich + sein au Präteritum → war."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Wir ___ gestern keine Zeit. (haben)",
+          "acceptedAnswers": [["hatten"]],
+          "explanation": "wir + haben au Präteritum → hatten."
+        },
+        {
+          "id": "3",
+          "prompt": "3. ___ du schon einmal in Wien? (sein)",
+          "acceptedAnswers": [["Warst"]],
+          "explanation": "du + sein au Präteritum → Warst (majuscule en début de question)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Er ___ früher einen Hund. (haben)",
+          "acceptedAnswers": [["hatte"]],
+          "explanation": "er + haben au Präteritum → hatte (einen Hund = masculin accusatif)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Am Wochenende ___ wir zu Hause. (sein)",
+          "acceptedAnswers": [["waren"]],
+          "explanation": "wir + sein au Präteritum → waren."
+        },
+        {
+          "id": "6",
+          "prompt": "6. ___ ihr gestern viel Arbeit? (haben)",
+          "acceptedAnswers": [["Hattet"]],
+          "explanation": "ihr + haben au Präteritum → Hattet."
+        }
+      ]
+    }
+  ]
+}

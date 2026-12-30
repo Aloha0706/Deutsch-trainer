@@ -1,0 +1,382 @@
+{
+  "bookId": "klipp_und_klar",
+  "bookTitle": "Klipp und Klar — Übungsgrammatik",
+  "chapterId": "schritte_07_11",
+  "title": "Schritte 7–11 : Genus, Plural, Imperativ & Satzbau",
+  "verifiedByHuman": false,
+  "exercises": [
+    {
+      "id": "S7-1",
+      "title": "Schritt 7 — Endungen und Genus (der / die / das)",
+      "instruction": "Trouve le genre (der, die ou das) grâce à la terminaison du nom.",
+      "type": "choice",
+      "grammarTip": "Toujours féminin (die) : -ung, -heit, -keit, -schaft, -ion, -tät. Toujours neutre (das) : -chen, -lein, -um. Souvent masculin (der) : personnes/appareils en -er.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "___ Zeitung",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "Tous les noms en -ung sont féminins (die)."
+        },
+        {
+          "id": "2",
+          "prompt": "___ Freiheit",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "Tous les noms en -heit sont féminins (die)."
+        },
+        {
+          "id": "3",
+          "prompt": "___ Möglichkeit",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "Tous les noms en -keit sont féminins (die)."
+        },
+        {
+          "id": "4",
+          "prompt": "___ Freundschaft",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "Tous les noms en -schaft sont féminins (die)."
+        },
+        {
+          "id": "5",
+          "prompt": "___ Information",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "Tous les noms en -ion sont féminins (die)."
+        },
+        {
+          "id": "6",
+          "prompt": "___ Universität",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "Tous les noms en -tät sont féminins (die)."
+        },
+        {
+          "id": "7",
+          "prompt": "___ Mädchen",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["das"],
+          "explanation": "Tous les diminutifs en -chen sont TOUJOURS neutres (das), même pour une fille."
+        },
+        {
+          "id": "8",
+          "prompt": "___ Büchlein",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["das"],
+          "explanation": "Tous les diminutifs en -lein sont TOUJOURS neutres (das)."
+        },
+        {
+          "id": "9",
+          "prompt": "___ Zentrum",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["das"],
+          "explanation": "Tous les noms en -um sont neutres (das)."
+        },
+        {
+          "id": "10",
+          "prompt": "___ Lehrer",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["der"],
+          "explanation": "Métiers masculins et noms d'agent en -er → masculin (der)."
+        }
+      ]
+    },
+    {
+      "id": "S7-2",
+      "title": "Schritt 7 — Zusammengesetzte Nomen (mots composés)",
+      "instruction": "Trouve l'article du mot composé : c'est TOUJOURS le dernier nom qui donne le genre !",
+      "type": "choice",
+      "grammarTip": "Règle magique : dans un mot composé allemand A + B, le genre est toujours celui de B (le mot tout à droite).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "das Haus + die Tür → ___ Haustür",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "Le dernier mot est die Tür (féminin) → die Haustür."
+        },
+        {
+          "id": "2",
+          "prompt": "der Kaffee + die Maschine → ___ Kaffeemaschine",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "Le dernier mot est die Maschine (féminin) → die Kaffeemaschine."
+        },
+        {
+          "id": "3",
+          "prompt": "die Stadt + das Zentrum → ___ Stadtzentrum",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["das"],
+          "explanation": "Le dernier mot est das Zentrum (neutre) → das Stadtzentrum."
+        },
+        {
+          "id": "4",
+          "prompt": "das Hotel + das Zimmer → ___ Hotelzimmer",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["das"],
+          "explanation": "Le dernier mot est das Zimmer (neutre) → das Hotelzimmer."
+        },
+        {
+          "id": "5",
+          "prompt": "Deutsch + der Kurs → ___ Deutschkurs",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["der"],
+          "explanation": "Le dernier mot est der Kurs (masculin) → der Deutschkurs."
+        },
+        {
+          "id": "6",
+          "prompt": "die Sonne + die Brille → ___ Sonnenbrille",
+          "choices": ["der", "die", "das"],
+          "acceptedAnswers": ["die"],
+          "explanation": "Le dernier mot est die Brille (féminin) → die Sonnenbrille."
+        }
+      ]
+    },
+    {
+      "id": "S8-1",
+      "title": "Schritt 8 — Wie heißt der Plural?",
+      "instruction": "Écris la forme plurielle de chaque nom (avec l'article « die »).",
+      "type": "fill_blank",
+      "grammarTip": "Au pluriel au nominatif, l'article est TOUJOURS die. Les 5 terminaisons possibles : -e, -er (souvent avec Umlaut), -(e)n, -s, ou aucun ajout (Ø / Umlaut).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. der Tisch → ___",
+          "acceptedAnswers": [["die Tische", "Tische"]],
+          "explanation": "Pluriel en -e : der Tisch → die Tische."
+        },
+        {
+          "id": "2",
+          "prompt": "2. das Buch → ___",
+          "acceptedAnswers": [["die Bücher", "Bücher"]],
+          "explanation": "Pluriel en -er + Umlaut (u → ü) : die Bücher."
+        },
+        {
+          "id": "3",
+          "prompt": "3. die Frau → ___",
+          "acceptedAnswers": [["die Frauen", "Frauen"]],
+          "explanation": "Pluriel en -en : die Frauen."
+        },
+        {
+          "id": "4",
+          "prompt": "4. die Lampe → ___",
+          "acceptedAnswers": [["die Lampen", "Lampen"]],
+          "explanation": "La plupart des noms féminins en -e font leur pluriel en -n : die Lampen."
+        },
+        {
+          "id": "5",
+          "prompt": "5. das Auto → ___",
+          "acceptedAnswers": [["die Autos", "Autos"]],
+          "explanation": "Les mots terminés en voyelle (a, o, i, u) prennent souvent -s : die Autos."
+        },
+        {
+          "id": "6",
+          "prompt": "6. der Lehrer → ___",
+          "acceptedAnswers": [["die Lehrer", "Lehrer"]],
+          "explanation": "Les noms masculins en -er ne changent pas au pluriel : die Lehrer."
+        },
+        {
+          "id": "7",
+          "prompt": "7. die Stadt → ___",
+          "acceptedAnswers": [["die Städte", "Städte"]],
+          "explanation": "Pluriel en -e + Umlaut (a → ä) : die Städte."
+        },
+        {
+          "id": "8",
+          "prompt": "8. das Kind → ___",
+          "acceptedAnswers": [["die Kinder", "Kinder"]],
+          "explanation": "Pluriel en -er : das Kind → die Kinder."
+        },
+        {
+          "id": "9",
+          "prompt": "9. der Apfel → ___",
+          "acceptedAnswers": [["die Äpfel", "Äpfel"]],
+          "explanation": "Pluriel avec Umlaut seul (a → ä) : die Äpfel."
+        },
+        {
+          "id": "10",
+          "prompt": "10. die Zeitung → ___",
+          "acceptedAnswers": [["die Zeitungen", "Zeitungen"]],
+          "explanation": "Tous les noms en -ung font leur pluriel en -en : die Zeitungen."
+        }
+      ]
+    },
+    {
+      "id": "S9-1",
+      "title": "Schritt 9 — Imperativ bilden (du / ihr / Sie)",
+      "instruction": "Écris l'ordre/la demande à l'impératif à la personne indiquée entre parenthèses.",
+      "type": "transform",
+      "grammarTip": "du : on enlève -st et le pronom (Komm!). ihr : on enlève juste le pronom (Sprecht!). Sie : verbe + Sie (Lesen Sie!).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. mitkommen (du) — « Viens avec moi, s'il te plaît ! »",
+          "acceptedAnswers": ["Komm bitte mit", "Komme bitte mit"],
+          "explanation": "mitkommen est séparable : Komm (sans -st) ... mit à la fin."
+        },
+        {
+          "id": "2",
+          "prompt": "2. langsam sprechen (ihr) — « Parlez lentement, s'il vous plaît ! »",
+          "acceptedAnswers": ["Sprecht bitte langsam"],
+          "explanation": "À ihr, on garde le radical sans Umlaut : Sprecht bitte langsam."
+        },
+        {
+          "id": "3",
+          "prompt": "3. den Text lesen (Sie) — « Lisez le texte, s'il vous plaît ! »",
+          "acceptedAnswers": ["Lesen Sie bitte den Text", "Bitte lesen Sie den Text"],
+          "explanation": "Impératif poli avec Sie ; den Text est masculin à l'accusatif."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Platz nehmen (du) — « Assieds-toi, s'il te plaît ! »",
+          "acceptedAnswers": ["Nimm bitte Platz"],
+          "explanation": "À du, les verbes avec e → i gardent le i à l'impératif : Nimm!"
+        },
+        {
+          "id": "5",
+          "prompt": "5. vorsichtig fahren (du) — « Conduis prudemment, s'il te plaît ! »",
+          "acceptedAnswers": ["Fahr bitte vorsichtig", "Fahre bitte vorsichtig"],
+          "explanation": "À du, les verbes avec a → ä perdent l'Umlaut à l'impératif : Fahr! (pas Fähr!)."
+        },
+        {
+          "id": "6",
+          "prompt": "6. ruhig sein (ihr) — « Soyez calmes, s'il vous plaît ! »",
+          "acceptedAnswers": ["Seid bitte ruhig"],
+          "explanation": "Impératif irrégulier de sein : sei (du), seid (ihr), seien Sie (Sie)."
+        }
+      ]
+    },
+    {
+      "id": "S10-1",
+      "title": "Schritt 10 — Verben im Satz (Satzklammer)",
+      "instruction": "Remets les blocs dans le bon ordre pour former la Satzklammer (verbe conjugué en 2e position, préfixe/infinitif à la fin).",
+      "type": "reorder",
+      "grammarTip": "La phrase allemande est comme une pince : le verbe conjugué ouvre la pince en 2e position, et le préfixe ou l'infinitif la ferme tout à la fin.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Construis la phrase :",
+          "tokens": ["auf", "morgens", "stehe", "um 7 Uhr", "Ich"],
+          "acceptedAnswers": ["Ich stehe morgens um 7 Uhr auf"],
+          "explanation": "stehe en 2e position, préfixe séparable auf tout à la fin."
+        },
+        {
+          "id": "2",
+          "prompt": "Construis la phrase :",
+          "tokens": ["ein", "im Supermarkt", "kaufen", "heute", "Wir"],
+          "acceptedAnswers": [
+            "Wir kaufen heute im Supermarkt ein",
+            "Heute kaufen wir im Supermarkt ein"
+          ],
+          "explanation": "kaufen en 2e position, ein tout à la fin ; im Supermarkt = datif."
+        },
+        {
+          "id": "3",
+          "prompt": "Construis la question :",
+          "tokens": ["helfen", "du", "Kannst", "bitte", "mir"],
+          "acceptedAnswers": [
+            "Kannst du mir bitte helfen",
+            "Kannst du bitte mir helfen"
+          ],
+          "explanation": "Question oui/non : Kannst en 1re position, infinitif helfen à la fin (mir = datif)."
+        },
+        {
+          "id": "4",
+          "prompt": "Construis la phrase :",
+          "tokens": ["seine Mutter", "an", "heute Abend", "ruft", "Er"],
+          "acceptedAnswers": [
+            "Er ruft heute Abend seine Mutter an",
+            "Heute Abend ruft er seine Mutter an"
+          ],
+          "explanation": "ruft en 2e position, seine Mutter (féminin accusatif) au milieu, an à la fin."
+        },
+        {
+          "id": "5",
+          "prompt": "Construis la phrase :",
+          "tokens": ["aufstehen", "morgen", "muss", "früh", "Ich"],
+          "acceptedAnswers": [
+            "Ich muss morgen früh aufstehen",
+            "Morgen früh muss ich aufstehen"
+          ],
+          "explanation": "Avec un modal (muss), aufstehen reste soudé à l'infinitif tout à la fin."
+        }
+      ]
+    },
+    {
+      "id": "S11-1",
+      "title": "Schritt 11 — Bitten als Fragen formulieren",
+      "instruction": "Transforme chaque ordre à l'impératif en question polie avec du (ex. « Packt bitte alles ein! → Packt ihr bitte alles ein? »).",
+      "type": "transform",
+      "grammarTip": "En passant de l'impératif à la question oui/non, le verbe reste en 1re position et on ajoute simplement le pronom du (verbe en -st).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Hör jetzt bitte auf!",
+          "acceptedAnswers": ["Hörst du jetzt bitte auf", "Hörst du bitte jetzt auf"],
+          "explanation": "aufhören est séparable : Hörst du ... auf?"
+        },
+        {
+          "id": "2",
+          "prompt": "2. Ruf mich nachher an!",
+          "acceptedAnswers": ["Rufst du mich nachher an"],
+          "explanation": "anrufen est séparable : Rufst du mich nachher an? (mich = accusatif de ich)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Koch bitte heute Abend!",
+          "acceptedAnswers": ["Kochst du bitte heute Abend", "Kochst du heute Abend bitte"],
+          "explanation": "kochen → Kochst du bitte heute Abend?"
+        }
+      ]
+    },
+    {
+      "id": "S11-2",
+      "title": "Schritt 11 — Sätze kombinieren (Position 0 : und / aber / oder / denn)",
+      "instruction": "Relie les phrases avec und, aber, oder ou denn (ces 4 mots occupent la position 0 : l'ordre des mots après eux ne change pas !).",
+      "type": "transform",
+      "wordBank": ["und", "aber", "oder", "denn"],
+      "grammarTip": "und (et), aber (mais), oder (ou), denn (car) sont en position 0 : la phrase suivante garde l'ordre normal Sujet + Verbe.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Ich gehe gerne spazieren. Ich schwimme nicht gerne.",
+          "acceptedAnswers": [
+            "Ich gehe gerne spazieren, aber ich schwimme nicht gerne",
+            "Ich gehe gern spazieren, aber ich schwimme nicht gern",
+            "Ich gehe gerne spazieren, aber schwimme nicht gerne"
+          ],
+          "explanation": "Opposition entre deux activités → aber (position 0, pas d'inversion après aber)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Fahren wir nach Italien? Fahren wir nach Frankreich?",
+          "acceptedAnswers": [
+            "Fahren wir nach Italien oder fahren wir nach Frankreich",
+            "Fahren wir nach Italien oder nach Frankreich"
+          ],
+          "explanation": "Choix entre deux destinations → oder."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Nein, ich komme heute nicht. Ich habe viel Arbeit und schlechte Laune.",
+          "acceptedAnswers": [
+            "Nein, ich komme heute nicht, denn ich habe viel Arbeit und schlechte Laune"
+          ],
+          "explanation": "Explication/cause → denn (position 0, ordre normal : denn ich habe...)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Es regnet. Herr Maier ist immer noch glücklich. Anna kommt heute Abend.",
+          "acceptedAnswers": [
+            "Es regnet, aber Herr Maier ist immer noch glücklich, denn Anna kommt heute Abend",
+            "Es regnet, aber Herr Maier ist immer noch glücklich und Anna kommt heute Abend"
+          ],
+          "explanation": "Opposition (aber) puis cause (denn) : les deux gardent l'ordre normal Sujet + Verbe."
+        }
+      ]
+    }
+  ]
+}

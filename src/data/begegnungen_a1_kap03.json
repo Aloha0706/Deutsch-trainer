@@ -1,0 +1,711 @@
+{
+  "bookId": "begegnungen_a1",
+  "bookTitle": "Begegnungen A1+",
+  "chapterId": "kap03",
+  "title": "Kapitel 3 — Unterwegs in München (Teil A, B, C, D)",
+  "verifiedByHuman": false,
+  "exercises": [
+    {
+      "id": "A3",
+      "title": "Teil A — Fragen formulieren (Akkusativ)",
+      "instruction": "Forme une question polie ou familière selon le modèle : « haben – du – Fernseher → Hast du einen Fernseher? ».",
+      "type": "transform",
+      "grammarTip": "haben, brauchen et möchten demandent toujours l'ACCUSATIF : masculin → einen, féminin → eine, neutre → ein.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. haben – Sie – Computer",
+          "acceptedAnswers": ["Haben Sie einen Computer"],
+          "explanation": "der Computer est masculin et COD de haben → accusatif : einen Computer."
+        },
+        {
+          "id": "2",
+          "prompt": "2. brauchen – ihr – Radio",
+          "acceptedAnswers": ["Braucht ihr ein Radio"],
+          "explanation": "das Radio est neutre → accusatif : ein Radio."
+        },
+        {
+          "id": "3",
+          "prompt": "3. möchten – du – Fahrrad",
+          "acceptedAnswers": ["Möchtest du ein Fahrrad"],
+          "explanation": "das Fahrrad est neutre → accusatif : ein Fahrrad."
+        },
+        {
+          "id": "4",
+          "prompt": "4. haben – ihr – Auto",
+          "acceptedAnswers": ["Habt ihr ein Auto"],
+          "explanation": "das Auto est neutre → accusatif : ein Auto."
+        },
+        {
+          "id": "5",
+          "prompt": "5. möchten – Sie – Tasse Kaffee",
+          "acceptedAnswers": ["Möchten Sie eine Tasse Kaffee"],
+          "explanation": "die Tasse est féminin → accusatif : eine Tasse Kaffee."
+        },
+        {
+          "id": "6",
+          "prompt": "6. brauchen – du – Stuhl",
+          "acceptedAnswers": ["Brauchst du einen Stuhl"],
+          "explanation": "der Stuhl est masculin et COD → accusatif : einen Stuhl."
+        },
+        {
+          "id": "7",
+          "prompt": "7. haben – Sie – Saxofon",
+          "acceptedAnswers": ["Haben Sie ein Saxofon"],
+          "explanation": "das Saxofon est neutre → accusatif : ein Saxofon."
+        },
+        {
+          "id": "8",
+          "prompt": "8. möchten – Sie – Zeitung",
+          "acceptedAnswers": ["Möchten Sie eine Zeitung"],
+          "explanation": "die Zeitung est féminin → accusatif : eine Zeitung."
+        },
+        {
+          "id": "9",
+          "prompt": "9. brauchen – Sie – Schreibtisch",
+          "acceptedAnswers": ["Brauchen Sie einen Schreibtisch"],
+          "explanation": "der Schreibtisch est masculin et COD → accusatif : einen Schreibtisch."
+        },
+        {
+          "id": "10",
+          "prompt": "10. haben – du – Kreditkarte",
+          "acceptedAnswers": ["Hast du eine Kreditkarte"],
+          "explanation": "die Kreditkarte est féminin → accusatif : eine Kreditkarte."
+        },
+        {
+          "id": "11",
+          "prompt": "11. möchten – Sie – Doppelzimmer",
+          "acceptedAnswers": ["Möchten Sie ein Doppelzimmer"],
+          "explanation": "das Doppelzimmer est neutre → accusatif : ein Doppelzimmer."
+        }
+      ]
+    },
+    {
+      "id": "A8",
+      "title": "Teil A — An der Rezeption (Dialog ergänzen)",
+      "instruction": "Complète le dialogue d'hôtel avec les verbes conjugués de la banque de mots.",
+      "type": "fill_blank",
+      "wordBank": ["bleiben", "kosten", "möchten", "zahlen", "haben (4×)", "sein (2×)", "nehmen"],
+      "grammarTip": "Pense à la majuscule en début de question et aux formes irrégulières de haben (hat / haben) et sein (ist).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Gast: Guten Tag. Ich möchte gern ein Zimmer. ___ Sie noch Einzelzimmer?",
+          "acceptedAnswers": [["Haben"]],
+          "explanation": "Question polie avec Sie : Haben Sie noch Einzelzimmer?"
+        },
+        {
+          "id": "2",
+          "prompt": "Rezeptionist: Ja, wir ___ noch Einzelzimmer. Wie lange möchten Sie ___?",
+          "acceptedAnswers": [["haben"], ["bleiben"]],
+          "explanation": "wir haben ; avec möchten, l'infinitif bleiben va à la fin."
+        },
+        {
+          "id": "3",
+          "prompt": "Gast: Eine Nacht. Was ___ das Zimmer?",
+          "acceptedAnswers": [["kostet"]],
+          "explanation": "das Zimmer (= es) → kostet."
+        },
+        {
+          "id": "4",
+          "prompt": "Rezeptionist: 120 Euro.\nGast: 120 Euro. Das ___ teuer!\nRezeptionist: Der Preis ___ inklusive Frühstück.",
+          "acceptedAnswers": [["ist"], ["ist"]],
+          "explanation": "Das ist teuer / Der Preis ist inklusive Frühstück."
+        },
+        {
+          "id": "5",
+          "prompt": "Gast: ___ das Zimmer einen Internetanschluss?\nRezeptionist: Nein, aber alle Zimmer ___ einen Satelliten-Fernseher.",
+          "acceptedAnswers": [["Hat"], ["haben"]],
+          "explanation": "das Zimmer (sg.) → Hat ; alle Zimmer (pl.) → haben."
+        },
+        {
+          "id": "6",
+          "prompt": "Gast: Gut. Ich ___ das Zimmer. Kann ich mit Kreditkarte ___?",
+          "acceptedAnswers": [["nehme"], ["zahlen", "bezahlen"]],
+          "explanation": "ich nehme (prendre) ; après Kann ich, l'infinitif zahlen (ou bezahlen) va à la fin."
+        }
+      ]
+    },
+    {
+      "id": "A9",
+      "title": "Teil A — Hotelwortschatz : der / die / das",
+      "instruction": "Classe chaque nom du lexique hôtelier avec son article.",
+      "type": "choice",
+      "grammarTip": "Dans un mot composé, le dernier mot donne le genre (das Stadtzentrum, die Kreditkarte, der Zimmerschlüssel).",
+      "items": [
+        { "id": "1", "prompt": "Zimmer", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["das/ein"], "explanation": "das Zimmer (la chambre) est neutre." },
+        { "id": "2", "prompt": "Preis", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["der/ein"], "explanation": "der Preis (le prix) est masculin." },
+        { "id": "3", "prompt": "Hotel", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["das/ein"], "explanation": "das Hotel est neutre." },
+        { "id": "4", "prompt": "Fernseher", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["der/ein"], "explanation": "der Fernseher (appareil en -er) est masculin." },
+        { "id": "5", "prompt": "Restaurant", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["das/ein"], "explanation": "das Restaurant est neutre." },
+        { "id": "6", "prompt": "Tiefgarage", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["die/eine"], "explanation": "die Tiefgarage (terminaison -e, die Garage) est féminin." },
+        { "id": "7", "prompt": "Parkplatz", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["der/ein"], "explanation": "der Parkplatz (der Platz) est masculin." },
+        { "id": "8", "prompt": "Fitnesscenter", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["das/ein"], "explanation": "das Fitnesscenter (anglicisme -center) est neutre." },
+        { "id": "9", "prompt": "Minibar", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["die/eine"], "explanation": "die Minibar (die Bar) est féminin." },
+        { "id": "10", "prompt": "Hauptbahnhof", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["der/ein"], "explanation": "der Hauptbahnhof (der Bahnhof) est masculin." },
+        { "id": "11", "prompt": "Adresse", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["die/eine"], "explanation": "die Adresse (-e) est féminin." },
+        { "id": "12", "prompt": "Radio", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["das/ein"], "explanation": "das Radio est neutre." },
+        { "id": "13", "prompt": "Wecker", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["der/ein"], "explanation": "der Wecker (le réveil, appareil en -er) est masculin." },
+        { "id": "14", "prompt": "Bad", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["das/ein"], "explanation": "das Bad (la salle de bain) est neutre." },
+        { "id": "15", "prompt": "Haartrockner", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["der/ein"], "explanation": "der Haartrockner (le sèche-cheveux, -er) est masculin." },
+        { "id": "16", "prompt": "Frühstück", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["das/ein"], "explanation": "das Frühstück (le petit-déjeuner) est neutre." },
+        { "id": "17", "prompt": "Stadtzentrum", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["das/ein"], "explanation": "das Stadtzentrum (-um) est neutre." },
+        { "id": "18", "prompt": "Dusche", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["die/eine"], "explanation": "die Dusche (-e) est féminin." },
+        { "id": "19", "prompt": "Kreditkarte", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["die/eine"], "explanation": "die Kreditkarte (die Karte) est féminin." },
+        { "id": "20", "prompt": "Zimmersafe", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["der/ein"], "explanation": "der Zimmersafe (der Safe) est masculin." },
+        { "id": "21", "prompt": "Hosenbügel", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["der/ein"], "explanation": "der Hosenbügel (der Bügel, le cintre) est masculin." },
+        { "id": "22", "prompt": "Balkon", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["der/ein"], "explanation": "der Balkon est masculin." },
+        { "id": "23", "prompt": "Internetanschluss", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["der/ein"], "explanation": "der Internetanschluss (der Anschluss) est masculin." },
+        { "id": "24", "prompt": "Zimmerschlüssel", "choices": ["der/ein", "die/eine", "das/ein"], "acceptedAnswers": ["der/ein"], "explanation": "der Zimmerschlüssel (der Schlüssel) est masculin." }
+      ]
+    },
+    {
+      "id": "A15",
+      "title": "Teil A — Probleme im Hotelzimmer",
+      "instruction": "Associe le bon infinitif à chaque problème dans la chambre.",
+      "type": "fill_blank",
+      "wordBank": ["duschen", "fernsehen", "sitzen", "schlafen", "lesen", "telefonieren", "arbeiten", "senden", "öffnen", "parken"],
+      "grammarTip": "Après kann nicht, le verbe reste toujours à l'infinitif tout à la fin de la phrase.",
+      "items": [
+        { "id": "1", "prompt": "1. Die Dusche ist kaputt. Ich kann nicht ___.", "acceptedAnswers": [["duschen"]], "explanation": "duschen = prendre une douche." },
+        { "id": "2", "prompt": "2. Der Fernseher geht nicht. Ich kann nicht ___.", "acceptedAnswers": [["fernsehen"]], "explanation": "fernsehen = regarder la télévision." },
+        { "id": "3", "prompt": "3. Mein Zimmerschlüssel ist weg. Ich kann die Tür nicht ___.", "acceptedAnswers": [["öffnen"]], "explanation": "öffnen = ouvrir (die Tür = féminin accusatif)." },
+        { "id": "4", "prompt": "4. Das Bett ist zu hart. Ich kann nicht ___.", "acceptedAnswers": [["schlafen"]], "explanation": "schlafen = dormir." },
+        { "id": "5", "prompt": "5. Der Sessel ist nicht stabil. Man kann nicht ___.", "acceptedAnswers": [["sitzen"]], "explanation": "sitzen = s'asseoir / être assis." },
+        { "id": "6", "prompt": "6. Im Zimmer gibt es keinen Schreibtisch. Ich kann nicht ___.", "acceptedAnswers": [["arbeiten"]], "explanation": "arbeiten = travailler (keinen Schreibtisch = masculin accusatif)." },
+        { "id": "7", "prompt": "7. Das Telefon funktioniert nicht. Ich kann nicht ___.", "acceptedAnswers": [["telefonieren"]], "explanation": "telefonieren = téléphoner." },
+        { "id": "8", "prompt": "8. Ich habe keinen Internetanschluss. Ich kann keine E-Mails ___.", "acceptedAnswers": [["senden"]], "explanation": "senden = envoyer." },
+        { "id": "9", "prompt": "9. Die Lampe ist kaputt. Ich kann nicht ___.", "acceptedAnswers": [["lesen"]], "explanation": "lesen = lire." },
+        { "id": "10", "prompt": "10. Es gibt keine Tiefgarage. Ich kann mein Auto hier nicht ___.", "acceptedAnswers": [["parken"]], "explanation": "parken = garer (mein Auto = neutre accusatif)." }
+      ]
+    },
+    {
+      "id": "A16",
+      "title": "Teil A — Die Nomengruppe im Nominativ",
+      "instruction": "Complète l'article défini (der / die / das) et l'adjectif au nominatif.",
+      "type": "fill_blank",
+      "grammarTip": "Au nominatif après der / die / das, l'adjectif prend TOUJOURS -e : der alte Fernseher, die schöne Uhr, das alte Auto.",
+      "items": [
+        { "id": "1", "prompt": "1. Ist ___ ___ Uhr kaputt? (schön)", "acceptedAnswers": [["die"], ["schöne"]], "explanation": "die Uhr (féminin nominatif) → die schöne Uhr." },
+        { "id": "2", "prompt": "2. Ist ___ ___ Auto kaputt? (alt)", "acceptedAnswers": [["das"], ["alte"]], "explanation": "das Auto (neutre nominatif) → das alte Auto." },
+        { "id": "3", "prompt": "3. Ist ___ ___ Kaffeemaschine kaputt? (teuer)", "acceptedAnswers": [["die"], ["teure"]], "explanation": "die Kaffeemaschine (féminin nominatif) ; teuer perd son e central → teure." },
+        { "id": "4", "prompt": "4. Ist ___ ___ Faxgerät kaputt? (neu)", "acceptedAnswers": [["das"], ["neue"]], "explanation": "das Faxgerät (neutre nominatif) → das neue Faxgerät." },
+        { "id": "5", "prompt": "5. Ist ___ ___ Lampe kaputt? (modern)", "acceptedAnswers": [["die"], ["moderne"]], "explanation": "die Lampe (féminin nominatif) → die moderne Lampe." },
+        { "id": "6", "prompt": "6. Ist ___ ___ Computer kaputt? (alt)", "acceptedAnswers": [["der"], ["alte"]], "explanation": "der Computer (masculin nominatif) → der alte Computer." },
+        { "id": "7", "prompt": "7. Ist ___ ___ Stuhl kaputt? (bequem)", "acceptedAnswers": [["der"], ["bequeme"]], "explanation": "der Stuhl (masculin nominatif) → der bequeme Stuhl." }
+      ]
+    },
+    {
+      "id": "A17",
+      "title": "Teil A — Die Nomengruppe im Akkusativ (ein / eine / einen + Adjektiv)",
+      "instruction": "Complète l'article indéfini et l'adjectif à l'ACCUSATIF.",
+      "type": "fill_blank",
+      "grammarTip": "Accusatif après ein/eine/einen : masculin → einen großen (-en !), féminin → eine teure (-e), neutre → ein altes (-es).",
+      "items": [
+        { "id": "1", "prompt": "1. Martin möchte ___ ___ Schreibtisch. (groß)", "acceptedAnswers": [["einen"], ["großen"]], "explanation": "der Schreibtisch (masculin accusatif) → einen großen." },
+        { "id": "2", "prompt": "2. Wir brauchen ___ ___ Auto. (alt)", "acceptedAnswers": [["ein"], ["altes"]], "explanation": "das Auto (neutre accusatif) → ein altes." },
+        { "id": "3", "prompt": "3. Herr Krumm möchte ___ ___ Uhr. (teuer)", "acceptedAnswers": [["eine"], ["teure"]], "explanation": "die Uhr (féminin accusatif) → eine teure (teuer perd son -e- central)." },
+        { "id": "4", "prompt": "4. Ich habe ___ ___ Sessel. (bequem)", "acceptedAnswers": [["einen"], ["bequemen"]], "explanation": "der Sessel (masculin accusatif) → einen bequemen." },
+        { "id": "5", "prompt": "5. Er möchte ___ ___ Bier. (kalt)", "acceptedAnswers": [["ein"], ["kaltes"]], "explanation": "das Bier (neutre accusatif) → ein kaltes." },
+        { "id": "6", "prompt": "6. Wir brauchen ___ ___ Doppelzimmer. (groß)", "acceptedAnswers": [["ein"], ["großes"]], "explanation": "das Doppelzimmer (neutre accusatif) → ein großes." },
+        { "id": "7", "prompt": "7. Ich möchte ___ ___ Bett. (weich)", "acceptedAnswers": [["ein"], ["weiches"]], "explanation": "das Bett (neutre accusatif) → ein weiches." },
+        { "id": "8", "prompt": "8. Der neue Informatiker hat ___ ___ Drucker. (gut)", "acceptedAnswers": [["einen"], ["guten"]], "explanation": "der Drucker (masculin accusatif) → einen guten." },
+        { "id": "9", "prompt": "9. Das moderne Hotel hat ___ ___ Spezialitätenrestaurant. (französisch)", "acceptedAnswers": [["ein"], ["französisches"]], "explanation": "das Spezialitätenrestaurant (neutre accusatif) → ein französisches." },
+        { "id": "10", "prompt": "10. Sein Freund möchte ___ ___ Buch. (interessant)", "acceptedAnswers": [["ein"], ["interessantes"]], "explanation": "das Buch (neutre accusatif) → ein interessantes." }
+      ]
+    },
+    {
+      "id": "A18b",
+      "title": "Teil A — Was gibt es in einer Stadt?",
+      "instruction": "Choisis le bon lieu de la ville correspondant à chaque définition.",
+      "type": "choice",
+      "grammarTip": "Apprends chaque lieu avec son article défini (der/die/das).",
+      "items": [
+        { "id": "1", "prompt": "1. Hier kann man übernachten:", "choices": ["das Hotel", "das Rathaus", "die Post", "der Bahnhof"], "acceptedAnswers": ["das Hotel"], "explanation": "übernachten = passer la nuit → das Hotel." },
+        { "id": "2", "prompt": "2. Hier kann man etwas essen:", "choices": ["das Restaurant", "die Apotheke", "die Bank", "das Kino"], "acceptedAnswers": ["das Restaurant"], "explanation": "das Restaurant." },
+        { "id": "3", "prompt": "3. Hier kann man sein Auto parken:", "choices": ["der Parkplatz", "das Museum", "die Oper", "das Café"], "acceptedAnswers": ["der Parkplatz"], "explanation": "der Parkplatz (masculin)." },
+        { "id": "4", "prompt": "4. Hier kann man einen Film sehen:", "choices": ["das Kino", "das Theater", "die Universität", "der Supermarkt"], "acceptedAnswers": ["das Kino"], "explanation": "das Kino (neutre)." },
+        { "id": "5", "prompt": "5. Hier kann man studieren:", "choices": ["die Universität", "die Bank", "die Post", "das Hotel"], "acceptedAnswers": ["die Universität"], "explanation": "die Universität (féminin, -tät)." },
+        { "id": "6", "prompt": "6. Hier kann man berühmte Bilder bewundern:", "choices": ["das Museum", "der Bahnhof", "das Rathaus", "der Supermarkt"], "acceptedAnswers": ["das Museum"], "explanation": "das Museum (neutre, -um)." },
+        { "id": "7", "prompt": "7. Hier kann man eine Aspirintablette kaufen:", "choices": ["die Apotheke", "die Post", "das Café", "das Kino"], "acceptedAnswers": ["die Apotheke"], "explanation": "die Apotheke = la pharmacie." },
+        { "id": "8", "prompt": "8. Hier kann man eine Oper oder ein Theaterstück sehen:", "choices": ["die Oper / das Theater", "das Museum", "das Restaurant", "der Parkplatz"], "acceptedAnswers": ["die Oper / das Theater"], "explanation": "die Oper (féminin) / das Theater (neutre)." },
+        { "id": "9", "prompt": "9. Hier kann man eine Tasse Kaffee trinken:", "choices": ["das Café", "die Bank", "die Apotheke", "das Rathaus"], "acceptedAnswers": ["das Café"], "explanation": "das Café (neutre)." },
+        { "id": "10", "prompt": "10. Hier kann man Geld abheben:", "choices": ["die Bank", "die Post", "der Bahnhof", "das Museum"], "acceptedAnswers": ["die Bank"], "explanation": "Geld abheben (retirer de l'argent) → die Bank." },
+        { "id": "11", "prompt": "11. Hier kann man Briefmarken kaufen:", "choices": ["die Post", "die Apotheke", "das Kino", "der Parkplatz"], "acceptedAnswers": ["die Post"], "explanation": "die Post (féminin)." },
+        { "id": "12", "prompt": "12. Hier kann man Lebensmittel kaufen:", "choices": ["der Supermarkt", "die Universität", "die Bank", "das Hotel"], "acceptedAnswers": ["der Supermarkt"], "explanation": "Lebensmittel = produits alimentaires → der Supermarkt." },
+        { "id": "13", "prompt": "13. Hier regiert der Bürgermeister:", "choices": ["das Rathaus", "der Bahnhof", "das Museum", "das Café"], "acceptedAnswers": ["das Rathaus"], "explanation": "das Rathaus = la mairie (der Bürgermeister = le maire)." },
+        { "id": "14", "prompt": "14. Hier halten Züge:", "choices": ["der Bahnhof", "der Parkplatz", "die Post", "das Hotel"], "acceptedAnswers": ["der Bahnhof"], "explanation": "der Bahnhof = la gare." }
+      ]
+    },
+    {
+      "id": "A24",
+      "title": "Teil A — Münchner Sehenswürdigkeiten",
+      "instruction": "Associe chaque lieu célèbre de Munich à sa description.",
+      "type": "choice",
+      "grammarTip": "Vocabulaire clé : die Erfindung (l'invention), das Kunstwerk (l'œuvre d'art), die Freizeitmöglichkeit (l'activité de loisir).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Das Deutsche Museum ...",
+          "choices": [
+            "zeigt viele technische Erfindungen.",
+            "hat bedeutende Kunstwerke von Pablo Picasso.",
+            "erhält man viele Informationen über die Kartoffel.",
+            "bietet viele Freizeitmöglichkeiten."
+          ],
+          "acceptedAnswers": ["zeigt viele technische Erfindungen."],
+          "explanation": "Le Deutsches Museum présente de nombreuses inventions techniques."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Die Pinakothek der Moderne ...",
+          "choices": [
+            "hat bedeutende Kunstwerke von Pablo Picasso.",
+            "zeigt viele technische Erfindungen.",
+            "erhält man viele Informationen über die Kartoffel.",
+            "bietet viele Freizeitmöglichkeiten."
+          ],
+          "acceptedAnswers": ["hat bedeutende Kunstwerke von Pablo Picasso."],
+          "explanation": "La Pinakothek der Moderne expose des œuvres d'art moderne (Picasso, Kandinsky...)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Im Kartoffelmuseum ...",
+          "choices": [
+            "erhält man viele Informationen über die Kartoffel.",
+            "zeigt viele technische Erfindungen.",
+            "hat bedeutende Kunstwerke von Pablo Picasso.",
+            "bietet viele Freizeitmöglichkeiten."
+          ],
+          "acceptedAnswers": ["erhält man viele Informationen über die Kartoffel."],
+          "explanation": "Le musée de la pomme de terre informe sur la pomme de terre."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Der Englische Garten ...",
+          "choices": [
+            "bietet viele Freizeitmöglichkeiten.",
+            "zeigt viele technische Erfindungen.",
+            "hat bedeutende Kunstwerke von Pablo Picasso.",
+            "erhält man viele Informationen über die Kartoffel."
+          ],
+          "acceptedAnswers": ["bietet viele Freizeitmöglichkeiten."],
+          "explanation": "Le Jardin anglais est un grand parc offrant de nombreuses activités de loisirs."
+        }
+      ]
+    },
+    {
+      "id": "B3",
+      "title": "Teil B — Wo liegt ... ? (Geografie)",
+      "instruction": "Indique où se situe chaque ville allemande.",
+      "type": "choice",
+      "grammarTip": "Points cardinaux masculins au datif : im Norden, im Süden, im Osten, im Westen — mais féminin : in der Mitte.",
+      "items": [
+        { "id": "1", "prompt": "Wo liegt Hamburg?", "choices": ["im Norden", "im Süden", "im Osten", "im Westen", "in der Mitte"], "acceptedAnswers": ["im Norden"], "explanation": "Hambourg est au nord de l'Allemagne (im Norden)." },
+        { "id": "2", "prompt": "Wo liegt München?", "choices": ["im Norden", "im Süden", "im Osten", "im Westen", "in der Mitte"], "acceptedAnswers": ["im Süden"], "explanation": "Munich est au sud (Bavière → im Süden)." },
+        { "id": "3", "prompt": "Wo liegt Köln?", "choices": ["im Norden", "im Süden", "im Osten", "im Westen", "in der Mitte"], "acceptedAnswers": ["im Westen"], "explanation": "Cologne est à l'ouest (im Westen)." },
+        { "id": "4", "prompt": "Wo liegt Dresden?", "choices": ["im Norden", "im Süden", "im Osten", "im Westen", "in der Mitte"], "acceptedAnswers": ["im Osten"], "explanation": "Dresde est à l'est (Saxe → im Osten)." },
+        { "id": "5", "prompt": "Wo liegt Hannover?", "choices": ["im Norden", "im Süden", "im Osten", "im Westen", "in der Mitte"], "acceptedAnswers": ["im Norden"], "explanation": "Hanovre se situe plutôt au nord (im Norden)." },
+        { "id": "6", "prompt": "Wo liegt Leipzig?", "choices": ["im Norden", "im Süden", "im Osten", "im Westen", "in der Mitte"], "acceptedAnswers": ["im Osten"], "explanation": "Leipzig est à l'est (im Osten)." },
+        { "id": "7", "prompt": "Wo liegt Düsseldorf?", "choices": ["im Norden", "im Süden", "im Osten", "im Westen", "in der Mitte"], "acceptedAnswers": ["im Westen"], "explanation": "Düsseldorf est à l'ouest (im Westen)." },
+        { "id": "8", "prompt": "Wo liegt Frankfurt am Main?", "choices": ["im Norden", "im Süden", "im Osten", "im Westen", "in der Mitte"], "acceptedAnswers": ["in der Mitte"], "explanation": "Francfort-sur-le-Main est au centre (in der Mitte, féminin datif)." }
+      ]
+    },
+    {
+      "id": "B5",
+      "title": "Teil B — München : die Landeshauptstadt Bayerns",
+      "instruction": "Complète les informations clés du texte de la page 73.",
+      "type": "fill_blank",
+      "grammarTip": "Résumé : 1,26 Mio. Einwohner • Alte Pinakothek (umfasst 9000 Bilder) • Pinakothek der Moderne (international bedeutendes Museum) • Hofbräuhaus (400 Jahre alt) • LMU + Technische Universität • Siemens (Elektrogeräte), BMW (Autos), MAN (Lastkraftwagen), Rodenstock (Brillen).",
+      "items": [
+        { "id": "1", "prompt": "1. München hat 1,26 Millionen ___.", "acceptedAnswers": [["Einwohner"]], "explanation": "die Einwohner = les habitants." },
+        { "id": "2", "prompt": "2. Die Sammlung der Alten Pinakothek ___ 9000 Bilder.", "acceptedAnswers": [["umfasst", "hat"]], "explanation": "umfassen = comporter/comprendre (synonyme de haben)." },
+        { "id": "3", "prompt": "3. Die Pinakothek der Moderne ist ein international ___ Museum.", "acceptedAnswers": [["bedeutendes"]], "explanation": "das Museum est neutre nominatif après ein → bedeutendes (-es)." },
+        { "id": "4", "prompt": "4. Das Hofbräuhaus ist 400 ___ alt.", "acceptedAnswers": [["Jahre"]], "explanation": "400 Jahre alt = vieux de 400 ans." },
+        { "id": "5", "prompt": "5. Die zweite Universität ist die ___ Universität.", "acceptedAnswers": [["Technische"]], "explanation": "die Technische Universität (TU München)." }
+      ]
+    },
+    {
+      "id": "C1",
+      "title": "Teil C — Wer ist das? Was ist das? (Nominativ)",
+      "instruction": "Construis une réponse au nominatif sur le modèle : « Kyoto ist eine japanische Stadt. »",
+      "type": "transform",
+      "wordBank": ["Auto", "Computerfirma", "Kunstwerk", "Museum", "Philosoph", "Physiker", "Stadt", "russisch", "amerikanisch", "griechisch", "italienisch", "japanisch", "dänisch", "französisch"],
+      "grammarTip": "Après ist, c'est le NOMINATIF : masculin → ein dänischer Physiker (-er), féminin → eine amerikanische Firma (-e), neutre → ein französisches Auto (-es).",
+      "items": [
+        { "id": "1", "prompt": "1. Niels Bohr ist ...", "acceptedAnswers": ["Niels Bohr ist ein dänischer Physiker", "ein dänischer Physiker"], "explanation": "der Physiker (masculin nominatif) → ein dänischer Physiker (-er)." },
+        { "id": "2", "prompt": "2. IBM ist ...", "acceptedAnswers": ["IBM ist eine amerikanische Computerfirma", "eine amerikanische Computerfirma"], "explanation": "die Computerfirma (féminin nominatif) → eine amerikanische Computerfirma (-e)." },
+        { "id": "3", "prompt": "3. Peugeot ist ...", "acceptedAnswers": ["Peugeot ist ein französisches Auto", "ein französisches Auto"], "explanation": "das Auto (neutre nominatif) → ein französisches Auto (-es)." },
+        { "id": "4", "prompt": "4. Plato ist ...", "acceptedAnswers": ["Plato ist ein griechischer Philosoph", "ein griechischer Philosoph"], "explanation": "der Philosoph (masculin nominatif) → ein griechischer Philosoph (-er)." },
+        { "id": "5", "prompt": "5. Die Davidstatue von Michelangelo ist ...", "acceptedAnswers": ["Die Davidstatue von Michelangelo ist ein italienisches Kunstwerk", "ein italienisches Kunstwerk"], "explanation": "das Kunstwerk (neutre nominatif) → ein italienisches Kunstwerk (-es)." },
+        { "id": "6", "prompt": "6. Die Ermitage ist ...", "acceptedAnswers": ["Die Ermitage ist ein russisches Museum", "ein russisches Museum"], "explanation": "das Museum (neutre nominatif) → ein russisches Museum (-es)." }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Teil C — Was brauchst du? (ein / kein im Akkusativ)",
+      "instruction": "Complète la question et la réponse négative avec ein / eine / einen puis kein / keine / keinen.",
+      "type": "fill_blank",
+      "grammarTip": "brauchen est toujours suivi de l'ACCUSATIF : masculin → einen / keinen, féminin → eine / keine, neutre → ein / kein.",
+      "items": [
+        { "id": "1", "prompt": "1. Braucht ihr ___ Wecker? – Nein, wir brauchen ___ Wecker.", "acceptedAnswers": [["einen"], ["keinen"]], "explanation": "der Wecker (masculin accusatif) → einen / keinen." },
+        { "id": "2", "prompt": "2. Brauchen Sie ___ Radio? – Nein, ich brauche ___ Radio.", "acceptedAnswers": [["ein"], ["kein"]], "explanation": "das Radio (neutre accusatif) → ein / kein." },
+        { "id": "3", "prompt": "3. Brauchst du ___ Lampe? – Nein, ich brauche ___ Lampe.", "acceptedAnswers": [["eine"], ["keine"]], "explanation": "die Lampe (féminin accusatif) → eine / keine." },
+        { "id": "4", "prompt": "4. Braucht sie ___ Kugelschreiber? – Nein, sie braucht ___ Kugelschreiber.", "acceptedAnswers": [["einen"], ["keinen"]], "explanation": "der Kugelschreiber (masculin accusatif) → einen / keinen." },
+        { "id": "5", "prompt": "5. Braucht er ___ Brille? – Nein, er braucht ___ Brille.", "acceptedAnswers": [["eine"], ["keine"]], "explanation": "die Brille (féminin singulier, accusatif) → eine / keine." },
+        { "id": "6", "prompt": "6. Brauchst du ___ Drucker? – Nein, ich brauche ___ Drucker.", "acceptedAnswers": [["einen"], ["keinen"]], "explanation": "der Drucker (masculin accusatif) → einen / keinen." },
+        { "id": "7", "prompt": "7. Braucht man ___ Zeitung? – Nein, man braucht ___ Zeitung.", "acceptedAnswers": [["eine"], ["keine"]], "explanation": "die Zeitung (féminin accusatif) → eine / keine." },
+        { "id": "8", "prompt": "8. Braucht er ___ Schlüssel? – Nein, er braucht ___ Schlüssel.", "acceptedAnswers": [["einen"], ["keinen"]], "explanation": "der Schlüssel (masculin accusatif) → einen / keinen." },
+        { "id": "9", "prompt": "9. Braucht ihr ___ Regal? – Nein, wir brauchen ___ Regal.", "acceptedAnswers": [["ein"], ["kein"]], "explanation": "das Regal (neutre accusatif) → ein / kein." },
+        { "id": "10", "prompt": "10. Brauchen Sie ___ Faxgerät? – Nein, ich brauche ___ Faxgerät.", "acceptedAnswers": [["ein"], ["kein"]], "explanation": "das Faxgerät (neutre accusatif) → ein / kein." },
+        { "id": "11", "prompt": "11. Brauchst du ___ Kaffeemaschine? – Nein, ich brauche ___ Kaffeemaschine.", "acceptedAnswers": [["eine"], ["keine"]], "explanation": "die Kaffeemaschine (féminin accusatif) → eine / keine." },
+        { "id": "12", "prompt": "12. Brauchen wir ___ Wörterbuch? – Nein, wir brauchen ___ Wörterbuch.", "acceptedAnswers": [["ein"], ["kein"]], "explanation": "das Wörterbuch (neutre accusatif) → ein / kein." },
+        { "id": "13", "prompt": "13. Braucht er ___ Terminkalender? – Nein, er braucht ___ Terminkalender.", "acceptedAnswers": [["einen"], ["keinen"]], "explanation": "der Terminkalender (masculin accusatif) → einen / keinen." }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "Teil C — Was möchtest du? (Artikel + Adjektiv im Akkusativ)",
+      "instruction": "Complète l'article indéfini et l'adjectif à l'accusatif.",
+      "type": "fill_blank",
+      "grammarTip": "möchten + ACCUSATIF : masculin → einen kleinen (-en), féminin → eine alte (-e), neutre → ein großes (-es).",
+      "items": [
+        { "id": "1", "prompt": "1. Wecker, klein → Möchtest du ___ ___ Wecker?", "acceptedAnswers": [["einen"], ["kleinen"]], "explanation": "der Wecker (masculin accusatif) → einen kleinen." },
+        { "id": "2", "prompt": "2. Computer, modern → Möchtest du ___ ___ Computer?", "acceptedAnswers": [["einen"], ["modernen"]], "explanation": "der Computer (masculin accusatif) → einen modernen." },
+        { "id": "3", "prompt": "3. Zeitung, alt → Möchtest du ___ ___ Zeitung?", "acceptedAnswers": [["eine"], ["alte"]], "explanation": "die Zeitung (féminin accusatif) → eine alte." },
+        { "id": "4", "prompt": "4. Büro, groß → Möchtest du ___ ___ Büro?", "acceptedAnswers": [["ein"], ["großes"]], "explanation": "das Büro (neutre accusatif) → ein großes." },
+        { "id": "5", "prompt": "5. Computertisch, praktisch → Möchtest du ___ ___ Computertisch?", "acceptedAnswers": [["einen"], ["praktischen"]], "explanation": "der Computertisch (masculin accusatif) → einen praktischen." },
+        { "id": "6", "prompt": "6. Laptop, preiswert → Möchtest du ___ ___ Laptop?", "acceptedAnswers": [["einen"], ["preiswerten"]], "explanation": "der Laptop (masculin accusatif) → einen preiswerten." },
+        { "id": "7", "prompt": "7. Bleistift, neu → Möchtest du ___ ___ Bleistift?", "acceptedAnswers": [["einen"], ["neuen"]], "explanation": "der Bleistift (masculin accusatif) → einen neuen." },
+        { "id": "8", "prompt": "8. Bücherregal, leer → Möchtest du ___ ___ Bücherregal?", "acceptedAnswers": [["ein"], ["leeres"]], "explanation": "das Bücherregal (neutre accusatif) → ein leeres." }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "Teil C — Was hast du? (kein + Adjektiv + Antonym im Akkusativ)",
+      "instruction": "Réponds négativement avec kein/keine/keinen + l'adjectif, puis donne le contraire (ex. « keinen neuen Fernseher ... einen alten »).",
+      "type": "fill_blank",
+      "wordBank": ["hart", "alt", "hässlich", "unbequem", "langweilig", "klein", "unmodern", "langsam", "leer"],
+      "grammarTip": "kein suit exactement les mêmes terminaisons que ein à l'accusatif : keinen neuen (-en), keine volle (-e), kein weiches (-es).",
+      "items": [
+        { "id": "1", "prompt": "1. Haben Sie ein weiches Bett? – Nein, ich habe ___ ___ Bett. Ich habe ein ___.", "acceptedAnswers": [["kein"], ["weiches"], ["hartes"]], "explanation": "das Bett (neutre accusatif) : kein weiches / ein hartes." },
+        { "id": "2", "prompt": "2. Hast du eine volle Minibar? – Nein, ich habe ___ ___ Minibar. Ich habe eine ___.", "acceptedAnswers": [["keine"], ["volle"], ["leere"]], "explanation": "die Minibar (féminin accusatif) : keine volle / eine leere." },
+        { "id": "3", "prompt": "3. Haben Sie ein großes Bad? – Nein, ich habe ___ ___ Bad. Ich habe ein ___.", "acceptedAnswers": [["kein"], ["großes"], ["kleines"]], "explanation": "das Bad (neutre accusatif) : kein großes / ein kleines." },
+        { "id": "4", "prompt": "4. Hast du ein interessantes Buch? – Nein, ich habe ___ ___ Buch. Ich habe ein ___.", "acceptedAnswers": [["kein"], ["interessantes"], ["langweiliges"]], "explanation": "das Buch (neutre accusatif) : kein interessantes / ein langweiliges." },
+        { "id": "5", "prompt": "5. Haben Sie einen bequemen Stuhl? – Nein, ich habe ___ ___ Stuhl. Ich habe einen ___.", "acceptedAnswers": [["keinen"], ["bequemen"], ["unbequemen"]], "explanation": "der Stuhl (masculin accusatif) : keinen bequemen / einen unbequemen." },
+        { "id": "6", "prompt": "6. Hast du ein schnelles Auto? – Nein, ich habe ___ ___ Auto. Ich habe ein ___.", "acceptedAnswers": [["kein"], ["schnelles"], ["langsames"]], "explanation": "das Auto (neutre accusatif) : kein schnelles / ein langsames." },
+        { "id": "7", "prompt": "7. Haben Sie eine moderne Lampe? – Nein, ich habe ___ ___ Lampe. Ich habe eine ___.", "acceptedAnswers": [["keine"], ["moderne"], ["unmoderne", "altmodische", "alte"]], "explanation": "die Lampe (féminin accusatif) : keine moderne / eine unmoderne." },
+        { "id": "8", "prompt": "8. Hast du ein schönes Zimmer? – Nein, ich habe ___ ___ Zimmer. Ich habe ein ___.", "acceptedAnswers": [["kein"], ["schönes"], ["hässliches"]], "explanation": "das Zimmer (neutre accusatif) : kein schönes / ein hässliches." }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "Teil C — Wie finden Sie ... ? (Bestimmter Artikel im Akkusativ)",
+      "instruction": "Complète avec le bon article défini à l'accusatif (den, die ou das).",
+      "type": "fill_blank",
+      "grammarTip": "finden (trouver / avoir un avis sur) demande toujours l'ACCUSATIF : masculin → den, féminin → die, neutre → das.",
+      "items": [
+        { "id": "1", "prompt": "1. Wie finden Sie ___ Sprachkurs? (interessant)", "acceptedAnswers": [["den"]], "explanation": "der Sprachkurs est masculin et COD de finden → den." },
+        { "id": "2", "prompt": "2. Wie finden Sie ___ Zimmer? (zu klein)", "acceptedAnswers": [["das"]], "explanation": "das Zimmer est neutre → accusatif das." },
+        { "id": "3", "prompt": "3. Wie finden Sie ___ Hotel? (unmodern)", "acceptedAnswers": [["das"]], "explanation": "das Hotel est neutre → accusatif das." },
+        { "id": "4", "prompt": "4. Wie finden Sie ___ Restaurant? (zu dunkel)", "acceptedAnswers": [["das"]], "explanation": "das Restaurant est neutre → accusatif das." },
+        { "id": "5", "prompt": "5. Wie finden Sie ___ Museum? (sehr modern)", "acceptedAnswers": [["das"]], "explanation": "das Museum est neutre → accusatif das." },
+        { "id": "6", "prompt": "6. Wie finden Sie ___ Frühstück? (sehr gut)", "acceptedAnswers": [["das"]], "explanation": "das Frühstück est neutre → accusatif das." }
+      ]
+    },
+    {
+      "id": "C6",
+      "title": "Teil C — Artikel- und Adjektivendungen (Nominativ & Akkusativ)",
+      "instruction": "Complète les mots entiers (article + adjectif) au bon cas (Nominativ ou Akkusativ).",
+      "type": "fill_blank",
+      "grammarTip": "Masculin accusatif → den neuen / einen neuen (-en). Neutre après ein → ein neues (-es), après das → das neue (-e). Féminin → die/eine neue (-e).",
+      "items": [
+        { "id": "1", "prompt": "1. Kennt ihr ___ ___ Roman von Patrick Süskind? (der / neu)", "acceptedAnswers": [["den"], ["neuen"]], "explanation": "kennen + accusatif masculin (der Roman) → den neuen." },
+        { "id": "2", "prompt": "2. Trinken Sie auch ___ Kaffee? (ein)", "acceptedAnswers": [["einen"]], "explanation": "trinken + accusatif masculin (der Kaffee) → einen." },
+        { "id": "3", "prompt": "3. Gibt es hier ___ ___ Stuhl? (ein / bequem)", "acceptedAnswers": [["einen"], ["bequemen"]], "explanation": "es gibt est TOUJOURS suivi de l'accusatif → einen bequemen Stuhl." },
+        { "id": "4", "prompt": "4. Dagmar möchte schon wieder ___ ___ Telefon. (ein / neu)", "acceptedAnswers": [["ein"], ["neues"]], "explanation": "das Telefon (neutre accusatif) → ein neues." },
+        { "id": "5", "prompt": "5. Liest du auch ___ Süddeutsche Zeitung? (die)", "acceptedAnswers": [["die"]], "explanation": "die Süddeutsche Zeitung (féminin accusatif) → die." },
+        { "id": "6", "prompt": "6. Das ist ___ ___ Buch. Ich lese es nicht. (ein / uninteressant)", "acceptedAnswers": [["ein"], ["uninteressantes"]], "explanation": "Après ist → nominatif neutre : ein uninteressantes Buch." },
+        { "id": "7", "prompt": "7. Habt ihr auch ___ ___ Fernseher? (ein / modern)", "acceptedAnswers": [["einen"], ["modernen"]], "explanation": "haben + accusatif masculin → einen modernen Fernseher." },
+        { "id": "8", "prompt": "8. Ich schreibe ___ sehr ___ E-Mail. (ein / wichtig)", "acceptedAnswers": [["eine"], ["wichtige"]], "explanation": "die E-Mail (féminin accusatif) → eine sehr wichtige." },
+        { "id": "9", "prompt": "9. Mein Sohn möchte ___ Deutsche Museum besuchen. Es ist ___ ___ Museum. (das / ein / interessant)", "acceptedAnswers": [["das"], ["ein"], ["interessantes"]], "explanation": "das Deutsche Museum (acc. neutre) ; ein interessantes Museum (nom. neutre)." },
+        { "id": "10", "prompt": "10. ___ ___ Dusche ist schon kaputt! (die / neu)", "acceptedAnswers": [["Die"], ["neue"]], "explanation": "Sujet féminin nominatif → Die neue Dusche." },
+        { "id": "11", "prompt": "11. ___ Bibliothek braucht ___ Bücher. (die / neu)", "acceptedAnswers": [["Die"], ["neue"]], "explanation": "Die Bibliothek (nom. fém.) ; neue Bücher (pluriel sans article → -e)." },
+        { "id": "12", "prompt": "12. ___ Freundin sammelt ___ Münzen. (mein / kein)", "acceptedAnswers": [["Meine"], ["keine"]], "explanation": "Meine Freundin (nom. fém.) ; keine Münzen (pluriel accusatif)." }
+      ]
+    },
+    {
+      "id": "C7",
+      "title": "Teil C — Zusammengesetzte Nomen (Komposita)",
+      "instruction": "Écris le mot composé avec son article défini (c'est le DERNIER mot qui donne le genre !).",
+      "type": "fill_blank",
+      "grammarTip": "Ex. das Hotel + das Zimmer = das Hotelzimmer. Pense à la majuscule sur le nom composé.",
+      "items": [
+        { "id": "1", "prompt": "1. das Zimmer + die Nummer = ___", "acceptedAnswers": [["die Zimmernummer"]], "explanation": "Genre de die Nummer (féminin) → die Zimmernummer." },
+        { "id": "2", "prompt": "2. das Zimmer + der Schlüssel = ___", "acceptedAnswers": [["der Zimmerschlüssel"]], "explanation": "Genre de der Schlüssel (masculin) → der Zimmerschlüssel." },
+        { "id": "3", "prompt": "3. das Hotel + das Restaurant = ___", "acceptedAnswers": [["das Hotelrestaurant"]], "explanation": "Genre de das Restaurant (neutre) → das Hotelrestaurant." },
+        { "id": "4", "prompt": "4. der Kredit + die Karte = ___", "acceptedAnswers": [["die Kreditkarte"]], "explanation": "Genre de die Karte (féminin) → die Kreditkarte." },
+        { "id": "5", "prompt": "5. das Bier + der Garten = ___", "acceptedAnswers": [["der Biergarten"]], "explanation": "Genre de der Garten (masculin) → der Biergarten." },
+        { "id": "6", "prompt": "6. die Musik + das Instrument = ___", "acceptedAnswers": [["das Musikinstrument"]], "explanation": "Genre de das Instrument (neutre) → das Musikinstrument." },
+        { "id": "7", "prompt": "7. die Industrie + der Roboter = ___", "acceptedAnswers": [["der Industrieroboter"]], "explanation": "Genre de der Roboter (masculin) → der Industrieroboter." },
+        { "id": "8", "prompt": "8. das Hotel + die Rezeption = ___", "acceptedAnswers": [["die Hotelrezeption"]], "explanation": "Genre de die Rezeption (féminin, -ion) → die Hotelrezeption." },
+        { "id": "9", "prompt": "9. die Stadt + das Zentrum = ___", "acceptedAnswers": [["das Stadtzentrum"]], "explanation": "Genre de das Zentrum (neutre, -um) → das Stadtzentrum." },
+        { "id": "10", "prompt": "10. die Industrie + das Museum = ___", "acceptedAnswers": [["das Industriemuseum"]], "explanation": "Genre de das Museum (neutre, -um) → das Industriemuseum." },
+        { "id": "11", "prompt": "11. der Termin + der Kalender = ___", "acceptedAnswers": [["der Terminkalender"]], "explanation": "Genre de der Kalender (masculin) → der Terminkalender." }
+      ]
+    },
+    {
+      "id": "C8",
+      "title": "Teil C — Das Verb haben",
+      "instruction": "Complète chaque phrase avec la bonne forme conjuguée de haben.",
+      "type": "fill_blank",
+      "grammarTip": "haben : ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.",
+      "items": [
+        { "id": "1", "prompt": "1. Theresa und ihr Mann ___ keine Kinder.", "acceptedAnswers": [["haben"]], "explanation": "Sujet pluriel → haben." },
+        { "id": "2", "prompt": "2. Das Mozarthaus ___ bis 17 Uhr geöffnet.", "acceptedAnswers": [["hat"]], "explanation": "das Mozarthaus (3e sg.) → hat." },
+        { "id": "3", "prompt": "3. Viele Hotels ___ keine Zimmer mit Internetanschluss.", "acceptedAnswers": [["haben"]], "explanation": "viele Hotels (pluriel) → haben." },
+        { "id": "4", "prompt": "4. ___ ihr einen Terminkalender im Büro?", "acceptedAnswers": [["Habt"]], "explanation": "ihr → Habt (majuscule en début de question)." },
+        { "id": "5", "prompt": "5. Wir ___ keine Probleme.", "acceptedAnswers": [["haben"]], "explanation": "wir → haben." },
+        { "id": "6", "prompt": "6. ___ Sie einen Euro?", "acceptedAnswers": [["Haben"]], "explanation": "Sie → Haben (majuscule)." },
+        { "id": "7", "prompt": "7. ___ du ein neues Auto?", "acceptedAnswers": [["Hast"]], "explanation": "du → Hast (majuscule)." },
+        { "id": "8", "prompt": "8. Wo ___ du deinen Schlüssel?", "acceptedAnswers": [["hast"]], "explanation": "du → hast (deinen Schlüssel = masculin accusatif)." }
+      ]
+    },
+    {
+      "id": "C9",
+      "title": "Teil C — Verbkonjugation (Tabelle)",
+      "instruction": "Complète les cases vides du tableau de conjugaison pour chaque verbe.",
+      "type": "fill_blank",
+      "grammarTip": "Attention aux verbes forts geben (e→i : gibst/gibt) et sehen (e→ie : siehst/sieht) ainsi qu'à haben (hast/hat).",
+      "items": [
+        { "id": "1", "prompt": "haben\nich: habe\ndu: ___!\ner/sie/es/man: ___!\nwir: haben\nihr: ___\nsie/Sie: ___", "acceptedAnswers": [["hast"], ["hat"], ["habt"], ["haben"]], "explanation": "haben perd le b à du (hast) et er/sie/es (hat)." },
+        { "id": "2", "prompt": "brauchen\nich: ___\ndu: ___\ner/sie/es/man: braucht\nwir: ___\nihr: ___\nsie/Sie: ___", "acceptedAnswers": [["brauche"], ["brauchst"], ["brauchen"], ["braucht"], ["brauchen"]], "explanation": "brauchen est régulier : -e, -st, -t, -en, -t, -en." },
+        { "id": "3", "prompt": "besuchen\nich: ___\ndu: ___\ner/sie/es/man: ___\nwir: ___\nihr: ___\nsie/Sie: besuchen", "acceptedAnswers": [["besuche"], ["besuchst"], ["besucht"], ["besuchen"], ["besucht"]], "explanation": "besuchen (inséparable) est parfaitement régulier." },
+        { "id": "4", "prompt": "bezahlen\nich: ___\ndu: ___\ner/sie/es/man: ___\nwir: bezahlen\nihr: ___\nsie/Sie: ___", "acceptedAnswers": [["bezahle"], ["bezahlst"], ["bezahlt"], ["bezahlt"], ["bezahlen"]], "explanation": "bezahlen (inséparable) est régulier." },
+        { "id": "5", "prompt": "geben\nich: ___\ndu: gibst!\ner/sie/es/man: ___!\nwir: ___\nihr: gebt\nsie/Sie: ___", "acceptedAnswers": [["gebe"], ["gibt"], ["geben"], ["geben"]], "explanation": "geben change e → i à du (gibst) et er/sie/es (gibt)." },
+        { "id": "6", "prompt": "sehen\nich: ___\ndu: siehst!\ner/sie/es/man: sieht!\nwir: ___\nihr: ___\nsie/Sie: ___", "acceptedAnswers": [["sehe"], ["sehen"], ["seht"], ["sehen"]], "explanation": "sehen change e → ie à du (siehst) et er/sie/es (sieht)." }
+      ]
+    },
+    {
+      "id": "C10",
+      "title": "Teil C — Nominativ oder Akkusativ?",
+      "instruction": "Indique si le groupe entre crochets est au NOMINATIF (après sein ou sujet) ou à l'ACCUSATIF (COD).",
+      "type": "choice",
+      "grammarTip": "sein (ist) = TOUJOURS Nominativ ! haben, brauchen, besuchen, lesen, möchten, bezahlen, schreiben = ACCUSATIF.",
+      "items": [
+        { "id": "1", "prompt": "1. Ich finde [die Bilder] sehr interessant.", "choices": ["Nominativ", "Akkusativ"], "acceptedAnswers": ["Akkusativ"], "explanation": "finden + COD → Akkusativ." },
+        { "id": "2", "prompt": "2. Das ist [ein schöner Schreibtisch].", "choices": ["Nominativ", "Akkusativ"], "acceptedAnswers": ["Nominativ"], "explanation": "Après ist (sein) → Nominativ (masculin : ein schöner)." },
+        { "id": "3", "prompt": "3. Wir brauchen [einen neuen Computer].", "choices": ["Nominativ", "Akkusativ"], "acceptedAnswers": ["Akkusativ"], "explanation": "brauchen + COD masculin → einen neuen (Akkusativ)." },
+        { "id": "4", "prompt": "4. Besuchst du [einen Deutschkurs]?", "choices": ["Nominativ", "Akkusativ"], "acceptedAnswers": ["Akkusativ"], "explanation": "besuchen + COD masculin → einen Deutschkurs (Akkusativ)." },
+        { "id": "5", "prompt": "5. Mein Vater ist [Arzt].", "choices": ["Nominativ", "Akkusativ"], "acceptedAnswers": ["Nominativ"], "explanation": "Après ist (sein) → Nominativ." },
+        { "id": "6", "prompt": "6. Herr Müller liest [die Zeitung].", "choices": ["Nominativ", "Akkusativ"], "acceptedAnswers": ["Akkusativ"], "explanation": "lesen + COD → die Zeitung (Akkusativ)." },
+        { "id": "7", "prompt": "7. Ich möchte [ein Bier].", "choices": ["Nominativ", "Akkusativ"], "acceptedAnswers": ["Akkusativ"], "explanation": "möchten + COD → ein Bier (Akkusativ)." },
+        { "id": "8", "prompt": "8. Wir bezahlen [das Zimmer] morgen.", "choices": ["Nominativ", "Akkusativ"], "acceptedAnswers": ["Akkusativ"], "explanation": "bezahlen + COD → das Zimmer (Akkusativ)." },
+        { "id": "9", "prompt": "9. Das ist [mein Radio]!", "choices": ["Nominativ", "Akkusativ"], "acceptedAnswers": ["Nominativ"], "explanation": "Après ist (sein) → Nominativ." },
+        { "id": "10", "prompt": "10. Schreiben Sie [eine E-Mail]?", "choices": ["Nominativ", "Akkusativ"], "acceptedAnswers": ["Akkusativ"], "explanation": "schreiben + COD → eine E-Mail (Akkusativ)." }
+      ]
+    },
+    {
+      "id": "C11",
+      "title": "Teil C — Was/Wen kann man nicht ... ?",
+      "instruction": "Repère l'intrus et forme une phrase négative sur le modèle : « Musik kann man nicht besuchen. »",
+      "type": "transform",
+      "grammarTip": "L'élément mis en avant est en 1re position, suivi immédiatement de kann (2e) et de l'infinitif à la fin.",
+      "items": [
+        { "id": "1", "prompt": "1. trinken : ein kaltes Bier – einen Cappuccino – einen Kaffee – einen Internetanschluss – einen Tee – eine Cola", "acceptedAnswers": ["Einen Internetanschluss kann man nicht trinken"], "explanation": "einen Internetanschluss (masculin accusatif) ne peut pas se boire." },
+        { "id": "2", "prompt": "2. lesen : einen Fernseher – die Zeitung – ein interessantes Buch – Liebesgedichte – einen Kriminalroman", "acceptedAnswers": ["Einen Fernseher kann man nicht lesen"], "explanation": "einen Fernseher (masculin accusatif) se regarde, il ne se lit pas." },
+        { "id": "3", "prompt": "3. schreiben : einen Brief – eine lange E-Mail – einen Deutschkurs – ein Computerprogramm", "acceptedAnswers": ["Einen Deutschkurs kann man nicht schreiben"], "explanation": "einen Deutschkurs (masculin accusatif) ne s'écrit pas." },
+        { "id": "4", "prompt": "4. machen : einen Kaffee – eine Homepage – Frühstück – eine Dusche – einen Sprachkurs", "acceptedAnswers": ["Eine Dusche kann man nicht machen", "Einen Sprachkurs kann man nicht machen"], "explanation": "On dit duschen (pas eine Dusche machen) ou einen Sprachkurs besuchen." },
+        { "id": "5", "prompt": "5. studieren : Architektur – Medizin – Informatiker – Physik – Chemie", "acceptedAnswers": ["Informatiker kann man nicht studieren"], "explanation": "Informatiker est le métier ; on étudie la matière Informatik." },
+        { "id": "6", "prompt": "6. bezahlen : das Hotelzimmer – eine Tasse Tee – die Eintrittskarte – das Kartoffelmuseum – das Buch", "acceptedAnswers": ["Das Kartoffelmuseum kann man nicht bezahlen"], "explanation": "On paie le billet d'entrée, pas le musée entier !" }
+      ]
+    },
+    {
+      "id": "C12",
+      "title": "Teil C — Was kann man ... ? (Kollokationen)",
+      "instruction": "Associe chaque verbe au bon complément.",
+      "type": "choice",
+      "grammarTip": "Apprends les groupes verbaux en bloc avec leur article à l'accusatif (eine Tür öffnen, einen Sprachkurs besuchen).",
+      "items": [
+        { "id": "1", "prompt": "parken ...", "choices": ["ein Auto", "einen Kaffee", "Deutsch", "Glück"], "acceptedAnswers": ["ein Auto"], "explanation": "ein Auto parken (garer une voiture)." },
+        { "id": "2", "prompt": "studieren ...", "choices": ["Informatik", "eine Tür", "ein Auto", "ein Konzert"], "acceptedAnswers": ["Informatik"], "explanation": "Informatik studieren (étudier l'informatique)." },
+        { "id": "3", "prompt": "bezahlen ...", "choices": ["eine Eintrittskarte", "Deutsch", "Glück", "die Zeitung"], "acceptedAnswers": ["eine Eintrittskarte"], "explanation": "eine Eintrittskarte bezahlen (payer un billet d'entrée)." },
+        { "id": "4", "prompt": "trinken ...", "choices": ["einen Kaffee", "ein Museum", "ein Auto", "Informatik"], "acceptedAnswers": ["einen Kaffee"], "explanation": "einen Kaffee trinken (accusatif masculin)." },
+        { "id": "5", "prompt": "lesen ...", "choices": ["die Zeitung", "ein Konzert", "ein Auto", "Glück"], "acceptedAnswers": ["die Zeitung"], "explanation": "die Zeitung lesen (lire le journal)." },
+        { "id": "6", "prompt": "besuchen ...", "choices": ["ein Museum", "einen Kaffee", "Glück", "Deutsch"], "acceptedAnswers": ["ein Museum"], "explanation": "ein Museum besuchen (visiter un musée)." },
+        { "id": "7", "prompt": "hören ...", "choices": ["ein Konzert", "ein Auto", "eine Tür", "Informatik"], "acceptedAnswers": ["ein Konzert"], "explanation": "ein Konzert hören (écouter un concert)." },
+        { "id": "8", "prompt": "machen ...", "choices": ["einen Sprachkurs", "eine Tür", "einen Kaffee", "die Zeitung"], "acceptedAnswers": ["einen Sprachkurs"], "explanation": "einen Sprachkurs machen (ou besuchen)." },
+        { "id": "9", "prompt": "haben ...", "choices": ["Glück", "Deutsch", "ein Konzert", "Informatik"], "acceptedAnswers": ["Glück"], "explanation": "Glück haben (avoir de la chance)." },
+        { "id": "10", "prompt": "sprechen ...", "choices": ["Deutsch", "ein Auto", "einen Kaffee", "eine Tür"], "acceptedAnswers": ["Deutsch"], "explanation": "Deutsch sprechen (parler allemand)." }
+      ]
+    },
+    {
+      "id": "C13",
+      "title": "Teil C — Verben konjugieren",
+      "instruction": "Complète la conjugaison pour chaque groupe de sujets.",
+      "type": "fill_blank",
+      "grammarTip": "Pense aux verbes forts : sprechen (spricht), sehen (sieht), lesen (liest) et au modal können (kann).",
+      "items": [
+        { "id": "1", "prompt": "studieren (Informatik)\nIhr ___ / Werner und Otto ___", "acceptedAnswers": [["studiert"], ["studieren"]], "explanation": "ihr → studiert ; Werner und Otto (pluriel) → studieren." },
+        { "id": "2", "prompt": "können (gut Tennis spielen)\nMein Bruder ___ / Frau Krause ___ / Wir ___", "acceptedAnswers": [["kann"], ["kann"], ["können"]], "explanation": "singulier (er/sie) → kann ; wir → können." },
+        { "id": "3", "prompt": "sprechen (ein bisschen Deutsch)\nDu ___ / Karin ___ / Sie (Pl.) ___", "acceptedAnswers": [["sprichst"], ["spricht"], ["sprechen"]], "explanation": "sprechen (e → i) : du sprichst, Karin spricht, Sie sprechen." },
+        { "id": "4", "prompt": "sehen (den Chef morgen)\nIch ___ / Wir ___ / Sie ___", "acceptedAnswers": [["sehe"], ["sehen"], ["sehen"]], "explanation": "ich sehe, wir sehen, Sie sehen (pas de changement ici)." },
+        { "id": "5", "prompt": "lesen (einen Krimi)\nPeter und Paul ___ / Mein Bruder ___ / Ich ___", "acceptedAnswers": [["lesen"], ["liest"], ["lese"]], "explanation": "pluriel lesen ; Mein Bruder (er, e → ie) liest ; ich lese." },
+        { "id": "6", "prompt": "trinken (eine Tasse Kaffee)\nWir ___ / Ihr ___ / Martin ___", "acceptedAnswers": [["trinken"], ["trinkt"], ["trinkt"]], "explanation": "wir trinken, ihr trinkt, Martin trinkt." }
+      ]
+    },
+    {
+      "id": "C14",
+      "title": "Teil C — Bilden Sie Sätze",
+      "instruction": "Construis une phrase correcte en conjuguant le verbe (verbe en 2e position, ou 1re en question).",
+      "type": "transform",
+      "grammarTip": "En allemand, le verbe conjugué est toujours en 2e position (ou 1re dans une question oui/non).",
+      "items": [
+        { "id": "1", "prompt": "1. zeigen – das Museum – viele Kunstwerke", "acceptedAnswers": ["Das Museum zeigt viele Kunstwerke"], "explanation": "das Museum (sujet sg.) → zeigt." },
+        { "id": "2", "prompt": "2. wann – das Kartoffelmuseum – öffnen?", "acceptedAnswers": ["Wann öffnet das Kartoffelmuseum"], "explanation": "Question en W : Wann (1) + öffnet (2) + sujet (3)." },
+        { "id": "3", "prompt": "3. einen Spaziergang – machen – wir – heute", "acceptedAnswers": ["Wir machen heute einen Spaziergang", "Heute machen wir einen Spaziergang", "Einen Spaziergang machen wir heute"], "explanation": "machen (2e position) + einen Spaziergang (masculin accusatif)." },
+        { "id": "4", "prompt": "4. das Hotel – im Zentrum – liegen", "acceptedAnswers": ["Das Hotel liegt im Zentrum"], "explanation": "das Hotel → liegt ; im Zentrum (datif neutre, lieu fixe)." },
+        { "id": "5", "prompt": "5. du – haben – noch etwas Zeit?", "acceptedAnswers": ["Hast du noch etwas Zeit"], "explanation": "Question oui/non : Hast en 1re position." },
+        { "id": "6", "prompt": "6. Otto – die Erfindungen – im Deutschen Museum – bewundern", "acceptedAnswers": ["Otto bewundert im Deutschen Museum die Erfindungen", "Otto bewundert die Erfindungen im Deutschen Museum"], "explanation": "Otto → bewundert ; im Deutschen Museum (datif neutre)." }
+      ]
+    },
+    {
+      "id": "C15a",
+      "title": "Teil C — Das passende Verb (a)",
+      "instruction": "Choisis et conjugue le verbe adapté dans chaque phrase.",
+      "type": "fill_blank",
+      "wordBank": ["sehen", "machen", "besuchen", "studieren", "finden", "parken", "lesen", "kosten", "möchten"],
+      "grammarTip": "Fais attention à la majuscule en début de question et aux verbes forts (lesen → liest, sehen → siehst).",
+      "items": [
+        { "id": "1", "prompt": "1. Wann ___ du das Ägyptische Museum?", "acceptedAnswers": [["besuchst"]], "explanation": "un musée se visite (besuchen) → du besuchst." },
+        { "id": "2", "prompt": "2. ___ dein Freund in München Medizin?", "acceptedAnswers": [["Studiert"]], "explanation": "Medizin studieren → dein Freund (= er) Studiert (majuscule)." },
+        { "id": "3", "prompt": "3. Ich ___ meine Brille nicht.", "acceptedAnswers": [["finde"]], "explanation": "ich finde meine Brille nicht (je ne trouve pas mes lunettes)." },
+        { "id": "4", "prompt": "4. Wo kann ich mein Auto ___?", "acceptedAnswers": [["parken"]], "explanation": "Après kann ich, infinitif parken à la fin." },
+        { "id": "5", "prompt": "5. ___ ihr einen Kaffee?", "acceptedAnswers": [["Möchtet"]], "explanation": "ihr + möchten → Möchtet ihr." },
+        { "id": "6", "prompt": "6. ___ du die Frau dort? Sie ist meine alte Englischlehrerin.", "acceptedAnswers": [["Siehst"]], "explanation": "sehen (e → ie) avec du → Siehst du." },
+        { "id": "7", "prompt": "7. Ich ___ meine Hausaufgaben.", "acceptedAnswers": [["mache"]], "explanation": "Hausaufgaben machen → ich mache." },
+        { "id": "8", "prompt": "8. ___ du schon wieder ein Kochbuch?", "acceptedAnswers": [["Liest"]], "explanation": "lesen (e → ie) avec du → Liest du." }
+      ]
+    },
+    {
+      "id": "C15b",
+      "title": "Teil C — Das passende Verb (b)",
+      "instruction": "Choisis et conjugue le verbe adapté dans chaque phrase.",
+      "type": "fill_blank",
+      "wordBank": ["brauchen", "hören", "haben (2×)", "geben", "kennen", "öffnen", "suchen", "bezahlen", "trinken"],
+      "grammarTip": "es gibt = il y a (+ accusatif !). kennen = connaître quelqu'un ou un lieu.",
+      "items": [
+        { "id": "1", "prompt": "1. Ich ___ einen neuen Stuhl.", "acceptedAnswers": [["brauche"]], "explanation": "ich brauche einen neuen Stuhl (masculin accusatif)." },
+        { "id": "2", "prompt": "2. ___ du die Musik?", "acceptedAnswers": [["Hörst"]], "explanation": "hören → Hörst du die Musik?" },
+        { "id": "3", "prompt": "3. Wir ___ den Mann nicht.", "acceptedAnswers": [["kennen"]], "explanation": "kennen + accusatif masculin (den Mann)." },
+        { "id": "4", "prompt": "4. Kannst du bitte die Tür ___?", "acceptedAnswers": [["öffnen"]], "explanation": "Après Kannst du, infinitif öffnen à la fin." },
+        { "id": "5", "prompt": "5. ___ du deinen Schlüssel? Hier ist er.", "acceptedAnswers": [["Suchst"]], "explanation": "suchen → Suchst du deinen Schlüssel?" },
+        { "id": "6", "prompt": "6. Marie ___ einen Tee.", "acceptedAnswers": [["trinkt"]], "explanation": "trinken → Marie trinkt einen Tee." },
+        { "id": "7", "prompt": "7. Ich ___ leider keine Zeit.", "acceptedAnswers": [["habe"]], "explanation": "Zeit haben → ich habe leider keine Zeit." },
+        { "id": "8", "prompt": "8. Guten Morgen! Wo ___ es hier billige Radios?", "acceptedAnswers": [["gibt"]], "explanation": "Expression figée : Wo gibt es ... ? (où y a-t-il ... ?)." },
+        { "id": "9", "prompt": "9. ___ du die Eintrittskarte für das Museum?", "acceptedAnswers": [["Bezahlst", "Hast"]], "explanation": "bezahlen (ou haben) : Bezahlst du die Eintrittskarte?" },
+        { "id": "10", "prompt": "10. ___ du einen neuen Fernseher?", "acceptedAnswers": [["Hast", "Brauchst"]], "explanation": "haben (ou brauchen) : Hast du einen neuen Fernseher?" }
+      ]
+    },
+    {
+      "id": "C16",
+      "title": "Teil C — Fragen mit möchte(n)",
+      "instruction": "Forme des questions avec möchte(n) en respectant la place du verbe et de l'infinitif.",
+      "type": "transform",
+      "grammarTip": "Dans une question avec möchten : möchte(n) est en 1re position, et l'autre verbe (s'il y en a un) va à l'infinitif tout à la fin.",
+      "items": [
+        { "id": "1", "prompt": "1. noch – eine Tasse Kaffee – du", "acceptedAnswers": ["Möchtest du noch eine Tasse Kaffee"], "explanation": "du → Möchtest ; eine Tasse Kaffee (féminin accusatif)." },
+        { "id": "2", "prompt": "2. heute – ihr – besuchen – das Kartoffelmuseum", "acceptedAnswers": ["Möchtet ihr heute das Kartoffelmuseum besuchen", "Möchtet ihr das Kartoffelmuseum heute besuchen"], "explanation": "ihr → Möchtet ; besuchen (infinitif) tout à la fin." },
+        { "id": "3", "prompt": "3. am Wochenende – fahren – Sie – nach München", "acceptedAnswers": ["Möchten Sie am Wochenende nach München fahren"], "explanation": "Sie → Möchten ; fahren (infinitif) tout à la fin." },
+        { "id": "4", "prompt": "4. einen neuen Computer – du", "acceptedAnswers": ["Möchtest du einen neuen Computer"], "explanation": "einen neuen Computer (masculin accusatif)." },
+        { "id": "5", "prompt": "5. klassische Musik – du – hören – jetzt", "acceptedAnswers": ["Möchtest du jetzt klassische Musik hören", "Möchtest du klassische Musik jetzt hören"], "explanation": "du → Möchtest ; hören (infinitif) tout à la fin." }
+      ]
+    },
+    {
+      "id": "C18",
+      "title": "Teil C — Temporale Präpositionen (am / um / von / bis)",
+      "instruction": "Complète avec la bonne préposition temporelle.",
+      "type": "fill_blank",
+      "wordBank": ["am", "um", "von", "bis"],
+      "grammarTip": "am + jour/week-end (am Montag, am Wochenende), um + heure précise (um 9 Uhr), von ... bis = de ... à (durée).",
+      "items": [
+        { "id": "1", "prompt": "1. Der Park schließt ___ neun Uhr abends.", "acceptedAnswers": [["um"]], "explanation": "Heure précise → um." },
+        { "id": "2", "prompt": "2. Arbeiten Sie auch ___ siebzehn Uhr?", "acceptedAnswers": [["bis", "um"]], "explanation": "bis siebzehn Uhr (jusqu'à 17 h) ou um siebzehn Uhr (à 17 h)." },
+        { "id": "3", "prompt": "3. Das Kartoffelmuseum hat ___ 10.00 Uhr ___ 18 Uhr geöffnet.", "acceptedAnswers": [["von"], ["bis"]], "explanation": "Plage horaire → von ... bis ..." },
+        { "id": "4", "prompt": "4. Das Museum hat ___ Montag nicht geöffnet.", "acceptedAnswers": [["am"]], "explanation": "Jour de la semaine → am Montag." },
+        { "id": "5", "prompt": "5. Unsere Mitarbeiter arbeiten täglich ___ 9.00 Uhr ___ 17.50 Uhr.", "acceptedAnswers": [["von"], ["bis"]], "explanation": "Plage horaire → von ... bis ..." },
+        { "id": "6", "prompt": "6. ___ Wochenende ist niemand im Büro.", "acceptedAnswers": [["Am"]], "explanation": "Expression figée : Am Wochenende (majuscule)." },
+        { "id": "7", "prompt": "7. Das Museum schließt ___ 19.00 Uhr.", "acceptedAnswers": [["um"]], "explanation": "Heure précise → um 19.00 Uhr." }
+      ]
+    },
+    {
+      "id": "C19",
+      "title": "Teil C — Präpositionen (mit / ohne / vom / im / nach)",
+      "instruction": "Complète chaque phrase avec la bonne préposition.",
+      "type": "fill_blank",
+      "wordBank": ["mit", "ohne", "vom", "im", "nach"],
+      "grammarTip": "nach = direction vers une ville ; im (in dem) = lieu fixe (datif) ; vom (von dem) = à partir de / éloigné de ; mit (+ datif) / ohne (+ accusatif).",
+      "items": [
+        { "id": "1", "prompt": "1. Fahrt ihr auch ___ München?", "acceptedAnswers": [["nach"]], "explanation": "Direction vers une ville → nach München." },
+        { "id": "2", "prompt": "2. Unser Hotel liegt ___ Stadtzentrum.", "acceptedAnswers": [["im"]], "explanation": "Lieu fixe (das Stadtzentrum, datif) → im." },
+        { "id": "3", "prompt": "3. Das Museum ist nur wenige Minuten ___ Stadtzentrum entfernt.", "acceptedAnswers": [["vom"]], "explanation": "von dem Stadtzentrum → vom (datif neutre)." },
+        { "id": "4", "prompt": "4. ___ Deutschen Museum kann man viele technische Erfindungen bewundern.", "acceptedAnswers": [["Im"]], "explanation": "Lieu fixe (das Deutsche Museum, datif) → Im." },
+        { "id": "5", "prompt": "5. Unser Hotelzimmer kostet 80 Euro ___ Frühstück.", "acceptedAnswers": [["mit", "ohne"]], "explanation": "mit Frühstück (avec petit-déjeuner) ou ohne Frühstück (sans)." },
+        { "id": "6", "prompt": "6. Wir gehen am Nachmittag ___ Englischen Garten spazieren.", "acceptedAnswers": [["im"]], "explanation": "Lieu fixe (der Englische Garten, datif) → im." },
+        { "id": "7", "prompt": "7. Der Drucker steht ___ Büro.", "acceptedAnswers": [["im"]], "explanation": "Lieu fixe (das Büro, datif) → im." },
+        { "id": "8", "prompt": "8. Fahren Sie morgen ___ Berlin?", "acceptedAnswers": [["nach"]], "explanation": "Direction vers une ville → nach Berlin." }
+      ]
+    },
+    {
+      "id": "C20",
+      "title": "Teil C — Zeitangaben ordnen",
+      "instruction": "Remets les expressions temporelles dans l'ordre chronologique.",
+      "type": "reorder",
+      "grammarTip": "Les jours et moments de la journée prennent tous der (sauf die Nacht et das Jahr).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Les jours de la semaine (du lundi au dimanche) :",
+          "tokens": ["Mittwoch", "Freitag", "Montag", "Sonntag", "Dienstag", "Samstag", "Donnerstag"],
+          "acceptedAnswers": ["Montag Dienstag Mittwoch Donnerstag Freitag Samstag Sonntag"],
+          "explanation": "Lundi → Dimanche : Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag."
+        },
+        {
+          "id": "2",
+          "prompt": "Les moments de la journée (du matin à la nuit) :",
+          "tokens": ["der Abend", "der Morgen", "die Nacht", "der Nachmittag", "der Vormittag", "der Mittag"],
+          "acceptedAnswers": ["der Morgen der Vormittag der Mittag der Nachmittag der Abend die Nacht"],
+          "explanation": "Du matin à la nuit : der Morgen → der Vormittag → der Mittag → der Nachmittag → der Abend → die Nacht."
+        },
+        {
+          "id": "3",
+          "prompt": "D'avant-hier à après-demain :",
+          "tokens": ["morgen", "vorgestern", "übermorgen", "heute", "gestern"],
+          "acceptedAnswers": ["vorgestern gestern heute morgen übermorgen"],
+          "explanation": "vorgestern (avant-hier) → gestern (hier) → heute (aujourd'hui) → morgen (demain) → übermorgen (après-demain)."
+        }
+      ]
+    },
+    {
+      "id": "D1",
+      "title": "Teil D — Wichtige Redemittel (Rückblick FR → DE)",
+      "instruction": "Traduis ces phrases utiles pour l'hôtel et les visites en allemand.",
+      "type": "transform",
+      "grammarTip": "Pense aux majuscules sur les noms et à l'accusatif après haben, brauchen, möchten et nehmen.",
+      "items": [
+        { "id": "1", "prompt": "1. Avez-vous encore une chambre libre ?", "acceptedAnswers": ["Haben Sie noch ein Zimmer frei"], "explanation": "ein Zimmer est neutre accusatif." },
+        { "id": "2", "prompt": "2. Nous aimerions une chambre double.", "acceptedAnswers": ["Wir möchten gerne ein Doppelzimmer", "Wir möchten gern ein Doppelzimmer", "Wir möchten ein Doppelzimmer"], "explanation": "das Doppelzimmer est neutre accusatif." },
+        { "id": "3", "prompt": "3. Combien de temps souhaitez-vous rester ?", "acceptedAnswers": ["Wie lange möchten Sie bleiben"], "explanation": "Avec möchten, bleiben (infinitif) va tout à la fin." },
+        { "id": "4", "prompt": "4. Combien coûte une chambre double ?", "acceptedAnswers": ["Wie viel kostet ein Doppelzimmer", "Was kostet ein Doppelzimmer"], "explanation": "ein Doppelzimmer (neutre nominatif)." },
+        { "id": "5", "prompt": "5. Est-ce que la chambre a une télévision ?", "acceptedAnswers": ["Hat das Zimmer einen Fernseher"], "explanation": "der Fernseher est masculin accusatif → einen Fernseher." },
+        { "id": "6", "prompt": "6. Nous prenons la chambre.", "acceptedAnswers": ["Wir nehmen das Zimmer"], "explanation": "nehmen + accusatif (das Zimmer)." },
+        { "id": "7", "prompt": "7. Payez-vous par carte de crédit ?", "acceptedAnswers": ["Zahlen Sie mit Kreditkarte", "Bezahlen Sie mit Kreditkarte"], "explanation": "mit Kreditkarte (sans article)." },
+        { "id": "8", "prompt": "8. Nous payons en espèces.", "acceptedAnswers": ["Wir zahlen bar", "Wir bezahlen bar"], "explanation": "bar zahlen = payer en espèces." },
+        { "id": "9", "prompt": "9. J'ai un problème.", "acceptedAnswers": ["Ich habe ein Problem"], "explanation": "das Problem est neutre accusatif." },
+        { "id": "10", "prompt": "10. J'ai besoin de nouvelles serviettes.", "acceptedAnswers": ["Ich brauche neue Handtücher"], "explanation": "neue Handtücher (pluriel accusatif sans article → -e)." },
+        { "id": "11", "prompt": "11. Quand ouvre et ferme le musée ?", "acceptedAnswers": ["Wann öffnet und schließt das Museum"], "explanation": "das Museum (sujet singulier)." },
+        { "id": "12", "prompt": "12. L'entrée est gratuite.", "acceptedAnswers": ["Der Eintritt ist frei"], "explanation": "der Eintritt (masculin nominatif)." }
+      ]
+    }
+  ]
+}

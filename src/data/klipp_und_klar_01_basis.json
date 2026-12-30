@@ -1,0 +1,456 @@
+{
+  "bookId": "klipp_und_klar",
+  "bookTitle": "Klipp und Klar — Übungsgrammatik",
+  "chapterId": "schritte_01_03",
+  "title": "Schritte 1–3 : Erste Sätze, Fragen & Präsens",
+  "verifiedByHuman": false,
+  "exercises": [
+    {
+      "id": "S1-1",
+      "title": "Schritt 1 — Position 2 : Aussagesätze bauen",
+      "instruction": "Remets les blocs dans le bon ordre pour former une phrase déclarative (le verbe conjugué est TOUJOURS en 2e position).",
+      "type": "reorder",
+      "grammarTip": "Règle n°1 en allemand : dans une phrase affirmative, le verbe conjugué occupe toujours la 2e position.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Construis la phrase :",
+          "tokens": ["aus Deutschland", "komme", "Ich"],
+          "acceptedAnswers": ["Ich komme aus Deutschland"],
+          "explanation": "Ich (1) + komme (2) + aus Deutschland (3)."
+        },
+        {
+          "id": "2",
+          "prompt": "Construis la phrase :",
+          "tokens": ["in Berlin", "Wir", "wohnen"],
+          "acceptedAnswers": ["Wir wohnen in Berlin"],
+          "explanation": "Wir (1) + wohnen (2) + in Berlin (3)."
+        },
+        {
+          "id": "3",
+          "prompt": "Construis la phrase :",
+          "tokens": ["Deutsch", "Er", "lernt"],
+          "acceptedAnswers": ["Er lernt Deutsch"],
+          "explanation": "Er (1) + lernt (2) + Deutsch (3)."
+        },
+        {
+          "id": "4",
+          "prompt": "Construis la phrase (avec « Heute » en 1re position) :",
+          "tokens": ["regnet", "es", "Heute"],
+          "acceptedAnswers": ["Heute regnet es", "Es regnet heute"],
+          "explanation": "Quand Heute est en 1re position, le verbe regnet reste en 2e position et le sujet es passe en 3e."
+        },
+        {
+          "id": "5",
+          "prompt": "Construis la phrase (avec « Morgen » en 1re position) :",
+          "tokens": ["wir", "Morgen", "nach München", "fahren"],
+          "acceptedAnswers": ["Morgen fahren wir nach München", "Wir fahren morgen nach München"],
+          "explanation": "Morgen (1) + fahren (2) + wir (3) + nach München (4) : inversion sujet-verbe obligatoire."
+        }
+      ]
+    },
+    {
+      "id": "S1-2",
+      "title": "Schritt 1 — Satzbau : Zeit- oder Ortsangabe am Anfang",
+      "instruction": "Construis des phrases correctes avec le complément de temps ou de lieu en 1re position (attention à l'inversion !).",
+      "type": "reorder",
+      "grammarTip": "En allemand, quand on met le temps ou le lieu en 1re position, le verbe conjugué NE bouge PAS de la 2e position : le sujet passe juste derrière lui.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Construis la phrase :",
+          "tokens": ["zu Hause", "ich", "Heute", "arbeite"],
+          "acceptedAnswers": ["Heute arbeite ich zu Hause", "Ich arbeite heute zu Hause"],
+          "explanation": "Heute (1) + arbeite (2) + ich (3) + zu Hause (4)."
+        },
+        {
+          "id": "2",
+          "prompt": "Construis la phrase :",
+          "tokens": ["der Kurs", "Am Montag", "beginnt"],
+          "acceptedAnswers": ["Am Montag beginnt der Kurs", "Der Kurs beginnt am Montag"],
+          "explanation": "Am Montag (1) + beginnt (2) + der Kurs (3, nominatif masculin)."
+        },
+        {
+          "id": "3",
+          "prompt": "Construis la phrase :",
+          "tokens": ["viele Studenten", "In München", "wohnen"],
+          "acceptedAnswers": ["In München wohnen viele Studenten", "Viele Studenten wohnen in München"],
+          "explanation": "In München (1) + wohnen (2) + viele Studenten (3)."
+        },
+        {
+          "id": "4",
+          "prompt": "Construis la phrase :",
+          "tokens": ["ab", "der Zug", "Um 8.00 Uhr", "fährt"],
+          "acceptedAnswers": ["Um 8.00 Uhr fährt der Zug ab", "Der Zug fährt um 8.00 Uhr ab"],
+          "explanation": "fährt (2) + sujet der Zug (3) + préfixe séparable ab tout à la fin."
+        },
+        {
+          "id": "5",
+          "prompt": "Construis la phrase :",
+          "tokens": ["Fußball", "wir", "Am Wochenende", "spielen"],
+          "acceptedAnswers": ["Am Wochenende spielen wir Fußball", "Wir spielen am Wochenende Fußball"],
+          "explanation": "Am Wochenende (1) + spielen (2) + wir (3) + Fußball (4)."
+        }
+      ]
+    },
+    {
+      "id": "S1-3",
+      "title": "Schritt 1 — Wo steht das Verb?",
+      "instruction": "Choisis la phrase dont l'ordre des mots est correct en allemand.",
+      "type": "choice",
+      "grammarTip": "En allemand, il ne peut jamais y avoir deux éléments (comme Heute + ich) avant le verbe conjugué !",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Quelle phrase est correcte ?",
+          "choices": ["Heute gehe ich ins Kino.", "Heute ich gehe ins Kino."],
+          "acceptedAnswers": ["Heute gehe ich ins Kino."],
+          "explanation": "gehe doit impérativement être en 2e position (après Heute)."
+        },
+        {
+          "id": "2",
+          "prompt": "Quelle phrase est correcte ?",
+          "choices": ["Am Freitag ich komme nach Hause.", "Am Freitag komme ich nach Hause."],
+          "acceptedAnswers": ["Am Freitag komme ich nach Hause."],
+          "explanation": "Am Freitag compte comme une seule position (1) → komme (2) + ich (3)."
+        },
+        {
+          "id": "3",
+          "prompt": "Quelle phrase est correcte ?",
+          "choices": ["In Berlin wohnt meine Schwester.", "In Berlin meine Schwester wohnt."],
+          "acceptedAnswers": ["In Berlin wohnt meine Schwester."],
+          "explanation": "In Berlin (1) + wohnt (2) + meine Schwester (3, féminin nominatif)."
+        },
+        {
+          "id": "4",
+          "prompt": "Quelle phrase est correcte ?",
+          "choices": ["Morgen wir fahren nach Rom.", "Morgen fahren wir nach Rom."],
+          "acceptedAnswers": ["Morgen fahren wir nach Rom."],
+          "explanation": "Pas de sujet entre Morgen et fahren : le verbe reste en 2e position."
+        }
+      ]
+    },
+    {
+      "id": "S2-1",
+      "title": "Schritt 2 — Ja/Nein-Fragen bilden",
+      "instruction": "Transforme chaque affirmation en question fermée (oui/non) en mettant le verbe conjugué en 1re position.",
+      "type": "transform",
+      "grammarTip": "Dans une question oui/non, le verbe conjugué passe en 1re position, juste avant le sujet.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Sie kommen aus der Schweiz.",
+          "acceptedAnswers": ["Kommen Sie aus der Schweiz"],
+          "explanation": "Le verbe Kommen passe en 1re position (majuscule) ; aus + datif féminin (der Schweiz)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Er wohnt in Wien.",
+          "acceptedAnswers": ["Wohnt er in Wien"],
+          "explanation": "Wohnt (1) + er (2) + in Wien (3)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Du lernst Deutsch.",
+          "acceptedAnswers": ["Lernst du Deutsch"],
+          "explanation": "Lernst (1) + du (2) + Deutsch (3)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Ihr fahrt nach Hamburg.",
+          "acceptedAnswers": ["Fahrt ihr nach Hamburg"],
+          "explanation": "Fahrt (1) + ihr (2) + nach Hamburg (3)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Das Buch ist interessant.",
+          "acceptedAnswers": ["Ist das Buch interessant"],
+          "explanation": "Ist (1) + das Buch (2, neutre nominatif) + interessant (3)."
+        }
+      ]
+    },
+    {
+      "id": "S2-2",
+      "title": "Schritt 2 — W-Fragen ergänzen",
+      "instruction": "Complète chaque question avec le bon mot interrogatif de la banque de mots.",
+      "type": "fill_blank",
+      "wordBank": ["Wer", "Was", "Wo", "Wohin", "Woher", "Wann", "Wie", "Warum"],
+      "grammarTip": "Wo = où (fixe), Wohin = où (direction), Woher = d'où (origine), Wann = quand, Wer = qui, Was = quoi, Wie = comment, Warum = pourquoi.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. ___ heißt du? – Peter.",
+          "acceptedAnswers": [["Wie"]],
+          "explanation": "En allemand, pour demander un nom on dit Wie heißt du? (litt. comment t'appelles-tu ?)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. ___ kommst du? – Aus Frankreich.",
+          "acceptedAnswers": [["Woher"]],
+          "explanation": "aus Frankreich indique l'origine → Woher."
+        },
+        {
+          "id": "3",
+          "prompt": "3. ___ wohnst du? – In Lyon.",
+          "acceptedAnswers": [["Wo"]],
+          "explanation": "in Lyon indique un lieu fixe → Wo."
+        },
+        {
+          "id": "4",
+          "prompt": "4. ___ fährst du? – Nach Berlin.",
+          "acceptedAnswers": [["Wohin"]],
+          "explanation": "nach Berlin indique une destination/direction → Wohin."
+        },
+        {
+          "id": "5",
+          "prompt": "5. ___ beginnt der Kurs? – Um 9.00 Uhr.",
+          "acceptedAnswers": [["Wann"]],
+          "explanation": "um 9.00 Uhr indique un moment → Wann."
+        },
+        {
+          "id": "6",
+          "prompt": "6. ___ ist das? – Das ist mein Bruder.",
+          "acceptedAnswers": [["Wer"]],
+          "explanation": "mein Bruder est une personne sujet (nominatif) → Wer."
+        },
+        {
+          "id": "7",
+          "prompt": "7. ___ machst du? – Ich lerne Deutsch.",
+          "acceptedAnswers": [["Was"]],
+          "explanation": "On demande une action / une chose → Was."
+        },
+        {
+          "id": "8",
+          "prompt": "8. ___ lernst du Deutsch? – Ich arbeite in Deutschland.",
+          "acceptedAnswers": [["Warum"]],
+          "explanation": "La réponse donne une raison/cause → Warum."
+        }
+      ]
+    },
+    {
+      "id": "S2-3",
+      "title": "Schritt 2 — Fragesätze richtig ordnen",
+      "instruction": "Remets les blocs dans l'ordre pour former des questions correctes.",
+      "type": "reorder",
+      "grammarTip": "W-Frage : mot en W (1) + verbe conjugué (2) + sujet (3). Ja/Nein-Frage : verbe conjugué (1) + sujet (2).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Construis la question :",
+          "tokens": ["Sie", "kommen", "Woher"],
+          "acceptedAnswers": ["Woher kommen Sie"],
+          "explanation": "Woher (1) + kommen (2) + Sie (3)."
+        },
+        {
+          "id": "2",
+          "prompt": "Construis la question :",
+          "tokens": ["nach Berlin", "der Zug", "Wann", "fährt"],
+          "acceptedAnswers": ["Wann fährt der Zug nach Berlin"],
+          "explanation": "Wann (1) + fährt (2) + der Zug (3) + nach Berlin (4)."
+        },
+        {
+          "id": "3",
+          "prompt": "Construis la question :",
+          "tokens": ["Deutsch", "Sie", "Sprechen", "gut"],
+          "acceptedAnswers": ["Sprechen Sie gut Deutsch"],
+          "explanation": "Question oui/non : le verbe Sprechen est en 1re position."
+        },
+        {
+          "id": "4",
+          "prompt": "Construis la question :",
+          "tokens": ["am Wochenende", "du", "machst", "Was"],
+          "acceptedAnswers": ["Was machst du am Wochenende"],
+          "explanation": "Was (1) + machst (2) + du (3) + am Wochenende (4)."
+        }
+      ]
+    },
+    {
+      "id": "S3-2",
+      "title": "Schritt 3 — Wir gehen los – und ihr?",
+      "instruction": "Choisis et conjugue les verbes adaptés de la banque de mots.",
+      "type": "fill_blank",
+      "wordBank": ["gehen", "arbeiten", "sehen", "machen", "spielen", "kommen", "wohnen", "fahren"],
+      "grammarTip": "Terminaisons du présent : ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. He Peter, wohin gehst du? – Ich ___ jetzt nach Hause.",
+          "acceptedAnswers": [["gehe"]],
+          "explanation": "ich + gehen → gehe."
+        },
+        {
+          "id": "2",
+          "prompt": "2. ___ Sie? – Ja, das ___ Sie doch!",
+          "acceptedAnswers": [["Arbeiten"], ["sehen"]],
+          "explanation": "Sie + arbeiten → Arbeiten (majuscule) ; Sie + sehen → sehen."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Klaus und Markus, was ___ ihr? – Ruhe! Wir ___ Schach.",
+          "acceptedAnswers": [["macht"], ["spielen"]],
+          "explanation": "ihr + machen → macht ; wir + spielen → spielen."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Da ___ Markus. Er ___ in Berlin.",
+          "acceptedAnswers": [["kommt"], ["wohnt"]],
+          "explanation": "Markus (= er) + kommen → kommt ; er + wohnen → wohnt."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Wann ___ wir endlich los? Und wann ___ der Zug in Graz an?",
+          "acceptedAnswers": [["fahren"], ["kommt"]],
+          "explanation": "losfahren : wir fahren (los) ; ankommen : der Zug (= er) kommt (an)."
+        }
+      ]
+    },
+    {
+      "id": "S3-3",
+      "title": "Schritt 3 — Einladung zum Essen (Verben & Pronomen)",
+      "instruction": "Complète le dialogue avec les verbes conjugués (fahren, machen, kochen, essen, kommen, trinken) et les pronoms manquants.",
+      "type": "fill_blank",
+      "grammarTip": "Fais bien attention au pronom sujet : wir → -en, ihr → -t, er/sie (sg.) → -t.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Katharina, Thomas, kommt ihr mit? Wir ___ nach Hause. (fahren)",
+          "acceptedAnswers": [["fahren"]],
+          "explanation": "wir + fahren → fahren."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Was ___ ___ denn da? (machen + pronom)",
+          "acceptedAnswers": [["macht"], ["ihr"]],
+          "explanation": "Question posée à Katharina et Thomas (= ihr) → macht ihr."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Wir ___ und dann ___ ___. (kochen / essen + pronom)",
+          "acceptedAnswers": [["kochen"], ["essen"], ["wir"]],
+          "explanation": "wir kochen, und dann essen wir (inversion après dann !)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Prima! ___ ___ gleich. Klaus, ___ ___? Oder ___ Maria? (kommen + kochen)",
+          "acceptedAnswers": [["Wir"], ["kommen"], ["kochst"], ["du"], ["kocht"]],
+          "explanation": "Wir kommen ; Klaus (= du) kochst du ; Maria (= sie sg.) kocht."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Klaus kocht. Was ___ ___? (trinken + pronom)",
+          "acceptedAnswers": [["trinkt"], ["ihr"]],
+          "explanation": "Question posée à Katharina et Thomas (= ihr) → trinkt ihr."
+        },
+        {
+          "id": "6",
+          "prompt": "6. ___ ___ gerne Saft. (pronom + trinken)",
+          "acceptedAnswers": [["Wir"], ["trinken"]],
+          "explanation": "Réponse de Katharina et Thomas → Wir trinken."
+        }
+      ]
+    },
+    {
+      "id": "S3-4",
+      "title": "Schritt 3 — Fragen Sie Freunde (Sie → du / ihr)",
+      "instruction": "Reformule chaque question polie (Sie) à la forme familière indiquée (du ou ihr).",
+      "type": "transform",
+      "grammarTip": "Sie (poli) devient du au singulier (-st) ou ihr au pluriel (-t).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Wann stehen Sie normalerweise auf? (Singular → du)",
+          "acceptedAnswers": ["Wann stehst du normalerweise auf"],
+          "explanation": "aufstehen est séparable : du stehst ... auf."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Was machen Sie morgens? (Plural → ihr)",
+          "acceptedAnswers": ["Was macht ihr morgens"],
+          "explanation": "ihr + machen → macht ihr."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Was spielen Sie gerne? (Plural → ihr)",
+          "acceptedAnswers": ["Was spielt ihr gerne", "Was spielt ihr gern"],
+          "explanation": "ihr + spielen → spielt ihr (gern/gerne sont tous deux corrects)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Wo wohnen Sie zur Zeit? (Singular → du)",
+          "acceptedAnswers": ["Wo wohnst du zur Zeit"],
+          "explanation": "du + wohnen → wohnst du."
+        }
+      ]
+    },
+    {
+      "id": "S3-5",
+      "title": "Schritt 3 — „er“, „sie“ oder „es“?",
+      "instruction": "Choisis le bon pronom personnel pour remplacer le sujet.",
+      "type": "choice",
+      "grammarTip": "der → er, die (féminin ou pluriel) → sie, das → es.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Klaus spielt nicht, ___ arbeitet.",
+          "choices": ["er", "sie", "es"],
+          "acceptedAnswers": ["er"],
+          "explanation": "Klaus est masculin singulier → er."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Die Arbeit macht Spaß, aber ___ ist anstrengend.",
+          "choices": ["er", "sie", "es"],
+          "acceptedAnswers": ["sie"],
+          "explanation": "die Arbeit est féminin singulier → sie."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Herr Fischer und Herr Bauer fahren heute nach Nürnberg. ___ arbeiten dort.",
+          "choices": ["Er", "Sie", "Es"],
+          "acceptedAnswers": ["Sie"],
+          "explanation": "Deux personnes = pluriel → sie (majuscule en début de phrase : Sie)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Da kommt der Zug! ___ fährt weiter nach Hamburg.",
+          "choices": ["Er", "Sie", "Es"],
+          "acceptedAnswers": ["Er"],
+          "explanation": "der Zug (le train) est masculin → Er."
+        }
+      ]
+    },
+    {
+      "id": "S3-6",
+      "title": "Schritt 3 — „Sie“ oder „sie“?",
+      "instruction": "Complète avec le verbe conjugué et le pronom (sie = elle/ils/elles ou Sie = vous de politesse avec majuscule !).",
+      "type": "fill_blank",
+      "grammarTip": "sie (minuscule) = elle (verbe -t) ou ils/elles (verbe -en). Sie (majuscule) = vous de politesse (verbe -en).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Da kommen Karin und Thomas. Was ___ ___? (machen)",
+          "acceptedAnswers": [["machen"], ["sie"]],
+          "explanation": "Karin et Thomas = ils (3e pluriel) → machen sie (minuscule)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Ah, guten Tag Frau Müller. ___ ___ mit? Wir gehen in die Kantine. (kommen)",
+          "acceptedAnswers": [["Kommen"], ["Sie"]],
+          "explanation": "On s'adresse poliment à Frau Müller → Kommen Sie (majuscule obligatoire)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Claudia arbeitet, ___ ___ nicht mit. (kommen)",
+          "acceptedAnswers": [["sie"], ["kommt"]],
+          "explanation": "Claudia = elle (3e singulier) → sie kommt."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Guten Abend, Herr Weber und Frau Weber, ___ ___ ins Zentrum? – Ja natürlich, ___ ___ ein! (fahren / einsteigen)",
+          "acceptedAnswers": [["fahren"], ["Sie"], ["steigen"], ["Sie"]],
+          "explanation": "Forme polie (Sie) dans la question et la réponse ; einsteigen est séparable (steigen Sie ein)."
+        }
+      ]
+    }
+  ]
+}

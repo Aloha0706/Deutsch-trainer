@@ -1,0 +1,746 @@
+{
+  "bookId": "klipp_und_klar",
+  "bookTitle": "Klipp und Klar — Übungsgrammatik",
+  "chapterId": "schritte_12_15",
+  "title": "Schritte 12–15 : Déclinaisons (Nominativ, Akkusativ, Dativ)",
+  "verifiedByHuman": false,
+  "exercises": [
+    {
+      "id": "S12-1",
+      "title": "Schritt 12 — Was? (ein / eine / einen)",
+      "instruction": "Complète la réponse avec le bon article indéfini à l'accusatif (ein, eine ou einen) et le nom entre parenthèses.",
+      "type": "fill_blank",
+      "grammarTip": "Rappel accusatif (COD) : seul le MASCULIN change → der → den, ein → einen. Féminin (eine), neutre (ein) et pluriel ne changent pas.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Was isst du? (Apfel) → ___ Apfel.",
+          "acceptedAnswers": [["Einen", "einen"]],
+          "explanation": "der Apfel est masculin et COD de essen → accusatif masculin : einen Apfel."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Was isst du? (Banane) → ___ Banane.",
+          "acceptedAnswers": [["Eine", "eine"]],
+          "explanation": "die Banane est féminin : à l'accusatif, eine ne change pas."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Was kauft Herr Maier? (Haus) → ___ Haus.",
+          "acceptedAnswers": [["Ein", "ein"]],
+          "explanation": "das Haus est neutre : à l'accusatif, ein ne change pas."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Was sucht Frau Berg? (Bleistift) → ___ Bleistift.",
+          "acceptedAnswers": [["Einen", "einen"]],
+          "explanation": "der Bleistift est masculin et COD de suchen → einen Bleistift."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Was sucht Frau Berg? (Tasche) → ___ Tasche.",
+          "acceptedAnswers": [["Eine", "eine"]],
+          "explanation": "die Tasche est féminin : accusatif eine."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Was kauft sie? (Lampe) → ___ Lampe.",
+          "acceptedAnswers": [["Eine", "eine"]],
+          "explanation": "die Lampe est féminin : accusatif eine."
+        },
+        {
+          "id": "7",
+          "prompt": "7. Was kauft er? (Wagen) → ___ Wagen.",
+          "acceptedAnswers": [["Einen", "einen"]],
+          "explanation": "der Wagen (la voiture) est masculin et COD → einen Wagen."
+        }
+      ]
+    },
+    {
+      "id": "S12-2",
+      "title": "Schritt 12 — Ich habe keinen ... (kein / keine / keinen)",
+      "instruction": "Réponds négativement en utilisant kein, keine ou keinen à l'accusatif.",
+      "type": "fill_blank",
+      "grammarTip": "haben est toujours suivi de l'accusatif : masculin → keinen, féminin → keine, neutre → kein, pluriel → keine.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Hast du eine Wohnung? – Nein, ich habe ___ Wohnung.",
+          "acceptedAnswers": [["keine"]],
+          "explanation": "die Wohnung est féminin → keine Wohnung."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Hast du einen Computer? – Nein, ich habe ___ Computer.",
+          "acceptedAnswers": [["keinen"]],
+          "explanation": "der Computer est masculin et COD de haben → keinen Computer."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Hast du ein Handy? – Nein, ich habe ___ Handy.",
+          "acceptedAnswers": [["kein"]],
+          "explanation": "das Handy est neutre → kein Handy."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Hast du Freunde? – Nein, ich habe ___ Freunde.",
+          "acceptedAnswers": [["keine"]],
+          "explanation": "die Freunde est au pluriel → keine Freunde."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Hast du einen Fernseher? – Nein, ich habe ___ Fernseher.",
+          "acceptedAnswers": [["keinen"]],
+          "explanation": "der Fernseher est masculin et COD de haben → keinen Fernseher."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Hast du ein Fahrrad? – Nein, ich habe ___ Fahrrad.",
+          "acceptedAnswers": [["kein"]],
+          "explanation": "das Fahrrad est neutre → kein Fahrrad."
+        }
+      ]
+    },
+    {
+      "id": "S12-3",
+      "title": "Schritt 12 — Ein oder keinen ? (Nominativ vs Akkusativ)",
+      "instruction": "Complète chaque phrase avec ein / eine / einen ou kein / keine / keinen.",
+      "type": "fill_blank",
+      "grammarTip": "Après sein (Das ist ...), c'est toujours le NOMINATIF (ein / eine / ein). Après haben / brauchen / kaufen / suchen, c'est l'ACCUSATIF (einen / eine / ein).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Ist das ___ Apfel? – Nein, das ist ___ Birne.",
+          "acceptedAnswers": [["ein"], ["eine"]],
+          "explanation": "Après sein (Ist das / das ist), on reste au nominatif : der Apfel → ein, die Birne → eine."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Haben Sie ___ Hund? – Nein, ich habe ___ Katze.",
+          "acceptedAnswers": [["einen"], ["eine"]],
+          "explanation": "haben + accusatif : der Hund (masculin) → einen, die Katze (féminin) → eine."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Brauchen Sie ___ Kugelschreiber? – Nein, ich brauche ___ Bleistift.",
+          "acceptedAnswers": [["einen"], ["einen"]],
+          "explanation": "brauchen + accusatif : der Kugelschreiber et der Bleistift sont tous deux masculins → einen."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Kaufen Sie ___ Radio? – Nein, ich kaufe ___ Fernseher.",
+          "acceptedAnswers": [["ein"], ["einen"]],
+          "explanation": "kaufen + accusatif : das Radio (neutre → ein), der Fernseher (masculin → einen)."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Ist das ___ Lehrer? – Nein, das ist ___ Arzt.",
+          "acceptedAnswers": [["ein"], ["ein"]],
+          "explanation": "Après sein → nominatif masculin : ein Lehrer, ein Arzt."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Suchen Sie ___ Parkplatz? – Ja, ich suche ___ Parkplatz.",
+          "acceptedAnswers": [["einen"], ["einen"]],
+          "explanation": "suchen + accusatif : der Parkplatz est masculin → einen."
+        }
+      ]
+    },
+    {
+      "id": "S12-4",
+      "title": "Schritt 12 — Was ist richtig? (ein / einen / eine)",
+      "instruction": "Choisis la forme correcte selon la fonction du nom (sujet = nominatif, COD = accusatif).",
+      "type": "choice",
+      "grammarTip": "Pose la question : « Qui / Qu'est-ce qui fait l'action ? » (Nominatif) vs « Qui / Quoi ? » (Accusatif).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Da kommt ___ Mann.",
+          "choices": ["ein", "einen", "eine"],
+          "acceptedAnswers": ["ein"],
+          "explanation": "der Mann est le sujet de kommt → nominatif masculin : ein Mann."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Ich sehe ___ Mann.",
+          "choices": ["ein", "einen", "eine"],
+          "acceptedAnswers": ["einen"],
+          "explanation": "der Mann est le COD de sehe (je vois qui ?) → accusatif masculin : einen Mann."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Dort steht ___ Tisch.",
+          "choices": ["ein", "einen", "eine"],
+          "acceptedAnswers": ["ein"],
+          "explanation": "der Tisch est le sujet de steht → nominatif masculin : ein Tisch."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Wir brauchen ___ Tisch.",
+          "choices": ["ein", "einen", "eine"],
+          "acceptedAnswers": ["einen"],
+          "explanation": "brauchen demande l'accusatif → der Tisch devient einen Tisch."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Das ist ___ gute Idee.",
+          "choices": ["ein", "einen", "eine"],
+          "acceptedAnswers": ["eine"],
+          "explanation": "die Idee est féminin nominatif → eine gute Idee."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Er hat ___ Bruder.",
+          "choices": ["ein", "einen", "eine"],
+          "acceptedAnswers": ["einen"],
+          "explanation": "haben + accusatif : der Bruder (masculin) → einen Bruder."
+        }
+      ]
+    },
+    {
+      "id": "S13-1",
+      "title": "Schritt 13 — Wer? Wen? Was?",
+      "instruction": "Réponds à la question avec le bon article défini (der, die, das ou den) et le nom indiqué.",
+      "type": "fill_blank",
+      "grammarTip": "Wer? = Nominatif (sujet). Wen? = Accusatif (personne COD). Was? = Nominatif ou Accusatif (chose).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Wer will das? (Vater) → ___ Vater.",
+          "acceptedAnswers": [["Der", "der"]],
+          "explanation": "Wer? demande le sujet (nominatif) → der Vater."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Wen will er sprechen? (Bruder) → ___ Bruder.",
+          "acceptedAnswers": [["Den", "den"]],
+          "explanation": "Wen? demande un COD personne (accusatif) → der Bruder devient den Bruder."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Was sucht er? (Buch) → ___ Buch.",
+          "acceptedAnswers": [["Das", "das"]],
+          "explanation": "das Buch est neutre : nominatif et accusatif sont identiques (das Buch)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Was findet er? (Briefe) → ___ Briefe.",
+          "acceptedAnswers": [["Die", "die"]],
+          "explanation": "die Briefe est au pluriel : nominatif et accusatif sont identiques (die Briefe)."
+        }
+      ]
+    },
+    {
+      "id": "S13-2",
+      "title": "Schritt 13 — Wie bitte? Wen siehst du? (Wer / Wen / Was)",
+      "instruction": "Complète le dialogue en choisissant le bon pronom interrogatif : Wer (sujet), Wen (personne COD) ou Was (chose).",
+      "type": "fill_blank",
+      "grammarTip": "Règle d'or : Wer = Qui (sujet), Wen = Qui (COD d'un verbe comme sehen, fragen, hören), Was = Quoi / Qu'est-ce que.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Peter: Celine Dion! Und da ist auch Leonardo di Caprio!\nKarin: ___ sagst du? ___ siehst du?",
+          "acceptedAnswers": [["Was"], ["Wen"]],
+          "explanation": "Was sagst du? (chose : qu'est-ce que tu dis ?) / Wen siehst du? (personne COD : qui vois-tu ?)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Peter: Ich lese gerade eine Biografie von Madonna.\nKarin: Wie bitte? ___ liest du?",
+          "acceptedAnswers": [["Was"]],
+          "explanation": "une biographie est une chose (COD) → Was."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Peter: So, und jetzt tanzen wir.\nKarin: ___ tanzt?",
+          "acceptedAnswers": [["Wer", "Was"]],
+          "explanation": "Si on demande qui danse → Wer ; si on demande ce qu'ils font → Was."
+        }
+      ]
+    },
+    {
+      "id": "S13-3",
+      "title": "Schritt 13 — Deutschunterricht (Definit-Artikel im Akkusativ)",
+      "instruction": "Complète le texte avec l'article défini à l'accusatif (den, die ou das).",
+      "type": "fill_blank",
+      "grammarTip": "verstehen (comprendre) demande toujours l'ACCUSATIF : masculin → den, féminin → die, neutre → das, pluriel → die.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "„Entschuldigen Sie bitte, Herr König. Ich verstehe den Satz nicht, und ich verstehe auch ___ Akkusativ noch nicht. Können Sie bitte ___ Deklination noch einmal erklären? Ich verstehe ___ Wörter, aber ich verstehe ___ Text nicht.“",
+          "acceptedAnswers": [["den"], ["die"], ["die"], ["den"]],
+          "explanation": "Accusatif : der Akkusativ → den, die Deklination → die, die Wörter (pluriel) → die, der Text → den."
+        }
+      ]
+    },
+    {
+      "id": "S13-4",
+      "title": "Schritt 13 — Schule (Imperativ + Akkusativ)",
+      "instruction": "Complète les consignes du professeur avec le bon article défini à l'accusatif (den, die ou das) et le nom adapté.",
+      "type": "fill_blank",
+      "wordBank": ["Text", "Übungen", "Wörter", "Satz", "Fragen"],
+      "grammarTip": "Tous les verbes de consigne ici (buchstabieren, vorlesen, abschreiben, beantworten, machen) sont suivis de l'accusatif !",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Buchstabieren Sie bitte ___! (Wörter)",
+          "acceptedAnswers": [["die Wörter"]],
+          "explanation": "die Wörter est au pluriel → accusatif die Wörter."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Lesen Sie bitte ___ vor! (Text)",
+          "acceptedAnswers": [["den Text"]],
+          "explanation": "der Text est masculin et COD → accusatif den Text."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Schreiben Sie bitte ___ ab! (Satz / Wörter)",
+          "acceptedAnswers": [["den Satz", "die Wörter", "den Text"]],
+          "explanation": "der Satz (masculin) → den Satz ; die Wörter (pluriel) → die Wörter."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Beantworten Sie bitte ___! (Fragen)",
+          "acceptedAnswers": [["die Fragen"]],
+          "explanation": "die Fragen est au pluriel → accusatif die Fragen."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Machen Sie bitte ___! (Übungen)",
+          "acceptedAnswers": [["die Übungen"]],
+          "explanation": "die Übungen est au pluriel → accusatif die Übungen."
+        }
+      ]
+    },
+    {
+      "id": "S13-5",
+      "title": "Schritt 13 — Subjekt oder Objekt?",
+      "instruction": "Attention à l'ordre des mots ! Indique si le groupe souligné/entre crochets est le sujet (Nominatif) ou l'objet (Accusatif).",
+      "type": "choice",
+      "grammarTip": "En allemand, le COD peut être en 1re position ! Regarde la forme de l'article masculin (der = sujet, den = COD).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. [Der Mann] sieht den Dieb.",
+          "choices": ["Sujet (Nominativ)", "Objet (Akkusativ)"],
+          "acceptedAnswers": ["Sujet (Nominativ)"],
+          "explanation": "Der Mann est au nominatif (der) → c'est lui qui voit (sujet)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. [Den Dieb] sieht der Mann.",
+          "choices": ["Sujet (Nominativ)", "Objet (Akkusativ)"],
+          "acceptedAnswers": ["Objet (Akkusativ)"],
+          "explanation": "Den Dieb est à l'accusatif (den) → c'est l'objet (le voleur est vu par l'homme)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. [Die Ampel] bemerkt die Frau nicht sofort.",
+          "choices": ["Sujet (Nominativ)", "Objet (Akkusativ)"],
+          "acceptedAnswers": ["Objet (Akkusativ)"],
+          "explanation": "Sens : c'est la femme qui ne remarque pas le feu rouge → Die Ampel est le COD (accusatif)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. [Die Sätze] analysiere ich schnell.",
+          "choices": ["Sujet (Nominativ)", "Objet (Akkusativ)"],
+          "acceptedAnswers": ["Objet (Akkusativ)"],
+          "explanation": "ich est le sujet (analysiere) ; Die Sätze est le COD mis en avant (accusatif)."
+        }
+      ]
+    },
+    {
+      "id": "S13-6",
+      "title": "Schritt 13 — Wo ist der Akkusativ?",
+      "instruction": "Trouve le groupe nominal qui est à l'ACCUSATIF (COD) dans chaque phrase.",
+      "type": "choice",
+      "grammarTip": "Cherche d'abord le sujet (qui fait l'action et s'accorde avec le verbe) : l'autre nom est à l'accusatif !",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Die Brüder begrüßt das Kind, nicht den Onkel.",
+          "choices": ["das Kind", "Die Brüder"],
+          "acceptedAnswers": ["Die Brüder"],
+          "explanation": "begrüßt est au singulier → le sujet est das Kind ; les frères (Die Brüder) et den Onkel sont à l'accusatif."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Den Mann sieht die Frau nicht.",
+          "choices": ["Den Mann", "die Frau"],
+          "acceptedAnswers": ["Den Mann"],
+          "explanation": "Den montre clairement l'accusatif masculin : c'est la femme qui ne voit pas l'homme."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Die Frau liebt der Mann sehr.",
+          "choices": ["Die Frau", "der Mann"],
+          "acceptedAnswers": ["Die Frau"],
+          "explanation": "der Mann est au nominatif (sujet) → Die Frau est donc à l'accusatif (COD)."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Das Land in Afrika kennt die Frau gut.",
+          "choices": ["Das Land in Afrika", "die Frau"],
+          "acceptedAnswers": ["Das Land in Afrika"],
+          "explanation": "C'est la femme (sujet) qui connaît bien le pays → Das Land in Afrika est à l'accusatif."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Der Junge kennt die Frau gut.",
+          "choices": ["Der Junge", "die Frau"],
+          "acceptedAnswers": ["die Frau"],
+          "explanation": "Der Junge est au nominatif (der = sujet) → die Frau est à l'accusatif (COD)."
+        }
+      ]
+    },
+    {
+      "id": "S14-1",
+      "title": "Schritt 14 — Stadt-Land-Fluss (Indefinit-Artikel)",
+      "instruction": "Complète avec ein / eine + le bon nom de la banque de mots.",
+      "type": "fill_blank",
+      "wordBank": ["Stadt", "Land", "Schloss"],
+      "grammarTip": "Pour présenter une chose pour la première fois (ou définir une catégorie), on utilise l'article indéfini : ein Land, eine Stadt, ein Schloss.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Frankreich ist ___.",
+          "acceptedAnswers": [["ein Land"]],
+          "explanation": "das Land est neutre → ein Land."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Paris ist ___.",
+          "acceptedAnswers": [["eine Stadt"]],
+          "explanation": "die Stadt est féminin → eine Stadt."
+        },
+        {
+          "id": "3",
+          "prompt": "3. München ist ___.",
+          "acceptedAnswers": [["eine Stadt"]],
+          "explanation": "die Stadt est féminin → eine Stadt."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Neuschwanstein ist ___.",
+          "acceptedAnswers": [["ein Schloss"]],
+          "explanation": "das Schloss (le château) est neutre → ein Schloss."
+        }
+      ]
+    },
+    {
+      "id": "S14-2",
+      "title": "Schritt 14 — Geografie (Definit-Artikel)",
+      "instruction": "Complète avec der, die ou das (un nom unique ou déjà connu prend l'article défini).",
+      "type": "fill_blank",
+      "grammarTip": "Quand une chose est unique ou précisée (la capitale de..., le fleuve...), on utilise der / die / das.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Frankreich ist ___ Land mit dem Eiffelturm.",
+          "acceptedAnswers": [["das"]],
+          "explanation": "Précisé par mit dem Eiffelturm → article défini neutre : das Land."
+        },
+        {
+          "id": "2",
+          "prompt": "2. ___ Rhein ist der längste Fluss in Deutschland.",
+          "acceptedAnswers": [["Der"]],
+          "explanation": "La plupart des fleuves allemands sont masculins (der Rhein)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. ___ Schloss Neuschwanstein liegt in Bayern.",
+          "acceptedAnswers": [["Das"]],
+          "explanation": "das Schloss est neutre (majuscule en début de phrase)."
+        }
+      ]
+    },
+    {
+      "id": "S14-3",
+      "title": "Schritt 14 — Marias Familie (Indefinit → Definit)",
+      "instruction": "Complète avec l'article indéfini (nouvelle info) ou défini (déjà mentionné) au bon cas (nominatif ou accusatif).",
+      "type": "fill_blank",
+      "grammarTip": "1re mention = article indéfini (ein/eine/einen). 2e mention = article défini (der/die/das/den).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Maria hat ___ Großvater, zwei Schwestern und ___ Bruder.",
+          "acceptedAnswers": [["einen"], ["einen"]],
+          "explanation": "1re mention + haben (accusatif masculin) : einen Großvater, einen Bruder."
+        },
+        {
+          "id": "2",
+          "prompt": "2. ___ Schwestern sind älter als ___ Bruder.",
+          "acceptedAnswers": [["Die"], ["der"]],
+          "explanation": "Déjà mentionnés → défini : die Schwestern (pluriel nom.), der Bruder (masc. nom.)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. ___ Schwester studiert, die andere geht noch zur Schule.",
+          "acceptedAnswers": [["Eine"]],
+          "explanation": "On parle d'UNE des sœurs (indéfini féminin nominatif) : Eine."
+        },
+        {
+          "id": "4",
+          "prompt": "4. ___ Bruder hat ___ Computer und ___ Fernseher.",
+          "acceptedAnswers": [["Der"], ["einen"], ["einen"]],
+          "explanation": "Der Bruder (connu, sujet). Computer et Fernseher : 1re mention, accusatif masculin → einen."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Maria teilt ___ Zimmer mit einer Schwester.",
+          "acceptedAnswers": [["ein"]],
+          "explanation": "1re mention, neutre accusatif (das Zimmer) → ein Zimmer."
+        },
+        {
+          "id": "6",
+          "prompt": "6. ___ Zimmer ist klein, aber sie haben ___ Etagenbett.",
+          "acceptedAnswers": [["Das"], ["ein"]],
+          "explanation": "Das Zimmer (2e mention, neutre nom.) ; ein Etagenbett (1re mention, neutre accusatif)."
+        }
+      ]
+    },
+    {
+      "id": "S14-4",
+      "title": "Schritt 14 — Indefinit, Definit oder kein Artikel?",
+      "instruction": "Complète avec le bon article (der/die/das/den, ein/eine/einen). Si aucun article n'est nécessaire, tape « - ».",
+      "type": "fill_blank",
+      "grammarTip": "En allemand, pas d'article devant un nom indénombrable au sens général (Ich esse gern Fisch), un pluriel indéfini ou un nom propre (Frau Vox).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Ich esse gern ___ Fisch.",
+          "acceptedAnswers": [["-", "Ø"]],
+          "explanation": "Généralité / aliment sans précision → aucun article."
+        },
+        {
+          "id": "2",
+          "prompt": "2. ___ Fisch im Restaurant war sehr gut.",
+          "acceptedAnswers": [["Der"]],
+          "explanation": "Poisson précis (im Restaurant) → article défini masculin : Der Fisch."
+        },
+        {
+          "id": "3",
+          "prompt": "3. ___ Kugelschreiber sind praktisch.",
+          "acceptedAnswers": [["-", "Ø"]],
+          "explanation": "Pluriel indéfini / généralité → aucun article."
+        },
+        {
+          "id": "4",
+          "prompt": "4. ___ Kugelschreiber von Paul schreibt gut.",
+          "acceptedAnswers": [["Der"]],
+          "explanation": "Stylo précis (von Paul) → Der Kugelschreiber."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Das ist ___ Frau Vox.",
+          "acceptedAnswers": [["-", "Ø"]],
+          "explanation": "Pas d'article devant un nom propre avec Herr / Frau."
+        },
+        {
+          "id": "6",
+          "prompt": "6. Dort wohnt ___ Herr Bix.",
+          "acceptedAnswers": [["-", "Ø"]],
+          "explanation": "Pas d'article devant Herr + nom de famille."
+        },
+        {
+          "id": "7",
+          "prompt": "7. Ich kaufe ___ Buch.",
+          "acceptedAnswers": [["ein", "das"]],
+          "explanation": "1re mention (neutre accusatif) : ein Buch (ou das Buch si déjà connu)."
+        },
+        {
+          "id": "8",
+          "prompt": "8. ___ Buch hier ist sehr spannend.",
+          "acceptedAnswers": [["Das"]],
+          "explanation": "Précisé par hier → article défini neutre : Das Buch."
+        }
+      ]
+    },
+    {
+      "id": "S14-5",
+      "title": "Schritt 14 — Was sind sie von Beruf?",
+      "instruction": "Écris la profession SANS article (en allemand, on dit « Sie ist Lehrerin. », pas « eine Lehrerin »).",
+      "type": "fill_blank",
+      "grammarTip": "Devant une profession après sein ou werden, on ne met JAMAIS d'article indéfini : Er ist Student, Sie ist Lehrerin.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Anna unterrichtet in einer Schule. Sie ist ___.",
+          "acceptedAnswers": [["Lehrerin"]],
+          "explanation": "Féminin de Lehrer → Lehrerin (sans article !)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Tom studiert an der Universität. Er ist ___.",
+          "acceptedAnswers": [["Student"]],
+          "explanation": "Profession/statut masculin → Student (sans article !)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Dr. Weber lehrt an der Universität. Er ist ___.",
+          "acceptedAnswers": [["Professor", "Dozent", "Lehrer"]],
+          "explanation": "Professeur d'université → Professor (ou Dozent), sans article."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Sabine schreibt Briefe und E-Mails im Büro. Sie ist ___.",
+          "acceptedAnswers": [["Sekretärin"]],
+          "explanation": "Secrétaire (féminin) → Sekretärin (sans article)."
+        }
+      ]
+    },
+    {
+      "id": "S15-1",
+      "title": "Schritt 15 — Besitz (gehören + Dativ)",
+      "instruction": "Complète chaque phrase avec l'article défini au nominatif (objet) puis au datif (propriétaire).",
+      "type": "fill_blank",
+      "grammarTip": "Datif : masculin → dem, féminin → der, neutre → dem, pluriel → den (+ n au nom). Le verbe gehören (appartenir à) est TOUJOURS suivi du datif.",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. ___ Wagen gehört ___ Mann. (der Wagen / der Mann)",
+          "acceptedAnswers": [["Der", "der"], ["dem"]],
+          "explanation": "der Wagen est sujet (nominatif) ; gehören + datif masculin : dem Mann."
+        },
+        {
+          "id": "2",
+          "prompt": "2. ___ Brille gehört ___ Frau. (die Brille / die Frau)",
+          "acceptedAnswers": [["Die", "die"], ["der"]],
+          "explanation": "die Brille (sujet, féminin nom.) ; gehören + datif féminin : der Frau."
+        },
+        {
+          "id": "3",
+          "prompt": "3. ___ Spielzeug gehört ___ Kind. (das Spielzeug / das Kind)",
+          "acceptedAnswers": [["Das", "das"], ["dem"]],
+          "explanation": "das Spielzeug (sujet, neutre nom.) ; gehören + datif neutre : dem Kind."
+        }
+      ]
+    },
+    {
+      "id": "S15-2",
+      "title": "Schritt 15 — Was stiehlt der Dieb wem? (Dativ + Akkusativ)",
+      "instruction": "Complète avec le bon article au DATIF (à qui ?) et à l'ACCUSATIF (quoi ?).",
+      "type": "fill_blank",
+      "grammarTip": "stehlen = voler QUELQUE CHOSE (Accusatif) à QUELQU'UN (Datif). Datif : masc. dem, fém. der, neutre dem, plur. den (+n).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Der Dieb stiehlt der Frau ___ Armband. (das Armband)",
+          "acceptedAnswers": [["das", "ein"]],
+          "explanation": "der Frau = datif (à qui ?) ; das Armband (neutre) = accusatif COD (quoi ?)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. ___ Geschäftsmann stiehlt er ___ Kreditkarte. (der Geschäftsmann / die Kreditkarte)",
+          "acceptedAnswers": [["Dem"], ["die", "eine"]],
+          "explanation": "der Geschäftsmann = datif masculin (Dem) ; die Kreditkarte = accusatif féminin (die/eine)."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Er stiehlt ___ Kindern ___ Videos. (die Kinder / die Videos)",
+          "acceptedAnswers": [["den"], ["die"]],
+          "explanation": "die Kinder au datif pluriel → den Kindern (+n !) ; die Videos = accusatif pluriel."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Und ___ Königin stiehlt er ___ Krone! (die Königin / die Krone)",
+          "acceptedAnswers": [["der"], ["die", "eine"]],
+          "explanation": "die Königin au datif féminin → der Königin ; die Krone = accusatif féminin."
+        }
+      ]
+    },
+    {
+      "id": "S15-3",
+      "title": "Schritt 15 — Ferien in einem fernen Land (Dativ)",
+      "instruction": "Complète les articles au datif après gefallen (plaire à) et schmecken (être bon au goût pour).",
+      "type": "fill_blank",
+      "grammarTip": "gefallen et schmecken se construisent toujours avec le DATIF : Das Essen schmeckt dem Sohn (masculin → dem) / der Tochter (féminin → der).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "Das Essen schmeckt ___ Mutter nicht, aber ___ Sohn schmeckt es gut. Und der Strand gefällt ___ Tochter sehr.",
+          "acceptedAnswers": [["der"], ["dem"], ["der"]],
+          "explanation": "die Mutter → der (datif fém.), der Sohn → dem (datif masc.), die Tochter → der (datif fém.)."
+        }
+      ]
+    },
+    {
+      "id": "S15-4",
+      "title": "Schritt 15 — Verben mit Dativ (gefallen / helfen / schmecken / antworten)",
+      "instruction": "Complète chaque phrase avec le bon verbe au datif (Gefällt, Helfen, schmeckt, antwortet).",
+      "type": "fill_blank",
+      "wordBank": ["Gefällt", "Helfen", "schmeckt", "antwortet"],
+      "grammarTip": "4 verbes essentiels toujours suivis du DATIF : helfen (aider), danken (remercier), gefallen (plaire), schmecken (plaire au goût), antworten (répondre).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. ___ dir der Film?",
+          "acceptedAnswers": [["Gefällt"]],
+          "explanation": "gefallen + datif (dir) ; sujet singulier der Film → Gefällt (majuscule)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. ___ Sie mir bitte!",
+          "acceptedAnswers": [["Helfen"]],
+          "explanation": "helfen + datif (mir) ; impératif poli → Helfen Sie."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Die Suppe ___ dem Kind nicht.",
+          "acceptedAnswers": [["schmeckt"]],
+          "explanation": "schmecken + datif (dem Kind) ; sujet die Suppe → schmeckt."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Der Schüler ___ dem Lehrer sofort.",
+          "acceptedAnswers": [["antwortet"]],
+          "explanation": "antworten + datif (dem Lehrer) ; sujet der Schüler → antwortet."
+        }
+      ]
+    },
+    {
+      "id": "S15-5",
+      "title": "Schritt 15 — Wo ist der Dativ?",
+      "instruction": "Repère le groupe qui est au DATIF dans chaque phrase.",
+      "type": "choice",
+      "grammarTip": "Le datif répond à la question « Wem? » (À qui ?). Cherche les marques dem / der (féminin) / den (+n au pluriel).",
+      "items": [
+        {
+          "id": "1",
+          "prompt": "1. Der Freundin schreibt er einen Brief.",
+          "choices": ["Der Freundin", "er", "einen Brief"],
+          "acceptedAnswers": ["Der Freundin"],
+          "explanation": "À qui écrit-il ? → Der Freundin (datif féminin mis en 1re position)."
+        },
+        {
+          "id": "2",
+          "prompt": "2. Das Kind hilft der Mutter.",
+          "choices": ["Das Kind", "der Mutter"],
+          "acceptedAnswers": ["der Mutter"],
+          "explanation": "helfen est toujours suivi du datif → der Mutter."
+        },
+        {
+          "id": "3",
+          "prompt": "3. Das Gedicht gefällt Goethe nicht.",
+          "choices": ["Das Gedicht", "Goethe"],
+          "acceptedAnswers": ["Goethe"],
+          "explanation": "gefallen + datif : le poème ne plaît pas à Goethe."
+        },
+        {
+          "id": "4",
+          "prompt": "4. Der Kellner bringt den Frauen den Kaffee.",
+          "choices": ["Der Kellner", "den Frauen", "den Kaffee"],
+          "acceptedAnswers": ["den Frauen"],
+          "explanation": "À qui ? → den Frauen (datif pluriel). den Kaffee est à l'accusatif masculin."
+        },
+        {
+          "id": "5",
+          "prompt": "5. Die Reiseleiterin erklärt den Touristen die Stadt.",
+          "choices": ["Die Reiseleiterin", "den Touristen", "die Stadt"],
+          "acceptedAnswers": ["den Touristen"],
+          "explanation": "À qui ? → den Touristen (datif pluriel). die Stadt est à l'accusatif féminin."
+        }
+      ]
+    }
+  ]
+}

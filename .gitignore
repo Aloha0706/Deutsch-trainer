@@ -1,0 +1,13 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Source PDFs & local mobile builds (never commit)
+sources/
+android/
+*.apk
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+*.log
