@@ -19,9 +19,11 @@ import {
   collectGlobalMistakes,
   type GlobalMistakeItem,
 } from './engine/mistakes.ts';
+import { loadStats, recordAnswerStat, type StatsMap } from './engine/stats.ts';
 import type { CheckStatus } from './engine/checker.ts';
 import { ExerciseRunner } from './components/ExerciseRunner.tsx';
 import { GlobalMistakesRunner } from './components/GlobalMistakesRunner.tsx';
+import { StatsView } from './components/StatsView.tsx';
 
 type ViewState =
   | { level: 'books' }
@@ -34,7 +36,8 @@ type ViewState =
       items: ExerciseItem[];
       isMistakeReview: boolean;
     }
-  | { level: 'global_mistakes'; mistakes: GlobalMistakeItem[] };
+  | { level: 'global_mistakes'; mistakes: GlobalMistakeItem[] }
+  | { level: 'stats' };
 
 const TYPE_LABELS: Record<Exercise['type'], string> = {
   fill_blank: 'Texte à trous',
@@ -49,13 +52,22 @@ const EXIT_TIMEOUT_MS = 2500;
 
 export function App() {
   const [progress, setProgress] = useState<ProgressMap>(() => loadProgress());
+  const [stats, setStats] = useState<StatsMap>(() => loadStats());
   const [view, setView] = useState<ViewState>({ level: 'books' });
   const [exitToastVisible, setExitToastVisible] = useState(false);
+  const [navDirection, setNavDirection] = useState<'forward' | 'back' | 'none'>('none');
+  const [transitionKey, setTransitionKey] = useState(0);
+  const [dragOffsetX, setDragOffsetX] = useState(0);
 
   const stackRef = useRef<ViewState[]>([{ level: 'books' }]);
   const exitArmedRef = useRef(false);
   const exitTimerRef = useRef<number | null>(null);
-  const touchStartRef = useRef<{ x: number; y: number; ignored: boolean } | null>(null);
+  const touchStartRef = useRef<{
+    x: number;
+    y: number;
+    ignored: boolean;
+    locked: 'horizontal' | 'vertical' | null;
+  } | null>(null);
   const lastVisitedRef = useRef<{
     bookId: string | null;
     chapterId: string | null;
@@ -112,6 +124,8 @@ export function App() {
       }
       stackRef.current = [...stackRef.current, next];
       window.history.pushState({ depth: stackRef.current.length }, '');
+      setNavDirection('forward');
+      setTransitionKey((k) => k + 1);
       setView(next);
     },
     [disarmExit]
@@ -128,6 +142,8 @@ export function App() {
     const stepsBack = stackRef.current.length - 1;
     if (stepsBack > 0) {
       stackRef.current = [{ level: 'books' }];
+      setNavDirection('back');
+      setTransitionKey((k) => k + 1);
       setView({ level: 'books' });
       window.history.go(-stepsBack);
     }
@@ -143,6 +159,8 @@ export function App() {
         disarmExit();
         const nextStack = stackRef.current.slice(0, -1);
         stackRef.current = nextStack;
+        setNavDirection('back');
+        setTransitionKey((k) => k + 1);
         setView(nextStack[nextStack.length - 1]);
         return;
       }
@@ -186,14 +204,21 @@ export function App() {
     chapter: Chapter,
     exercise: Exercise,
     itemId: string,
-    status: CheckStatus
+    status: CheckStatus,
+    elapsedSeconds: number
   ) {
     const key = makeItemKey(chapter.bookId, chapter.chapterId, exercise.id, itemId);
     setProgress((prev) => recordAttempt(prev, key, status));
+    setStats((prev) => recordAnswerStat(prev, status, elapsedSeconds));
   }
 
-  function handleRecordGlobalResult(entry: GlobalMistakeItem, status: CheckStatus) {
+  function handleRecordGlobalResult(
+    entry: GlobalMistakeItem,
+    status: CheckStatus,
+    elapsedSeconds: number
+  ) {
     setProgress((prev) => recordAttempt(prev, entry.key, status));
+    setStats((prev) => recordAnswerStat(prev, status, elapsedSeconds));
   }
 
   function handleExportChapterMistakes(chapter: Chapter) {
@@ -299,12 +324,45 @@ export function App() {
       x: touch.clientX,
       y: touch.clientY,
       ignored: isInput || isEdge,
+      locked: null,
     };
+  }
+
+  function handleTouchMove(e: React.TouchEvent<HTMLDivElement>) {
+    const start = touchStartRef.current;
+    if (!start || start.ignored || e.touches.length !== 1) return;
+
+    const touch = e.touches[0];
+    const dx = touch.clientX - start.x;
+    const dy = touch.clientY - start.y;
+
+    if (start.locked === null) {
+      if (Math.abs(dx) < 12 && Math.abs(dy) < 12) return;
+      if (Math.abs(dx) > Math.abs(dy) * 1.4) {
+        start.locked = 'horizontal';
+      } else {
+        start.locked = 'vertical';
+        return;
+      }
+    }
+
+    if (start.locked !== 'horizontal') return;
+
+    const atHomeGoingBack = view.level === 'books' && dx > 0;
+    const factor = atHomeGoingBack ? 0.15 : 0.45;
+    const damped = Math.max(-96, Math.min(96, dx * factor));
+    setDragOffsetX(damped);
+  }
+
+  function handleTouchCancel() {
+    touchStartRef.current = null;
+    setDragOffsetX(0);
   }
 
   function handleTouchEnd(e: React.TouchEvent<HTMLDivElement>) {
     const start = touchStartRef.current;
     touchStartRef.current = null;
+    setDragOffsetX(0);
     if (!start || start.ignored || e.changedTouches.length !== 1) return;
 
     const end = e.changedTouches[0];
@@ -323,11 +381,20 @@ export function App() {
     }
   }
 
+  const slideClass =
+    navDirection === 'forward'
+      ? 'page-slide-forward'
+      : navDirection === 'back'
+        ? 'page-slide-back'
+        : '';
+
   return (
     <div
-      className="min-h-screen bg-slate-950 text-slate-100"
+      className="min-h-screen overflow-x-hidden bg-slate-950 text-slate-100"
       onTouchStart={handleTouchStart}
+      onTouchMove={handleTouchMove}
       onTouchEnd={handleTouchEnd}
+      onTouchCancel={handleTouchCancel}
     >
       <header className="sticky top-0 z-10 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur">
         <div className="mx-auto flex max-w-4xl items-center justify-between px-4 py-3 sm:px-6">
@@ -348,13 +415,43 @@ export function App() {
               <div className="text-xs text-slate-400">Hors-ligne · A1+</div>
             </div>
           </button>
-          <span className="rounded-full border border-slate-800 bg-slate-900 px-2.5 py-1 text-xs text-slate-400">
-            PWA
-          </span>
+          <button
+            type="button"
+            onClick={() => {
+              if (view.level === 'stats') {
+                navigateBack();
+              } else {
+                pushView({ level: 'stats' });
+              }
+            }}
+            aria-label="Ouvrir les statistiques"
+            className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-medium transition ${
+              view.level === 'stats'
+                ? 'border-sky-500/70 bg-sky-950/60 text-sky-200'
+                : 'border-slate-800 bg-slate-900 text-slate-300 hover:border-slate-600 hover:text-slate-100'
+            }`}
+          >
+            <svg
+              viewBox="0 0 20 20"
+              fill="currentColor"
+              className="h-3.5 w-3.5"
+              aria-hidden="true"
+            >
+              <path d="M3 12h3v5H3v-5zm5.5-5h3v10h-3V7zM14 3h3v14h-3V3z" />
+            </svg>
+            <span>Stats</span>
+          </button>
         </div>
       </header>
 
-      <main className="mx-auto max-w-4xl px-4 py-6 sm:px-6 sm:py-8">
+      <main
+        className="mx-auto max-w-4xl px-4 py-6 sm:px-6 sm:py-8"
+        style={{
+          transform: dragOffsetX !== 0 ? `translateX(${dragOffsetX}px)` : undefined,
+          transition: dragOffsetX === 0 ? 'transform 180ms ease-out' : 'none',
+        }}
+      >
+        <div key={transitionKey} className={slideClass}>
         {view.level === 'books' && (
           <div className="space-y-6">
             <div className="rounded-2xl border border-amber-500/30 bg-amber-950/20 p-5">
@@ -633,8 +730,8 @@ export function App() {
               exercise={view.exercise}
               itemsToRun={view.items}
               isMistakeReview={view.isMistakeReview}
-              onRecordResult={(itemId, status) =>
-                handleRecordResult(view.chapter, view.exercise, itemId, status)
+              onRecordResult={(itemId, status, elapsedSeconds) =>
+                handleRecordResult(view.chapter, view.exercise, itemId, status, elapsedSeconds)
               }
               onBack={navigateBack}
               hasNextExercise={Boolean(nextExercise)}
@@ -652,6 +749,16 @@ export function App() {
             onBack={navigateBack}
           />
         )}
+
+        {view.level === 'stats' && (
+          <StatsView
+            stats={stats}
+            progress={progress}
+            chapters={CHAPTERS}
+            onBack={navigateBack}
+          />
+        )}
+        </div>
       </main>
 
       {exitToastVisible && (

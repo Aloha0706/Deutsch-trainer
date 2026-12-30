@@ -1,0 +1,175 @@
+{
+  "bookId": "klipp_und_klar",
+  "bookTitle": "Klipp und Klar — Übungsgrammatik",
+  "chapterId": "schritte_16_23",
+  "title": "Schritte 16–23 : Pronomen, Negation, Genitiv, Reflexiv & Komparativ",
+  "verifiedByHuman": false,
+  "exercises": [
+    {
+      "id": "S16-1",
+      "title": "Schritt 16 — Personalpronomen : Akkusativ & Dativ",
+      "instruction": "Remplace la personne indiquée entre parenthèses par le bon pronom personnel (à l'accusatif ou au datif selon le verbe).",
+      "type": "fill_blank",
+      "grammarTip": "Akk. (sehen, fragen, lieben, kennen, anrufen) : mich, dich, ihn, sie, es, uns, euch, sie/Sie. Dat. (helfen, danken, gefallen, schmecken, gehören, antworten) : mir, dir, ihm, ihr, ihm, uns, euch, ihnen/Ihnen.",
+      "items": [
+        { "id": "1", "prompt": "1. Kannst du ___ bitte helfen? (ich)", "acceptedAnswers": [["mir"]], "explanation": "helfen est toujours suivi du datif : ich → mir." },
+        { "id": "2", "prompt": "2. Ich sehe ___ morgen im Büro. (du)", "acceptedAnswers": [["dich"]], "explanation": "sehen est suivi de l'accusatif : du → dich." },
+        { "id": "3", "prompt": "3. Das Buch gefällt ___ sehr gut. (er)", "acceptedAnswers": [["ihm"]], "explanation": "gefallen + datif : er → ihm." },
+        { "id": "4", "prompt": "4. Kennst du ___? (der neue Kollege)", "acceptedAnswers": [["ihn"]], "explanation": "kennen + accusatif masculin : er → ihn." },
+        { "id": "5", "prompt": "5. Wir danken ___ für die Hilfe. (Sie)", "acceptedAnswers": [["Ihnen"]], "explanation": "danken + datif poli : Sie → Ihnen (majuscule obligatoire)." },
+        { "id": "6", "prompt": "6. Die Suppe schmeckt ___ nicht. (sie, Sg.)", "acceptedAnswers": [["ihr"]], "explanation": "schmecken + datif féminin : sie → ihr." },
+        { "id": "7", "prompt": "7. Er fragt ___ nach dem Weg. (wir)", "acceptedAnswers": [["uns"]], "explanation": "fragen + accusatif : wir → uns." },
+        { "id": "8", "prompt": "8. Die Kinder antworten ___ sofort. (die Lehrer, Pl.)", "acceptedAnswers": [["ihnen"]], "explanation": "antworten + datif pluriel : sie (pl.) → ihnen (minuscule)." }
+      ]
+    },
+    {
+      "id": "S16-2",
+      "title": "Schritt 16 — Akkusativ oder Dativ?",
+      "instruction": "Indique le cas demandé par le verbe principal de chaque phrase.",
+      "type": "choice",
+      "grammarTip": "Verbes clés au DATIF : helfen, danken, gefallen, schmecken, gehören, antworten, glauben. Verbes clés à l'ACCUSATIF : sehen, fragen, kennen, lieben, brauchen, kaufen.",
+      "items": [
+        { "id": "1", "prompt": "helfen (aider)", "choices": ["Akkusativ", "Dativ"], "acceptedAnswers": ["Dativ"], "explanation": "helfen + Dativ (Ich helfe dir)." },
+        { "id": "2", "prompt": "sehen (voir)", "choices": ["Akkusativ", "Dativ"], "acceptedAnswers": ["Akkusativ"], "explanation": "sehen + Akkusativ (Ich sehe dich)." },
+        { "id": "3", "prompt": "danken (remercier)", "choices": ["Akkusativ", "Dativ"], "acceptedAnswers": ["Dativ"], "explanation": "danken + Dativ (Ich danke Ihnen)." },
+        { "id": "4", "prompt": "fragen (demander à)", "choices": ["Akkusativ", "Dativ"], "acceptedAnswers": ["Akkusativ"], "explanation": "fragen + Akkusativ (Ich frage ihn)." },
+        { "id": "5", "prompt": "gefallen (plaire à)", "choices": ["Akkusativ", "Dativ"], "acceptedAnswers": ["Dativ"], "explanation": "gefallen + Dativ (Das gefällt mir)." },
+        { "id": "6", "prompt": "kennen (connaître)", "choices": ["Akkusativ", "Dativ"], "acceptedAnswers": ["Akkusativ"], "explanation": "kennen + Akkusativ (Ich kenne ihn)." }
+      ]
+    },
+    {
+      "id": "S17-1",
+      "title": "Schritt 17 — Position von nicht",
+      "instruction": "Remets les blocs dans le bon ordre en plaçant correctement « nicht ».",
+      "type": "reorder",
+      "grammarTip": "nicht nie l'élément placé juste après lui (nicht nach Berlin, nicht interessant, nicht ins Kino) ou se place en fin de phrase pour nier toute l'action.",
+      "items": [
+        { "id": "1", "prompt": "Construis la phrase :", "tokens": ["nicht", "heute", "komme", "Ich"], "acceptedAnswers": ["Ich komme heute nicht"], "explanation": "nicht se place à la fin pour nier le verbe kommen." },
+        { "id": "2", "prompt": "Construis la phrase :", "tokens": ["nach Berlin", "fährt", "Er", "nicht"], "acceptedAnswers": ["Er fährt nicht nach Berlin"], "explanation": "nicht se place juste devant la direction (nach Berlin)." },
+        { "id": "3", "prompt": "Construis la phrase :", "tokens": ["interessant", "Das Buch", "nicht", "ist"], "acceptedAnswers": ["Das Buch ist nicht interessant"], "explanation": "nicht se place juste devant l'adjectif (interessant)." },
+        { "id": "4", "prompt": "Construis la phrase :", "tokens": ["ins Kino", "nicht", "heute", "Wir", "gehen"], "acceptedAnswers": ["Wir gehen heute nicht ins Kino", "Heute gehen wir nicht ins Kino"], "explanation": "nicht se place devant le complément de direction (ins Kino)." }
+      ]
+    },
+    {
+      "id": "S17-2",
+      "title": "Schritt 17 — nicht / nichts / nie / niemand",
+      "instruction": "Complète chaque phrase avec la bonne négation de la banque de mots.",
+      "type": "fill_blank",
+      "wordBank": ["nicht", "nichts", "nie", "niemand"],
+      "grammarTip": "nicht = ne...pas • nichts = rien • nie = jamais • niemand = personne.",
+      "items": [
+        { "id": "1", "prompt": "1. Ich habe heute ___ gegessen. Ich habe großen Hunger!", "acceptedAnswers": [["nichts"]], "explanation": "rien = nichts." },
+        { "id": "2", "prompt": "2. ___ ist zu Hause. Das Licht ist aus.", "acceptedAnswers": [["Niemand"]], "explanation": "personne (sujet, majuscule) = Niemand." },
+        { "id": "3", "prompt": "3. Paul kommt ___ pünktlich. Er ist immer zu spät.", "acceptedAnswers": [["nie"]], "explanation": "jamais (contraire de immer) = nie." },
+        { "id": "4", "prompt": "4. Der Film war ___ sehr gut.", "acceptedAnswers": [["nicht"]], "explanation": "On nie l'adjectif gut → nicht." },
+        { "id": "5", "prompt": "5. Ich war noch ___ in Japan.", "acceptedAnswers": [["nie"]], "explanation": "noch nie = jamais encore." },
+        { "id": "6", "prompt": "6. Hier wohnt ___ mehr.", "acceptedAnswers": [["niemand"]], "explanation": "personne = niemand." }
+      ]
+    },
+    {
+      "id": "S18-1",
+      "title": "Schritt 18 — Negation mit kein (Nom., Akk., Dat.)",
+      "instruction": "Complète avec la bonne forme déclinée de kein (kein, keine, keinen, keinem, keiner).",
+      "type": "fill_blank",
+      "grammarTip": "kein se décline exactement comme ein : Masc. Nom. kein / Akk. keinen / Dat. keinem • Fém. Nom./Akk. keine / Dat. keiner • Neutre Nom./Akk. kein / Dat. keinem.",
+      "items": [
+        { "id": "1", "prompt": "1. Ich habe ___ Zeit. (die Zeit, Akk.)", "acceptedAnswers": [["keine"]], "explanation": "die Zeit est féminin accusatif → keine." },
+        { "id": "2", "prompt": "2. Er braucht ___ neuen Computer. (der Computer, Akk.)", "acceptedAnswers": [["keinen"]], "explanation": "der Computer est masculin accusatif → keinen." },
+        { "id": "3", "prompt": "3. Das ist ___ Problem. (das Problem, Nom.)", "acceptedAnswers": [["kein"]], "explanation": "Après ist → nominatif neutre : kein Problem." },
+        { "id": "4", "prompt": "4. Ich spreche mit ___ Fremden. (der Fremde, Dat. masc.)", "acceptedAnswers": [["keinem"]], "explanation": "mit est toujours suivi du datif (masculin → keinem)." },
+        { "id": "5", "prompt": "5. Sie hilft ___ Kollegin. (die Kollegin, Dat. fém.)", "acceptedAnswers": [["keiner"]], "explanation": "helfen + datif féminin → keiner." },
+        { "id": "6", "prompt": "6. Wir haben ___ Kinder. (die Kinder, Akk. Pl.)", "acceptedAnswers": [["keine"]], "explanation": "Pluriel accusatif → keine." }
+      ]
+    },
+    {
+      "id": "S19-1",
+      "title": "Schritt 19 — Possessiv-Artikel (Akkusativ & Dativ)",
+      "instruction": "Complète le possessif au bon cas (Akkusativ ou Dativ).",
+      "type": "fill_blank",
+      "grammarTip": "Les possessifs (mein, dein, sein, ihr, unser, euer, Ihr) se déclinent comme ein/kein : Masc. Akk. -en, Masc./Neutre Dat. -em, Fém. Dat. -er.",
+      "items": [
+        { "id": "1", "prompt": "1. Ich suche ___ Schlüssel. (ich / der Schlüssel, Akk.)", "acceptedAnswers": [["meinen"]], "explanation": "suchen + accusatif masculin → meinen Schlüssel." },
+        { "id": "2", "prompt": "2. Ich fahre mit ___ Auto. (ich / das Auto, Dat.)", "acceptedAnswers": [["meinem"]], "explanation": "mit + datif neutre → meinem Auto." },
+        { "id": "3", "prompt": "3. Er schreibt ___ Mutter eine E-Mail. (er / die Mutter, Dat.)", "acceptedAnswers": [["seiner"]], "explanation": "schreiben (à qui ?) + datif féminin → seiner Mutter." },
+        { "id": "4", "prompt": "4. Sie telefoniert mit ___ Freundin. (sie / die Freundin, Dat.)", "acceptedAnswers": [["ihrer"]], "explanation": "mit + datif féminin → ihrer Freundin." },
+        { "id": "5", "prompt": "5. Paul besucht ___ Bruder. (er / der Bruder, Akk.)", "acceptedAnswers": [["seinen"]], "explanation": "besuchen + accusatif masculin → seinen Bruder." },
+        { "id": "6", "prompt": "6. Wir wohnen bei ___ Großmutter. (wir / die Großmutter, Dat.)", "acceptedAnswers": [["unserer"]], "explanation": "bei + datif féminin → unserer Großmutter." }
+      ]
+    },
+    {
+      "id": "S19-2",
+      "title": "Schritt 19 — Genitiv (der Besitz)",
+      "instruction": "Complète le groupe au génitif (possession : de...).",
+      "type": "fill_blank",
+      "grammarTip": "Génitif : Masc./Neutre → des + -(e)s (des Mannes, des Kindes, des Lehrers). Féminin/Pluriel → der (der Frau, der Kinder). Prénom → + -s (Peters).",
+      "items": [
+        { "id": "1", "prompt": "1. Das Auto ___ ist neu. (der Mann)", "acceptedAnswers": [["des Mannes", "des Manns"]], "explanation": "Masculin génitif : des Mannes (monosyllabe → -es)." },
+        { "id": "2", "prompt": "2. Die Tasche ___ ist rot. (die Frau)", "acceptedAnswers": [["der Frau"]], "explanation": "Féminin génitif : der Frau." },
+        { "id": "3", "prompt": "3. Das Spielzeug ___ liegt auf dem Boden. (das Kind)", "acceptedAnswers": [["des Kindes", "des Kinds"]], "explanation": "Neutre génitif : des Kindes." },
+        { "id": "4", "prompt": "4. Die Zimmer ___ sind groß. (die Kinder, Pl.)", "acceptedAnswers": [["der Kinder"]], "explanation": "Pluriel génitif : der Kinder." },
+        { "id": "5", "prompt": "5. Der Computer ___ ist kaputt. (der Lehrer)", "acceptedAnswers": [["des Lehrers"]], "explanation": "Masculin polysyllabe → des Lehrers (-s)." },
+        { "id": "6", "prompt": "6. Das ist ___ Fahrrad. (Peter)", "acceptedAnswers": [["Peters"]], "explanation": "Prénom au génitif : on ajoute -s sans apostrophe → Peters Fahrrad." }
+      ]
+    },
+    {
+      "id": "S20-1",
+      "title": "Schritt 20 — N-Deklination (schwache maskuline Nomen)",
+      "instruction": "Complète le nom masculin avec l'article et la terminaison -n/-en (à l'accusatif et au datif).",
+      "type": "fill_blank",
+      "grammarTip": "Certains noms masculins (der Student, der Kollege, der Herr, der Nachbar, der Präsident, der Mensch) prennent -(e)n à tous les cas sauf le nominatif singulier !",
+      "items": [
+        { "id": "1", "prompt": "1. Ich kenne ___ nicht. (der Student, Akk.)", "acceptedAnswers": [["den Studenten"]], "explanation": "Student est à la N-Deklination → den Studenten." },
+        { "id": "2", "prompt": "2. Ich helfe ___ gern. (der Kollege, Dat.)", "acceptedAnswers": [["dem Kollegen"]], "explanation": "helfen + datif → dem Kollegen." },
+        { "id": "3", "prompt": "3. Siehst du ___ dort? (der Herr, Akk.)", "acceptedAnswers": [["den Herrn"]], "explanation": "Herr prend -n au singulier (den Herrn) et -en au pluriel." },
+        { "id": "4", "prompt": "4. Wir sprechen mit ___. (der Nachbar, Dat.)", "acceptedAnswers": [["dem Nachbarn"]], "explanation": "mit + datif → dem Nachbarn." },
+        { "id": "5", "prompt": "5. Alle Journalisten fragen ___. (der Präsident, Akk.)", "acceptedAnswers": [["den Präsidenten"]], "explanation": "fragen + accusatif → den Präsidenten." },
+        { "id": "6", "prompt": "6. Musik gefällt ___. (der Mensch, Dat.)", "acceptedAnswers": [["dem Menschen"]], "explanation": "gefallen + datif → dem Menschen." }
+      ]
+    },
+    {
+      "id": "S21-1",
+      "title": "Schritt 21 — Reflexive Verben (sich ...)",
+      "instruction": "Complète avec le bon pronom réfléchi (mich, dich, sich, uns, mir, dir).",
+      "type": "fill_blank",
+      "grammarTip": "S'il n'y a pas d'autre COD → Akkusativ (mich, dich, sich, uns). S'il y a déjà un COD (ex. die Hände) → ich = mir, du = dir !",
+      "items": [
+        { "id": "1", "prompt": "1. Ich freue ___ sehr auf den Urlaub.", "acceptedAnswers": [["mich"]], "explanation": "sich freuen auf + accusatif : ich → mich." },
+        { "id": "2", "prompt": "2. Ich wasche ___ die Hände.", "acceptedAnswers": [["mir"]], "explanation": "die Hände est déjà le COD → le pronom réfléchi passe au datif : mir." },
+        { "id": "3", "prompt": "3. Setzt du ___ bitte?", "acceptedAnswers": [["dich"]], "explanation": "sich setzen → du dich." },
+        { "id": "4", "prompt": "4. Putzt du ___ die Zähne?", "acceptedAnswers": [["dir"]], "explanation": "die Zähne est déjà le COD → pronom réfléchi au datif : dir." },
+        { "id": "5", "prompt": "5. Er interessiert ___ für Musik.", "acceptedAnswers": [["sich"]], "explanation": "er / sie / es → sich." },
+        { "id": "6", "prompt": "6. Wir treffen ___ um 18.00 Uhr.", "acceptedAnswers": [["uns"]], "explanation": "wir → uns." }
+      ]
+    },
+    {
+      "id": "S22-1",
+      "title": "Schritt 22 — Komparativ und Superlativ",
+      "instruction": "Écris le comparatif puis le superlatif avec « am ...-sten » (ex. schnell → schneller / am schnellsten).",
+      "type": "fill_blank",
+      "grammarTip": "Règle : adjectif + -er / am + adjectif + -(e)sten. Irréguliers fréquents : gut → besser / am besten, gern → lieber / am liebsten, viel → mehr / am meisten.",
+      "items": [
+        { "id": "1", "prompt": "1. schnell → ___ / ___", "acceptedAnswers": [["schneller"], ["am schnellsten"]], "explanation": "Régulier : schneller / am schnellsten." },
+        { "id": "2", "prompt": "2. gut → ___ / ___", "acceptedAnswers": [["besser"], ["am besten"]], "explanation": "Irrégulier : gut → besser / am besten." },
+        { "id": "3", "prompt": "3. gern → ___ / ___", "acceptedAnswers": [["lieber"], ["am liebsten"]], "explanation": "Irrégulier : gern → lieber / am liebsten." },
+        { "id": "4", "prompt": "4. viel → ___ / ___", "acceptedAnswers": [["mehr"], ["am meisten"]], "explanation": "Irrégulier : viel → mehr / am meisten." },
+        { "id": "5", "prompt": "5. groß → ___ / ___", "acceptedAnswers": [["größer"], ["am größten"]], "explanation": "Prend un Umlaut (o → ö) : größer / am größten." },
+        { "id": "6", "prompt": "6. hoch → ___ / ___", "acceptedAnswers": [["höher"], ["am höchsten"]], "explanation": "Irrégulier (perd le c au comparatif) : höher / am höchsten." },
+        { "id": "7", "prompt": "7. alt → ___ / ___", "acceptedAnswers": [["älter"], ["am ältesten"]], "explanation": "Umlaut (a → ä) et -e- après -t : älter / am ältesten." },
+        { "id": "8", "prompt": "8. teuer → ___ / ___", "acceptedAnswers": [["teurer"], ["am teuersten"]], "explanation": "teuer perd son -e- central au comparatif : teurer / am teuersten." }
+      ]
+    },
+    {
+      "id": "S23-1",
+      "title": "Schritt 23 — Positionen im Satz (2) : Dativ und Akkusativ",
+      "instruction": "Remets les blocs dans le bon ordre (avec 2 noms : Dativ avant Akkusativ ; avec un pronom COD : pronom avant Dativ !).",
+      "type": "reorder",
+      "grammarTip": "Deux noms : d'abord la personne (DATIF), puis la chose (ACCUSATIF). Si la chose est un pronom (es, ihn, sie), le pronom passe en premier !",
+      "items": [
+        { "id": "1", "prompt": "Construis la phrase (2 noms) :", "tokens": ["das Buch", "gebe", "Ich", "dem Freund"], "acceptedAnswers": ["Ich gebe dem Freund das Buch"], "explanation": "Personne (dem Freund, datif) avant la chose (das Buch, accusatif)." },
+        { "id": "2", "prompt": "Construis la phrase (pronom COD + nom) :", "tokens": ["dem Freund", "gebe", "es", "Ich"], "acceptedAnswers": ["Ich gebe es dem Freund"], "explanation": "Le pronom COD (es) passe toujours avant le nom au datif (dem Freund)." },
+        { "id": "3", "prompt": "Construis la phrase (2 noms) :", "tokens": ["eine E-Mail", "schreibt", "ihrer Mutter", "Sie"], "acceptedAnswers": ["Sie schreibt ihrer Mutter eine E-Mail"], "explanation": "Datif féminin (ihrer Mutter) avant accusatif féminin (eine E-Mail)." },
+        { "id": "4", "prompt": "Construis la phrase (pronom datif + nom) :", "tokens": ["die Blumen", "ihr", "schenkt", "Er"], "acceptedAnswers": ["Er schenkt ihr die Blumen"], "explanation": "Datif (ihr) avant accusatif (die Blumen)." }
+      ]
+    }
+  ]
+}

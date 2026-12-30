@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type {
   Chapter,
   ChoiceItem,
@@ -32,7 +32,7 @@ interface ExerciseRunnerProps {
   chapter: Chapter;
   exercise: Exercise;
   itemsToRun: ExerciseItem[];
-  onRecordResult: (itemId: string, status: CheckStatus) => void;
+  onRecordResult: (itemId: string, status: CheckStatus, elapsedSeconds: number) => void;
   onBack: () => void;
   onNextExercise?: () => void;
   hasNextExercise?: boolean;
@@ -75,6 +75,15 @@ export function ExerciseRunner({
   }, [exercise.id, itemsToRun]);
 
   const currentItem = queue[index];
+  const itemStartedAtRef = useRef<number>(Date.now());
+
+  useEffect(() => {
+    itemStartedAtRef.current = Date.now();
+  }, [currentItem?.id, index, queue]);
+
+  const getElapsedSeconds = useCallback(() => {
+    return Math.max(1, Math.round((Date.now() - itemStartedAtRef.current) / 1000));
+  }, []);
 
   const resetInputs = useCallback(() => {
     setFillValues([]);
@@ -90,8 +99,8 @@ export function ExerciseRunner({
     const res = checkFillBlank(fillValues, fb.acceptedAnswers);
     setResult(res);
     setSessionResults((prev) => [...prev, { item: currentItem, status: res.status }]);
-    onRecordResult(currentItem.id, res.status);
-  }, [currentItem, exercise.type, fillValues, onRecordResult, result]);
+    onRecordResult(currentItem.id, res.status, getElapsedSeconds());
+  }, [currentItem, exercise.type, fillValues, getElapsedSeconds, onRecordResult, result]);
 
   const handleValidateTransform = useCallback(() => {
     if (!currentItem || exercise.type !== 'transform' || result) return;
@@ -99,8 +108,8 @@ export function ExerciseRunner({
     const res = checkSingleAnswer(textValue, tr.acceptedAnswers);
     setResult(res);
     setSessionResults((prev) => [...prev, { item: currentItem, status: res.status }]);
-    onRecordResult(currentItem.id, res.status);
-  }, [currentItem, exercise.type, onRecordResult, result, textValue]);
+    onRecordResult(currentItem.id, res.status, getElapsedSeconds());
+  }, [currentItem, exercise.type, getElapsedSeconds, onRecordResult, result, textValue]);
 
   const handleSelectChoice = useCallback(
     (choice: string) => {
@@ -110,9 +119,9 @@ export function ExerciseRunner({
       const res = checkSingleAnswer(choice, ch.acceptedAnswers);
       setResult(res);
       setSessionResults((prev) => [...prev, { item: currentItem, status: res.status }]);
-      onRecordResult(currentItem.id, res.status);
+      onRecordResult(currentItem.id, res.status, getElapsedSeconds());
     },
-    [currentItem, exercise.type, onRecordResult, result]
+    [currentItem, exercise.type, getElapsedSeconds, onRecordResult, result]
   );
 
   const handleValidateReorder = useCallback(() => {
@@ -122,8 +131,8 @@ export function ExerciseRunner({
     const res = checkReorder(selectedTokens, ro.acceptedAnswers);
     setResult(res);
     setSessionResults((prev) => [...prev, { item: currentItem, status: res.status }]);
-    onRecordResult(currentItem.id, res.status);
-  }, [currentItem, exercise.type, onRecordResult, reorderIndices, result]);
+    onRecordResult(currentItem.id, res.status, getElapsedSeconds());
+  }, [currentItem, exercise.type, getElapsedSeconds, onRecordResult, reorderIndices, result]);
 
   const handleNext = useCallback(() => {
     if (index + 1 >= queue.length) {

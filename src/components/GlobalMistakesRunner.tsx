@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type {
   ChoiceItem,
   FillBlankItem,
@@ -24,7 +24,11 @@ type AnyResult = SingleCheckResult | FillBlankCheckResult;
 
 interface GlobalMistakesRunnerProps {
   mistakes: GlobalMistakeItem[];
-  onRecordResult: (entry: GlobalMistakeItem, status: CheckStatus) => void;
+  onRecordResult: (
+    entry: GlobalMistakeItem,
+    status: CheckStatus,
+    elapsedSeconds: number
+  ) => void;
   onBack: () => void;
 }
 
@@ -47,6 +51,15 @@ export function GlobalMistakesRunner({
   const [finished, setFinished] = useState(false);
 
   const current = queue[index];
+  const itemStartedAtRef = useRef<number>(Date.now());
+
+  useEffect(() => {
+    itemStartedAtRef.current = Date.now();
+  }, [current?.key, index, queue]);
+
+  const getElapsedSeconds = useCallback(() => {
+    return Math.max(1, Math.round((Date.now() - itemStartedAtRef.current) / 1000));
+  }, []);
 
   const resetInputs = useCallback(() => {
     setFillValues([]);
@@ -63,8 +76,8 @@ export function GlobalMistakesRunner({
     const res = checkFillBlank(fillValues, fb.acceptedAnswers);
     setResult(res);
     setSessionResults((prev) => [...prev, { entry: current, status: res.status }]);
-    onRecordResult(current, res.status);
-  }, [current, fillValues, onRecordResult, result]);
+    onRecordResult(current, res.status, getElapsedSeconds());
+  }, [current, fillValues, getElapsedSeconds, onRecordResult, result]);
 
   const handleValidateTransform = useCallback(() => {
     if (!current || current.exercise.type !== 'transform' || result) return;
@@ -72,8 +85,8 @@ export function GlobalMistakesRunner({
     const res = checkSingleAnswer(textValue, tr.acceptedAnswers);
     setResult(res);
     setSessionResults((prev) => [...prev, { entry: current, status: res.status }]);
-    onRecordResult(current, res.status);
-  }, [current, onRecordResult, result, textValue]);
+    onRecordResult(current, res.status, getElapsedSeconds());
+  }, [current, getElapsedSeconds, onRecordResult, result, textValue]);
 
   const handleSelectChoice = useCallback(
     (choice: string) => {
@@ -83,9 +96,9 @@ export function GlobalMistakesRunner({
       const res = checkSingleAnswer(choice, ch.acceptedAnswers);
       setResult(res);
       setSessionResults((prev) => [...prev, { entry: current, status: res.status }]);
-      onRecordResult(current, res.status);
+      onRecordResult(current, res.status, getElapsedSeconds());
     },
-    [current, onRecordResult, result]
+    [current, getElapsedSeconds, onRecordResult, result]
   );
 
   const handleValidateReorder = useCallback(() => {
@@ -95,8 +108,8 @@ export function GlobalMistakesRunner({
     const res = checkReorder(selectedTokens, ro.acceptedAnswers);
     setResult(res);
     setSessionResults((prev) => [...prev, { entry: current, status: res.status }]);
-    onRecordResult(current, res.status);
-  }, [current, onRecordResult, reorderIndices, result]);
+    onRecordResult(current, res.status, getElapsedSeconds());
+  }, [current, getElapsedSeconds, onRecordResult, reorderIndices, result]);
 
   const handleNext = useCallback(() => {
     if (index + 1 >= queue.length) {

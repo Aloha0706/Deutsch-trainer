@@ -1,0 +1,185 @@
+{
+  "bookId": "klipp_und_klar",
+  "bookTitle": "Klipp und Klar — Übungsgrammatik",
+  "chapterId": "schritte_24_30",
+  "title": "Schritte 24–30 : Präpositionen (Wo? / Wohin?) & Adverbien",
+  "verifiedByHuman": false,
+  "exercises": [
+    {
+      "id": "S24-1",
+      "title": "Schritt 24 — Wo? (Präposition + Dativ)",
+      "instruction": "Complète avec la préposition et l'article contracté/décliné au DATIF (ex. an der, im, auf dem, unter dem...).",
+      "type": "fill_blank",
+      "grammarTip": "Question Wo? (lieu fixe, sans mouvement) → DATIF : in dem = im, an dem = am, bei dem = beim, féminin = der, pluriel = den (+n).",
+      "items": [
+        { "id": "1", "prompt": "1. Der Hut hängt ___ Garderobe. (an + die Garderobe)", "acceptedAnswers": [["an der"]], "explanation": "Wo? + an + datif féminin → an der Garderobe." },
+        { "id": "2", "prompt": "2. Such doch mal ___ Schublade! (in + die Schublade)", "acceptedAnswers": [["in der"]], "explanation": "Wo? + in + datif féminin → in der Schublade." },
+        { "id": "3", "prompt": "3. Ich sitze gerne ___ Schatten. (in + der Schatten)", "acceptedAnswers": [["im", "in dem"]], "explanation": "Wo? + in + datif masculin (der Schatten) → im Schatten." },
+        { "id": "4", "prompt": "4. Ich sitze gerne ___ Baum. (unter + der Baum)", "acceptedAnswers": [["unter dem", "unterm"]], "explanation": "Wo? + unter + datif masculin → unter dem Baum." },
+        { "id": "5", "prompt": "5. Bitte, Kinder, spielt ___ Garten! (in + der Garten)", "acceptedAnswers": [["im", "in dem"]], "explanation": "Wo? + in + datif masculin → im Garten." },
+        { "id": "6", "prompt": "6. Spielt nicht ___ Straße! (auf + die Straße)", "acceptedAnswers": [["auf der"]], "explanation": "Wo? + auf + datif féminin → auf der Straße." },
+        { "id": "7", "prompt": "7. Haben Sie auch eine Satellitenschüssel ___ Dach? (auf + das Dach)", "acceptedAnswers": [["auf dem", "aufm"]], "explanation": "Wo? + auf + datif neutre (das Dach) → auf dem Dach." },
+        { "id": "8", "prompt": "8. ___ Wolken scheint immer die Sonne. (über + die Wolken, Pl.)", "acceptedAnswers": [["Über den", "über den"]], "explanation": "Wo? + über + datif pluriel → Über den Wolken." }
+      ]
+    },
+    {
+      "id": "S25-1",
+      "title": "Schritt 25 — Das neue Haus (Lokal-Objekte & Adverbien)",
+      "instruction": "Complète la description de la maison avec les mots de la banque de mots.",
+      "type": "fill_blank",
+      "wordBank": ["zwischen", "unter", "oben", "vor", "unten"],
+      "grammarTip": "oben = en haut, unten = en bas, vor (+ datif) = devant, zwischen (+ datif) = entre, unter (+ datif) = sous.",
+      "items": [
+        { "id": "1", "prompt": "1. ___ sind die Küche, eine Toilette, das Wohnzimmer und eine Abstellkammer.", "acceptedAnswers": [["Unten"]], "explanation": "Au rez-de-chaussée / en bas = Unten." },
+        { "id": "2", "prompt": "2. ___ sind die Schlafzimmer.", "acceptedAnswers": [["Oben"]], "explanation": "À l'étage / en haut = Oben." },
+        { "id": "3", "prompt": "3. Das Bad ist ___ unserem Schlafzimmer und dem Kinderzimmer.", "acceptedAnswers": [["zwischen"]], "explanation": "entre deux pièces = zwischen (+ datif)." },
+        { "id": "4", "prompt": "4. ___ dem Erdgeschoss ist noch ein großer Keller.", "acceptedAnswers": [["Unter"]], "explanation": "sous le rez-de-chaussée = Unter (+ datif neutre)." },
+        { "id": "5", "prompt": "5. Leider ist ___ dem Haus eine Baustelle.", "acceptedAnswers": [["vor"]], "explanation": "devant la maison = vor (+ datif neutre)." }
+      ]
+    },
+    {
+      "id": "S26-1",
+      "title": "Schritt 26 — Fototermin (Wohin? + Akkusativ)",
+      "instruction": "Complète la préposition et l'article à l'ACCUSATIF (déplacement / placement : Wohin?).",
+      "type": "fill_blank",
+      "wordBank": ["auf den", "unter den", "vor die", "hinter die"],
+      "grammarTip": "Question Wohin? (mouvement vers un lieu) → ACCUSATIF : masculin → den, féminin/pluriel → die, neutre → das.",
+      "items": [
+        { "id": "1", "prompt": "1. Karl, du bist so groß, stell dich mal ___ Geschwister! (hinter + die Geschwister, Pl.)", "acceptedAnswers": [["hinter die"]], "explanation": "Wohin? + hinter + accusatif pluriel → hinter die Geschwister." },
+        { "id": "2", "prompt": "2. Und leg die Zeitung ___ Tisch! (auf + der Tisch)", "acceptedAnswers": [["auf den"]], "explanation": "Wohin? + auf + accusatif masculin → auf den Tisch." },
+        { "id": "3", "prompt": "3. Waldi legt sich ___ ganze Familie. (vor + die ganze Familie)", "acceptedAnswers": [["vor die"]], "explanation": "Wohin? + vor + accusatif féminin → vor die ganze Familie." },
+        { "id": "4", "prompt": "4. Nein, Waldi, setz dich bitte nicht ___ Tisch! (unter + der Tisch)", "acceptedAnswers": [["unter den"]], "explanation": "Wohin? + unter + accusatif masculin → unter den Tisch." }
+      ]
+    },
+    {
+      "id": "S26-2",
+      "title": "Schritt 26 — Wo ist das? (Dativ) – Wohin gehört das? (Akkusativ)",
+      "instruction": "Complète chaque trou selon qu'on parle d'une POSITION (Wo? → Datif) ou d'un MOUVEMENT (Wohin? → Accusatif).",
+      "type": "fill_blank",
+      "grammarTip": "stehen / liegen / hängen (fixe) = Wo? → Dativ. stecken / stellen / legen / hängen / gehören (direction) = Wohin? → Akkusativ.",
+      "items": [
+        { "id": "1", "prompt": "1. Der Fahrradschlüssel steckt nicht ___ Schloss. (in + das Schloss, Wo?)", "acceptedAnswers": [["im", "in dem"]], "explanation": "stecken fixe (Wo?) → datif neutre : im Schloss." },
+        { "id": "2", "prompt": "2. Du steckst ihn doch oft ___ Handtasche. (in + die Handtasche, Wohin?)", "acceptedAnswers": [["in die"]], "explanation": "stecken mouvement (Wohin?) → accusatif féminin : in die Handtasche." },
+        { "id": "3", "prompt": "3. Oder such mal ___ Manteltaschen! (in + die Manteltaschen, Pl., Wo?)", "acceptedAnswers": [["in den"]], "explanation": "suchen (Wo?) → datif pluriel : in den Manteltaschen." },
+        { "id": "4", "prompt": "4. Am besten hängst du ihn ___ Schlüsselbrett. (an + das Schlüsselbrett, Wohin?)", "acceptedAnswers": [["ans", "an das"]], "explanation": "hängen mouvement (Wohin?) → accusatif neutre : ans Schlüsselbrett." },
+        { "id": "5", "prompt": "5. Jetzt sehe ich ihn, er liegt ___ Wohnzimmertisch. (auf + der Wohnzimmertisch, Wo?)", "acceptedAnswers": [["auf dem"]], "explanation": "liegen fixe (Wo?) → datif masculin : auf dem Wohnzimmertisch." },
+        { "id": "6", "prompt": "6. Schlüssel gehören ___ Schlüsselbrett! (an + das Schlüsselbrett, Wohin?)", "acceptedAnswers": [["ans", "an das"]], "explanation": "gehören (aller à sa place, Wohin?) → accusatif neutre : ans Schlüsselbrett." }
+      ]
+    },
+    {
+      "id": "S27-1",
+      "title": "Schritt 27 — Dativ oder Akkusativ? (zu / bei / in)",
+      "instruction": "Complète les prépositions et articles selon le cas (Wohin? = in+Akk / zu+Dat ; Wo? = in+Dat / bei+Dat).",
+      "type": "fill_blank",
+      "grammarTip": "zu et bei sont TOUJOURS suivis du DATIF (zu meinem Bruder, bei deinem Bruder, zu Hause) ! in change selon Wo? (im) / Wohin? (ins).",
+      "items": [
+        { "id": "1", "prompt": "1. Gehen wir ins Kino oder ___ Theater? (in + das Theater, Wohin?)", "acceptedAnswers": [["ins", "in das"]], "explanation": "gehen = Wohin? → in + accusatif neutre : ins Theater." },
+        { "id": "2", "prompt": "2. ___ Theater sind die Leute so elitär. (in + das Theater, Wo?)", "acceptedAnswers": [["Im", "In dem"]], "explanation": "Wo? → in + datif neutre : Im Theater." },
+        { "id": "3", "prompt": "3. Und ___ Kino gibt es gerade keinen guten Film. (in + das Kino, Wo?)", "acceptedAnswers": [["im", "in dem"]], "explanation": "Wo? → in + datif neutre : im Kino." },
+        { "id": "4", "prompt": "4. Wir können auch ___ Bruder gehen. (zu + mein Bruder)", "acceptedAnswers": [["zu meinem"]], "explanation": "zu est toujours suivi du datif (masculin → zu meinem Bruder)." },
+        { "id": "5", "prompt": "5. Die Feste ___ Bruder kenne ich. (bei + dein Bruder)", "acceptedAnswers": [["bei deinem"]], "explanation": "bei est toujours suivi du datif (masculin → bei deinem Bruder)." },
+        { "id": "6", "prompt": "6. Da bleibe ich lieber ___ Hause. (zu)", "acceptedAnswers": [["zu"]], "explanation": "Expression figée : zu Hause (à la maison)." }
+      ]
+    },
+    {
+      "id": "S27-2",
+      "title": "Schritt 27 — Ein perfekter Ausflug (an / nach / in / auf / zu)",
+      "instruction": "Complète le récit de l'excursion avec la bonne préposition (et l'article si nécessaire).",
+      "type": "fill_blank",
+      "wordBank": ["nach", "in einem", "ins", "auf die", "am", "zum", "nach"],
+      "grammarTip": "nach + pays/ville sans article (nach Österreich, nach Salzburg, nach Hause) • auf die Burg • am Ufer • zum Essen.",
+      "items": [
+        { "id": "1", "prompt": "1. Dann fahren wir ___ Österreich.", "acceptedAnswers": [["nach"]], "explanation": "Direction vers un pays sans article → nach." },
+        { "id": "2", "prompt": "2. Wir frühstücken ___ Café unterwegs. (in + ein Café, Wo?)", "acceptedAnswers": [["in einem"]], "explanation": "Wo? → datif neutre : in einem Café." },
+        { "id": "3", "prompt": "3. Danach geht es weiter ___ Salzburg.", "acceptedAnswers": [["nach"]], "explanation": "Direction vers une ville → nach." },
+        { "id": "4", "prompt": "4. Dort gehen wir zuerst ___ Mozarthaus. (in + das Mozarthaus, Wohin?)", "acceptedAnswers": [["ins", "in das"]], "explanation": "Wohin? → in + accusatif neutre : ins Mozarthaus." },
+        { "id": "5", "prompt": "5. Danach steigen wir ___ Burg. (auf + die Burg, Wohin?)", "acceptedAnswers": [["auf die"]], "explanation": "Wohin? → auf + accusatif féminin : auf die Burg." },
+        { "id": "6", "prompt": "6. Um fünf Uhr gehen wir gemeinsam ___ Essen. (zu + das Essen)", "acceptedAnswers": [["zum", "zu dem"]], "explanation": "zu + datif neutre → zum Essen." },
+        { "id": "7", "prompt": "7. Das Gasthaus liegt sehr schön ___ Ufer der Salzach. (an + das Ufer, Wo?)", "acceptedAnswers": [["am", "an dem"]], "explanation": "Wo? → an + datif neutre : am Ufer." },
+        { "id": "8", "prompt": "8. Abends fahren wir gemütlich wieder zurück ___ Hause.", "acceptedAnswers": [["nach"]], "explanation": "Direction « rentrer à la maison » → nach Hause." }
+      ]
+    },
+    {
+      "id": "S28-1",
+      "title": "Schritt 28 — Woher? (aus / von + Dativ)",
+      "instruction": "Complète avec aus / von (+ article au DATIF si nécessaire : aus dem, vom, von der...).",
+      "type": "fill_blank",
+      "grammarTip": "aus = sortir de l'intérieur (aus dem Haus, aus dem Urlaub, aus der Schweiz). von = venir d'un lieu ouvert/activité (vom Flughafen, von der Arbeit, vom Ufer).",
+      "items": [
+        { "id": "1", "prompt": "1. Komm endlich ___ Haus, es ist so schönes Wetter! (das Haus)", "acceptedAnswers": [["aus dem"]], "explanation": "Sortir de l'intérieur → aus + datif neutre : aus dem Haus." },
+        { "id": "2", "prompt": "2. Geh doch bitte ___ Ufer weg, das ist gefährlich! (das Ufer)", "acceptedAnswers": [["vom", "von dem"]], "explanation": "S'éloigner du bord → von + datif neutre : vom Ufer." },
+        { "id": "3", "prompt": "3. Auf dem Weg ___ Flughafen in die Stadt gibt es oft Stau. (der Flughafen)", "acceptedAnswers": [["vom", "von dem"]], "explanation": "Provenance d'un lieu → von + datif masculin : vom Flughafen." },
+        { "id": "4", "prompt": "4. Warum kommst du schon wieder so spät ___ Arbeit? (die Arbeit)", "acceptedAnswers": [["von der"]], "explanation": "Activité (l'opposé de zur Arbeit) → von der Arbeit." },
+        { "id": "5", "prompt": "5. Kommt ihr gerade ___ Urlaub? (der Urlaub)", "acceptedAnswers": [["aus dem"]], "explanation": "Revenir de vacances → aus dem Urlaub." }
+      ]
+    },
+    {
+      "id": "S28-2",
+      "title": "Schritt 28 — Wegbeschreibung (durch / über / entlang / bis / bis zu)",
+      "instruction": "Complète l'itinéraire de Passau à Munich avec les prépositions de la banque de mots.",
+      "type": "fill_blank",
+      "wordBank": ["durch", "über", "entlang", "bis", "bis zu"],
+      "grammarTip": "durch (+ Akk.) = à travers • über (+ Akk.) = par / en traversant • entlang (placé APRÈS le nom !) = le long de • bis (ohne Artikel) / bis zu (+ Dativ).",
+      "items": [
+        { "id": "1", "prompt": "1. Über Mühldorf kommt man ___ viele kleine Orte.", "acceptedAnswers": [["durch"]], "explanation": "Traverser des villages → durch (+ accusatif)." },
+        { "id": "2", "prompt": "2. Besser fahrt ihr ___ Straubing und Landshut.", "acceptedAnswers": [["über"]], "explanation": "Passer par une ville sur un itinéraire → über." },
+        { "id": "3", "prompt": "3. Die Autobahn geht ___ München-Schwabing.", "acceptedAnswers": [["bis"]], "explanation": "Devant un nom de ville sans article → bis." },
+        { "id": "4", "prompt": "4. Dann fahrt ihr immer der Isar ___.", "acceptedAnswers": [["entlang"]], "explanation": "entlang se place après le nom (der Isar entlang)." },
+        { "id": "5", "prompt": "5. Dann ist es nicht mehr weit ___ uns.", "acceptedAnswers": [["bis zu"]], "explanation": "Devant un pronom (uns, datif) → bis zu uns." }
+      ]
+    },
+    {
+      "id": "S29-1",
+      "title": "Schritt 29 — Lokal-Adverbien (Gegensätze)",
+      "instruction": "Complète chaque phrase avec l'adverbe de lieu contraire.",
+      "type": "fill_blank",
+      "grammarTip": "Les adverbes de lieu ne se déclinent jamais (pas de terminaison !).",
+      "items": [
+        { "id": "1", "prompt": "1. Hallo, Gertrud, ist Bernd ___? – Nein, er ist schon weg.", "acceptedAnswers": [["da", "hier"]], "explanation": "Contraire de weg (parti) = da (là / présent)." },
+        { "id": "2", "prompt": "2. Er sucht überall den Schlüssel, aber er findet ihn ___.", "acceptedAnswers": [["nirgends", "nirgendwo"]], "explanation": "Contraire de überall (partout) = nirgends / nirgendwo (nulle part)." },
+        { "id": "3", "prompt": "3. Auf dieser Seite ist Deutschland, ___ beginnt schon Polen.", "acceptedAnswers": [["drüben"]], "explanation": "De l'autre côté (d'un fleuve/frontière) = drüben." },
+        { "id": "4", "prompt": "4. Hier drinnen ist es schön warm! – Ist es ___ so kalt?", "acceptedAnswers": [["draußen"]], "explanation": "Contraire de drinnen (dedans) = draußen (dehors)." },
+        { "id": "5", "prompt": "5. Ist dein Buch hier? – Nein, es liegt ___ auf dem Tisch.", "acceptedAnswers": [["dort", "da", "drüben"]], "explanation": "Contraire de hier (ici) = dort (là-bas)." }
+      ]
+    },
+    {
+      "id": "S29-2",
+      "title": "Schritt 29 — Thomas ist krank (Satzbau mit Adverbien)",
+      "instruction": "Remets les blocs dans le bon ordre.",
+      "type": "reorder",
+      "grammarTip": "Les adverbes de lieu se placent en 1re position ou au milieu de la phrase (le verbe conjugué reste en 2e position).",
+      "items": [
+        { "id": "1", "prompt": "Construis la question :", "tokens": ["den Stift", "du", "mir", "von da hinten", "Bringst", "auch"], "acceptedAnswers": ["Bringst du mir auch von da hinten den Stift", "Bringst du mir von da hinten auch den Stift"], "explanation": "Question oui/non : Bringst (1) + du (2) + datif mir (3)." },
+        { "id": "2", "prompt": "Construis la phrase :", "tokens": ["im Garten", "da draußen", "liegt", "Er"], "acceptedAnswers": ["Er liegt da draußen im Garten"], "explanation": "Er (1) + liegt (2) + da draußen (3) + im Garten (4)." },
+        { "id": "3", "prompt": "Construis la phrase :", "tokens": ["sehr heiß", "hier drinnen", "ist", "Es"], "acceptedAnswers": ["Es ist hier drinnen sehr heiß", "Hier drinnen ist es sehr heiß"], "explanation": "Le verbe ist reste en 2e position." }
+      ]
+    },
+    {
+      "id": "S30-1",
+      "title": "Schritt 30 — Direktional-Adverbien (her- und hin-)",
+      "instruction": "Complète avec herein, hinauf, hinunter ou herunter (her- = vers celui qui parle, hin- = loin de celui qui parle).",
+      "type": "fill_blank",
+      "grammarTip": "Astuce : « her » = vers moi (Komm herein!), « hin » = vers l'extérieur/loin de moi (Geh hinaus!).",
+      "items": [
+        { "id": "1", "prompt": "1. Kommt schnell ___, draußen ist es ja unheimlich kalt!", "acceptedAnswers": [["herein", "rein"]], "explanation": "Vers celui qui parle à l'intérieur → herein (ou rein à l'oral)." },
+        { "id": "2", "prompt": "2. Der Berg ist mir zu hoch, da steige ich nicht ___.", "acceptedAnswers": [["hinauf", "rauf"]], "explanation": "Monter vers le haut (loin du locuteur) → hinauf." },
+        { "id": "3", "prompt": "3. Aber oben hat man eine tolle Sicht ins Tal ___.", "acceptedAnswers": [["hinunter", "runter"]], "explanation": "Regarder vers le bas dans la vallée → hinunter." },
+        { "id": "4", "prompt": "4. Dann steig du ___ und schau zu mir ___!", "acceptedAnswers": [["hinauf", "rauf"], ["herunter", "runter"]], "explanation": "Monter (hinauf), puis regarder vers moi en bas (herunter)." }
+      ]
+    },
+    {
+      "id": "S30-2",
+      "title": "Schritt 30 — In der Geisterbahn (Satzbau)",
+      "instruction": "Remets les blocs dans le bon ordre pour former des phrases correctes avec les adverbes directionnels.",
+      "type": "reorder",
+      "grammarTip": "Les adverbes directionnels se placent généralement tout à la fin de la phrase (ou juste avant un préfixe séparable).",
+      "items": [
+        { "id": "1", "prompt": "Construis la phrase :", "tokens": ["mich", "eine kalte Hand", "an", "fasst", "Von links"], "acceptedAnswers": ["Von links fasst mich eine kalte Hand an"], "explanation": "Von links (1) + fasst (2) + mich (3) + eine kalte Hand (4) + an (fin)." },
+        { "id": "2", "prompt": "Construis la phrase :", "tokens": ["herunter", "lacht", "zu uns", "Ein Skelett"], "acceptedAnswers": ["Ein Skelett lacht zu uns herunter"], "explanation": "Ein Skelett (1) + lacht (2) + zu uns (3) + herunter (fin)." },
+        { "id": "3", "prompt": "Construis la phrase :", "tokens": ["vorwärts", "wir", "fahren", "nicht mehr", "Jetzt"], "acceptedAnswers": ["Jetzt fahren wir nicht mehr vorwärts"], "explanation": "Jetzt (1) + fahren (2) + wir (3) + nicht mehr (4) + vorwärts (fin)." },
+        { "id": "4", "prompt": "Construis la phrase :", "tokens": ["herauf", "klettert", "zu uns", "Er"], "acceptedAnswers": ["Er klettert zu uns herauf"], "explanation": "Er (1) + klettert (2) + zu uns (3) + herauf (fin)." },
+        { "id": "5", "prompt": "Construis la question :", "tokens": ["aus der Geisterbahn", "fahren", "hinaus", "wieder", "wir", "Wann"], "acceptedAnswers": ["Wann fahren wir wieder aus der Geisterbahn hinaus"], "explanation": "Wann (1) + fahren (2) + wir (3) + wieder aus der Geisterbahn hinaus (fin)." }
+      ]
+    }
+  ]
+}
