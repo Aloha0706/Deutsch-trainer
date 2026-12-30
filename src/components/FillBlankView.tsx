@@ -19,6 +19,7 @@ export function FillBlankView({
   result,
 }: FillBlankViewProps) {
   const parts = item.prompt.split('___');
+  const blankCount = parts.length - 1;
   const inputRefs = useRef<Array<HTMLInputElement | null>>([]);
   const [activeIndex, setActiveIndex] = useState(0);
 
@@ -80,6 +81,7 @@ export function FillBlankView({
                 }}
                 type="text"
                 inputMode="text"
+                enterKeyHint={idx < blankCount - 1 ? 'next' : 'done'}
                 autoComplete="off"
                 autoCorrect="off"
                 autoCapitalize="off"
@@ -87,6 +89,12 @@ export function FillBlankView({
                 disabled={result !== null}
                 value={values[idx] ?? ''}
                 onFocus={() => setActiveIndex(idx)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' && !result && idx < blankCount - 1) {
+                    e.preventDefault();
+                    inputRefs.current[idx + 1]?.focus();
+                  }
+                }}
                 onChange={(e) => {
                   const nextValues = [...values];
                   nextValues[idx] = e.target.value;

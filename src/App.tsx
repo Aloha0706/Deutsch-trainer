@@ -131,6 +131,28 @@ export function App() {
     [disarmExit]
   );
 
+  const replaceView = useCallback(
+    (next: ViewState) => {
+      disarmExit();
+      if (next.level === 'chapters') {
+        lastVisitedRef.current.bookId = next.bookId;
+      } else if (next.level === 'exercises') {
+        lastVisitedRef.current.bookId = next.chapter.bookId;
+        lastVisitedRef.current.chapterId = next.chapter.chapterId;
+      } else if (next.level === 'run') {
+        lastVisitedRef.current.bookId = next.chapter.bookId;
+        lastVisitedRef.current.chapterId = next.chapter.chapterId;
+        lastVisitedRef.current.exerciseId = next.exercise.id;
+      }
+      stackRef.current = [...stackRef.current.slice(0, -1), next];
+      window.history.replaceState({ depth: stackRef.current.length }, '');
+      setNavDirection('forward');
+      setTransitionKey((k) => k + 1);
+      setView(next);
+    },
+    [disarmExit]
+  );
+
   const navigateBack = useCallback(() => {
     if (stackRef.current.length > 1) {
       window.history.back();
@@ -249,7 +271,12 @@ export function App() {
   }
 
   const startExercise = useCallback(
-    (chapter: Chapter, exercise: Exercise, onlyMistakes = false) => {
+    (
+      chapter: Chapter,
+      exercise: Exercise,
+      onlyMistakes = false,
+      replaceCurrent = false
+    ) => {
       const items = onlyMistakes
         ? exercise.items.filter((item) => {
             const key = makeItemKey(chapter.bookId, chapter.chapterId, exercise.id, item.id);
@@ -257,15 +284,20 @@ export function App() {
             return entry !== undefined && entry.status !== 'correct';
           })
         : exercise.items;
-      pushView({
+      const nextState: ViewState = {
         level: 'run',
         chapter,
         exercise,
         items: items.length > 0 ? items : exercise.items,
         isMistakeReview: onlyMistakes && items.length > 0,
-      });
+      };
+      if (replaceCurrent) {
+        replaceView(nextState);
+      } else {
+        pushView(nextState);
+      }
     },
-    [progress, pushView]
+    [progress, pushView, replaceView]
   );
 
   function handleSwipeForward() {
@@ -736,7 +768,9 @@ export function App() {
               onBack={navigateBack}
               hasNextExercise={Boolean(nextExercise)}
               onNextExercise={
-                nextExercise ? () => startExercise(view.chapter, nextExercise, false) : undefined
+                nextExercise
+                  ? () => startExercise(view.chapter, nextExercise, false, true)
+                  : undefined
               }
             />
           );
